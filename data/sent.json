@@ -1189,6 +1189,31 @@
       "at": "2026-11-28T06:04:10.614Z",
       "detail": "thread 18104727371434760 (cards, Reel in reply, topic Football)",
       "story": "riquelme-v-ronaldinho-28-november"
+    },
+    {
+      "number": 41,
+      "network": "facebook",
+      "status": "posted",
+      "at": "2026-11-29T02:02:34.719Z",
+      "detail": "posted reel 2323131041777968 (music: cinematic-trailer)",
+      "story": "camp-nou-1999-manchester-united-bayern",
+      "reel": "676e31a80a0793367671b5907666dc9b61cb4ed1"
+    },
+    {
+      "number": 41,
+      "network": "instagram",
+      "status": "posted",
+      "at": "2026-11-29T02:02:34.719Z",
+      "detail": "reel media 18393740284226550",
+      "story": "camp-nou-1999-manchester-united-bayern"
+    },
+    {
+      "number": 41,
+      "network": "threads",
+      "status": "posted",
+      "at": "2026-11-29T02:02:34.719Z",
+      "detail": "thread 18168958381427962 (cards, Reel in reply, topic Football)",
+      "story": "camp-nou-1999-manchester-united-bayern"
     }
   ]
 }
