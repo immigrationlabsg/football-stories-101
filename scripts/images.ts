@@ -236,6 +236,10 @@ for (const story of stories) {
       reelStories[n] = story.data.slug;
       await writeCover(n, reel);
     }
+  } else if (story.data.narratedReel) {
+    // A finished Reel further out than the window: it is copied in once its date is close. Never render cards for it
+    // from its narration clips (30 Nov 2026: 054's clips no longer matched its cards and failed the deploy).
+    if (fs.existsSync(reel)) fs.unlinkSync(reel);
   } else if (!story.data.draft && needsNarration(story.data.date) && t > Date.now() - 2 * DAY && t < Date.now() + 28 * DAY) {
     // Narration and music on every Reel (owner, 8 Nov 2026). Without its voice a story has no Reel at all, so posting
     // fails loudly and the delivery check says so, rather than sending out a Reel the owner ruled out.
