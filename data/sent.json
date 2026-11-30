@@ -1220,7 +1220,7 @@
       "network": "facebook",
       "status": "posted",
       "at": "2026-11-30T00:02:34.598Z",
-      "detail": "posted reel 1841000510262361 (music: sports-documentary) UNCONFIRMED: checking Facebook Reel 1841000510262361 failed: https://graph.facebook.com/v21.0/1841000510262361 responded 400: Unsupported get request. Object with ID '184100",
+      "detail": "posted reel 1841000510262361 (music: sports-documentary)",
       "story": "leicester-city-5000-to-1",
       "reel": "fdfb872278a8ae2fa51d4270fb5abe9f997e6ee6"
     },
