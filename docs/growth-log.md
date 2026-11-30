@@ -1188,3 +1188,177 @@ data; YouTube from public channel and video pages; nothing copied; the truth of 
 columns and the per-post table recomputed, eval-log outcomes matched by checksum). Each round failed on wording: a wrong
 Diez Ball quote, overstated share-rate and size claims, the gate-score count, 028's format, and the Facebook lead-time
 groups. After round 3 the master session made the last fixes itself, as section 5 of the plan provides.
+
+## Weekly review, 30 Nov 2026 (week 23-29 Nov)
+
+Sources: `npm run scoreboard` (read 30 Nov 04:42Z) over 21 snapshots (`data/metrics/2026-11-09` to `2026-11-29`);
+per-post figures from the snapshots by script (`drafts/review-2026-11-30/numbers.md`, commands listed there); TikTok and
+YouTube from `git show origin/live-stats:live.json` (read 30 Nov 04:37Z); posting times from `data/sent.json`. No number
+was added by hand.
+
+**Snapshots.** No day missing from 23 to 29 Nov (scoreboard: "No missing days"); no catch-up run needed. Still read
+about 8-10 h after 13:00 SGT, as before. The 30 Nov snapshot had not landed at 04:48Z; it is the first in which 040
+(posted 4 h late, 28 Nov 06:04Z) is 48 h old, and the 2 Dec decision reads it.
+
+**Numbers (scored at 48 h).** Week 23-29 Nov = daily stories 035-041; 5 of 7 scorable (040 was 32 h old at the latest
+snapshot, 041 12 h). Baseline = trial 020-028 (locked 18 Nov); week before = 028-034.
+
+| | Week 23-29 Nov (035-039) | Week 16-22 Nov (028-034) | Baseline (020-028) |
+|---|---|---|---|
+| Likes per post, mean / median | 12 / 4 (3, 1, 46, 6, 4) | 7 / 4 | 7.78 / 1 |
+| Instagram shares per 1,000 reached | 0 (0 / 1,697) | 0.73 (034) | 11.54 (all 021) |
+| Facebook shares per 1,000 plays | 0.89 (1 / 1,119, on 035) | 0 | 0 |
+| Threads reposts + shares per 1,000 views | 0 | 0 | 0 |
+| Instagram reach median / skip mean / watch mean | 122 / 47.0% / 13.3 s | 127 / 40.0% / 14.1 s | 118 / 45.5% / 16.9 s |
+
+- Read honestly: the mean is 037's 46 likes; without it the other four average 3.5. Skip is 7 points worse than the
+  week before. Every Reel stayed at 118-128 reached on Instagram except 034 (512) and 037 (1,209).
+- Followers (snapshots): Facebook 1, 3, 4, 9 (9, 16, 22, 29 Nov: +5 this week, the best week yet); Instagram 0, 1, 1, 1;
+  Threads 0. YouTube from older live.json versions in the local reflog of the live-stats branch: 6 (15 Nov), 8
+  (17 Nov), 16 (22-23 Nov), 18 (24 Nov), 21 (28 Nov), 23 (30 Nov), so +7 this week and +17 in 15 days; TikTok 0
+  throughout (public count, unreliable). The 4-week trend for the Meta networks is first readable on 7 Dec.
+- By format: "on this day" comparisons 034, 037 (and 040, not yet scored) led both weeks (18 and 46 likes); regular
+  posts 033, 035, 036, 038 averaged 2.75 (3.33 for this week's 035, 036, 038); the one Legendary XI (039) had 4; no
+  quiz (the quiz series is cancelled, owner 18 Nov). Split as the scoreboard makes it, from each story's `format`,
+  `series` and `lineup` fields.
+- Over 3 times the median (median 4): 037 (46 likes, IG reach 1,209, 0 shares anywhere) and 034 (18). Reported, not decisive.
+
+| Story | Posted (UTC) | Meta age | IG reach / likes / shares / saves / skip / watch | FB plays / reactions / shares | Threads views | TikTok views / likes / shares | YouTube views / likes |
+|---|---|---|---|---|---|---|---|
+| 033 Trautmann | 21 Nov 02:02 | 61.6 h | 127 / 1 / 0 / 0 / 45.2% / 12.2 s | 264 / 0 / 0 | 5 | 593 / 26 / 2 | 819 / 11 |
+| 034 Defoe v Giroud | 22 Nov 02:02 | 61.5 h | 512 / 15 / 1 / 4 / 29.7% / 17.7 s | 899 / 3 / 0 | 13 | 334 / 8 / 0 | 1,259 / 14 |
+| 035 Leeds at Chelsea | 23 Nov 02:43 (2 h 43 min late) | 60.6 h | 118 / 2 / 0 / 0 / 49.6% / 8.8 s | 215 / 1 / 1 | 3 | 368 / 20 / 0 | 442 / 2 |
+| 036 93:20 | 24 Nov 00:03 | 62.7 h | 128 / 0 / 0 / 0 / 54.3% / 16.8 s | 208 / 1 / 0 | 26 | 344 / 5 / 0 | 362 / 2 |
+| 037 Best v Maradona | 25 Nov 00:03 | 62.6 h | 1,209 / 46 / 0 / 1 / 33.0% / 18.2 s | 197 / 0 / 0 | 6 | 112 / 10 / 0 | 1,010 / 14 |
+| 038 George Weah | 26 Nov 00:02 | 61.8 h | 120 / 4 / 0 / 0 / 41.7% / 14.4 s | 249 / 2 / 0 | 7 | 465 / 10 / 1 | 1,216 / 19 |
+| 039 Lisbon Lions | 27 Nov 00:02 | 61.9 h | 122 / 3 / 0 / 0 / 56.6% / 8.2 s | 250 / 1 / 0 | 19 | 100 / 4 / 0 | 312 / 4 |
+| 040 Riquelme v Ronaldinho | 28 Nov 06:04 (4 h late) | 31.9 h (too young) | 128 / 2 / 0 / 0 / 47.3% / 10.6 s | 334 / 1 / 0 | 1 | 530 / 9 / 1 | 604 / 15 |
+| 041 Camp Nou 1999 | 29 Nov 02:02 | 11.9 h (too young) | 120 / 0 / 0 / 0 / 55.8% / 11.6 s | 214 / 0 / 0 | 21 | 118 / 4 / 1 | 1,077 / 12 |
+
+TikTok and YouTube are lifetime counts at the live.json read, so older posts have had longer. 912 Bodø/Glimt and 913
+were not posted.
+
+**The running tests, interim only (the decision is Wednesday 2 Dec).**
+- *Share test* (counted 033-040; 040 too young): scoreboard verdict NOT ENOUGH DATA. Instagram shares per 1,000 reached
+  0.43 (1 / 2,336) against the trial's 11.54, all of which came from 021. Meta shares 2 from 2 posts (034 IG, 035 FB),
+  one short of the "at least 3 from 2 posts" floor; TikTok's public counts add 3 from 2 posts (033: 2, 038: 1). Guardrails: IG reach median 127 (pass, ≥ 121.5), skip 44.3% (pass,
+  ≤ 46.7%), watch 13.8 s (pass, ≥ 12.4 s); TikTok median 344 (2.5 under 346.5) and YouTube median 819 (under 1,134).
+  Without 033 and 036 (no split verdict): 0.48 per 1,000, likes mean 15.4, carried by 037. Which networks count toward the
+  floor is a judgement for 2 Dec, not a register rule: the bar names no network and its sources include TikTok's
+  public counts; the 3-from-2 floor comes from `docs/improvement-loop.md` section 1. Leaning, not deciding: the main
+  measure is far below the trial on Instagram, whose rate is one post (021).
+- *Facebook same-day test* (031-037): plays at 48 h 791, 206, 264, 899, 215, 208, 197 (median 215), reactions 16 in
+  total, 1 share. Every Facebook post from 031 to 042 went out same-day, so there is no scheduled-ahead post in the
+  window to compare with; trial posts scheduled 10 h or more ahead had 0-6 plays, posts with 7 h or less lead 87-254.
+  Same-day posting can't be separated from short lead time; both beat long lead time clearly.
+- Late posts: 035 (2 h 43 min late; no incident found) and 040 (4 h 04 min late: the usage limit stopped the morning
+  task; `docs/incidents/2026-11-28-morning-post-missed.md`, since fixed). 037 went to TikTok and YouTube 4 h 12 min late
+  (live.json 04:12Z and 04:14Z). These posts started later in the day, so their numbers are less comparable.
+
+**Our own work.**
+- Best: 037 Best v Maradona ("Best never played at a World Cup. Maradona was never allowed to win the Ballon d'Or."):
+  33% skip, 18.2 s, 1,209 reached, 46 likes, but 0 shares on every network and only 112 TikTok views (posted there
+  4 h late). 034 Defoe v Giroud (the week before: "He won the World Cup without scoring a goal. Four years later, he
+  caught Thierry Henry.") shares the "never/without" contradiction, but names one star (Henry) and hides its subject
+  behind "He". Both are "on this day" comparisons. 040, also a comparison, hides its star too ("A Ballon d'Or winner
+  kept Riquelme's shirt") and sat at 128 reached at 32 h with 47% skip, so the naming contrast with 034 is weak. Lead
+  (n=2-3): a famous name and a contradiction in line one.
+- Weakest: 039 Lisbon Lions ("false teeth in the goalkeeper's cap"): 56.6% skip, 8.2 s; 035 Leeds (three-sentence news
+  hook): 49.6%, 8.8 s; 036 93:20 (a number puzzle with no famous name in line one): 54.3%. A quirky detail or a club
+  story with no star didn't hold strangers.
+- Likes are rising without shares: 037's 46 likes and 0 shares is the clearest case yet that a liked post isn't a sent
+  post. Sends need something a fan wants to argue about with a particular friend.
+- Captions open on the hook, unchanged; no caption effect can be read.
+- **Did the running test change one thing only? No, as on 23 Nov.** The share test bundles A (hook) and B (closing);
+  033 and 036 have no split verdict; the Facebook same-day test runs alongside (it moves Facebook plays, not shares).
+  New this week: 038-042 were installed with **no logged evaluator gate**, and 036 went out after a failed gate 2 with
+  fixes that were never re-scored (reel-evaluator below), so the test's Reels weren't all built to the same checked
+  standard. That is a process gap, not a second change, but it weakens the read.
+
+**Reel-evaluator review (third).** `data/eval-log.json`: 48 h outcomes for 033, 034, 036 and 037 (checksum-matched to
+`data/sent.json`; 033 and 034 now final). Full report: `drafts/review-2026-11-30/eval-review.md`.
+- Gate scores against shares (n=7 gate-2 Reels): posts with a share and posts without both average 13.0; gated and
+  ungated posts earned 0.38 and 0.39 shares per 1,000. **No signal.** Gate 2 doesn't separate the Reels that got past
+  Instagram's first ~120 viewers either. Gate passes matched the owner in all 9 entries with an owner verdict; the one
+  miss is still the Pochettino v8 script. No owner verdict was found for 033, 034 or 036-042; 035 approved (commit
+  6698677, the commit's words).
+- Process finding: 032 v6, 035 (gate 3 only in a side file), 038, 039, 040, 041 and 042 were posted with no gate row in
+  the log, and 043 and 045-054 are built and queued with none. The narrated-reel skill requires the gates; this review
+  can't change posts, so it goes to the owner (below).
+- Rubric proposals for the owner to confirm (evaluators.md not changed):
+  (1) 908 Zidane and 037 become the "high reach, no shares" examples; 021 stays the only high-share one (strengthened, high);
+  (2) "send-to" criterion: keep, decide 2 Dec (low); (3) stricter hook and question scores: keep, wait for 2 Dec
+  (moderate on taste, none on numbers); (4) every gate result in eval-log, scoring the words actually built, and no
+  install without its rows; `npm run verify` could warn (strengthened, high); (5) facts on evidence when the owner
+  settles a figure: withdrawn, no case in two weeks; (6) a plain news hook can't score S1=2: keep (n=3, 035 new);
+  (7) no install after an independent fail without a new independent pass, widened to gate 2 (036) (high);
+  (8) length S7 as a note or by spoken time: slightly strengthened (low-moderate, n=7); (9) **new:** score gate-1 P2
+  "famous name in line one": hooks naming a global star got past ~120 reached 5 of 7 times (028, 034, 037, 908, 910),
+  others 0 of 8 (032 names Pochettino but was counted as no global star: a judgement call the split depends on). Found after looking at the data, overlaps with low skip, predicts reach not shares: moderate for reach,
+  test over at least 7 posts; (10) **new, process:** log the checksum of the scored version so outcomes match the words scored.
+
+**Benchmark, 30 Nov 2026** (public YouTube pages read logged out with yt-dlp on 30 Nov; titles only, not watched;
+YouTube shows no share counts; nothing copied; their stories not checked). Full note: `drafts/review-2026-11-30/benchmark.md`.
+- **Football Explained** (https://www.youtube.com/@footballexplained01), 38,200 subscribers: narrated 35-63 s story
+  Shorts, close to our format (one 23 s). 20 Shorts (2-21 Jun 2026 plus 25 Nov): median 11,354 views, best 66,485 (a live-news
+  title, "Why Everyone Is Trolling Eze With This Song"), worst 3,053 (the 25 Nov post, 5 days old). Strong titles name
+  a famous moment and seal it: "The Headbutt That Ended a Legend's Career" 33,332, "The Messi Record That Sounds FAKE"
+  41,281; generic "Why Brazil Fans Love Neymar So Much" 6,953. Two titles end in a question ("The Greatest World Cup Final
+  EVER?" 33,630; "The Most Controversial Game in Football History?" about 9,500), neither a split verdict.
+- **Prusias Football** (https://www.youtube.com/channel/UCAn8Qhi51v-055hKhzW_5Xw), 3,340 subscribers (a size within
+  reach): 20 Shorts (Aug 2025-Jun 2026), median 1,772 (about 1.6 times our YouTube median), best 6,305 (Morecambe FC
+  shutting down), worst 200 (a Wigan career summary); news posts with no puzzle also did 1,100-3,500 (Masuaku 3,500, Okafor 2,600), so
+  the puzzle reading is loose. Origin and "real reason" titles do
+  well ("Why Did a Flag Cause Chaos in Turkey?" 5,083; "The Real Reason They're Called the Gunners" 2,004).
+- Counter-example: **Ball Clash 97** (3,900 subscribers), 20 "Name: Nickname" tribute Shorts in bursts, median 74 views.
+- Takeaways, by strength: (1) a named moment plus a sealed claim beats a name plus a tribute (three pages, consistent
+  with 23 Nov); matches our own 034/037 lead; (2) the origin or "real reason" behind something fans know (one page, plus
+  GoalLore on 23 Nov); (3) a live-news tie can lift reach (one page each). They say nothing about split-verdict
+  closings (no title is one), so 2 Dec rests on our data. Not for us: tribute bursts, others' match footage.
+- Routes tried: WebSearch for Instagram football-history pages (third-party NFL write-ups only, no counts); Instagram
+  not opened (no counts logged out); yt-dlp per-video data (web_safari, tv, mweb clients failed; ios worked); Social
+  Blade, vidIQ and vling not tried (assumed to sit behind bot checks; untested); five channels of 7-348 subscribers read and left out; two channels over
+  1M read for size only; TikTok not retried (done 23 Nov).
+
+**The four asks.**
+1. A head of social would stop counting likes as progress: 037 had 46 likes and 0 sends. They'd pick the stories a fan
+   forwards to win an argument and put the star and the contradiction in line one, as on the two posts that broke out.
+2. Rawest material: the per-post table. Seven of the 9 daily Reels since 21 Nov (033-041) stayed at 118-128 reached
+   on Instagram; the two that left the first batch (034, 037) both open on a "never/without" contradiction with a
+   famous name in line one (037 names two, 034 one).
+3. Methods: score the share test on 2 Dec from the 30 Nov snapshot, with and without 033 and 036; restore the gate log
+   before more Reels install; when test 1 runs, add "global star named in line one" to the pick (the evaluator's
+   proposal 9, tested over 7 posts, not adopted from 2 posts).
+4. Outside evidence: three YouTube pages favour a named moment with a sealed claim over tributes; Football Explained, in
+   our format at 38,200 subscribers, has a median of 11,354 views. Our own pattern is n=2-3 and was found after the fact:
+   a lead, not proof.
+
+**What works (kept by a test): none yet.** The share test's keep-or-drop is on Wednesday 2 Dec.
+
+**Next week's set-up (checked 30 Nov).**
+- **No test runs on 30 Nov-6 Dec, and the register now says so.** `test-2` (first 3 seconds) was down for these dates,
+  but it assumes test 1 ran first, test 1 is still postponed, and stories 042-048 were picked and built before this check
+  with no `feeling` or `opening` tags and no rotation of opening types (045-048 built today, cc4b07f, before this check). `data/experiments.json` `test-2` is set to
+  "postponed" with the reason; its dates, stories and bar are unchanged and must be rewritten before it runs. The
+  share-test blocks stay in the skill until 2 Dec, so 042-048 (hooks and split-verdict closings on 042, 043, 045, 046,
+  048; 047 a yes/no verdict) are an extra look at that skill, reported but never scored as test 2.
+- Two open slots: 2 Dec (044 Marta quiz, cancelled 18 Nov) and 11 Dec (053, cancelled); `npm run verify` warns on both.
+  `docs/posting-format.md` line 17 still lists "Guess the legend every 9 days", which the owner cancelled on 18 Nov.
+- Test 3: a new 055 (Zico v Messi, 13 Dec) is in the working tree but not committed (the old 055, Lily Parr, moves to
+  058, also uncommitted); the register's test-3 entry stays `storiesConfirmed: false` and must be corrected before 7 Dec. Open.
+- **For the owner (needs a yes before anything is registered):** (a) new dates. The Reels for 045-054 are already built
+  (commit cc4b07f), so test 1 (story pick by feeling, plus the sendability line) can only run cleanly on 7-13 Dec if
+  049-055 are re-picked or re-tagged and rebuilt where they don't fit. Proposal: test 1 on 27 Dec-2 Jan, the first
+  week not yet built; test 2 the week after; test 4 (countdown) unchanged on 17-26 Dec; test 3 (Threads only) on
+  7-13 Dec as registered, because it adds Threads text posts and touches no Reel; (b) gate the
+  queued Reels 043 and 045-054 with the reel-evaluator before they post, and stop installs without logged gates
+  (proposals 4 and 7); (c) the rubric proposals above.
+
+**Checked.** Growth-verifier, three rounds on 30 Nov. Round 1 reran `npm run scoreboard` and recomputed the week table,
+the per-post table, followers, the share-test interim and the eval-log outcomes (all four checksum-matched), and
+spot-checked the benchmark figures with yt-dlp: every number reproduced; it failed on 13 wording points (format split,
+the YouTube history, 034's star count, the "11 of 13" count, 037's late TikTok/YouTube post, benchmark durations, dates
+and question titles, the share floor's source, eval-log copy-paste, build-date wording, the 055 status). Round 2 failed
+on leftovers in the draft notes only. Round 3 PASS. Not checked: the 30 Nov snapshot (not landed by 04:56Z; 040's 48 h
+score and the share-test verdict wait for 2 Dec), TikTok and YouTube Studio (owner's login), exact benchmark medians
+(rounded counts only).

@@ -624,31 +624,29 @@
    "Before install: story mdx hook ('He finished a Cup final with a broken neck.') and question ('Is there a player you were taught to dislike...') must be set to line 0 and line 9.",
    "Gate 1 risk for the owner: lessons.md records the owner rejecting a Trautmann Reel on 7 Nov ('don't know him'); no free photo of the 1956 final on Commons (F1/F3 risk at gate 3; Pinterest route allowed)."
   ],
-  "owner_verdict": "not found (searched 23 Nov: docs/growth-log.md, git log messages since 16 Nov, owner-taste.md, lessons.md, story-development.md, docs/fact-checks, sample-folder PROVENANCE and gate3 files)",
+  "owner_verdict": "not found (re-searched 30 Nov: git log messages since 21 Nov on all branches, owner-taste.md (unchanged since 19 Nov), lessons.md, story-development.md, docs/growth-log.md, docs/incidents, drafts/*, sample-folder PROVENANCE/CHECK files). The 7 Nov owner rejection of a Trautmann sample is an earlier, different build, not this script.",
   "outcome": {
    "posted_as": "story 033 bert-trautmann-broken-neck-final: Facebook reel 1700431448148242, Instagram and Threads 2026-11-21T02:02Z (data/sent.json)",
    "mapping_evidence": "sent.json reel sha1 1b88599f284aa25bb5342cac74ee99132d8fdb50 = sha1 of ~/Developer/football-stories-samples/story-033/final.mp4; its lines.json is the 10-line script scored here, unchanged",
-   "snapshot": "NOT SCORED YET: data/metrics/2026-11-22.json was read 35.0 h after posting; score from data/metrics/2026-11-23.json when it exists",
-   "provisional_35h_from_2026-11-22_snapshot": {
-    "instagram": {
-     "reach": 127,
-     "views": 152,
-     "likes": 1,
-     "shares": 0,
-     "saves": 0,
-     "skip_rate_pct": 45.2,
-     "avg_watch_s": 12.2
-    },
-    "facebook": {
-     "plays": 263,
-     "reactions": 0,
-     "shares": 0
-    },
-    "threads": {
-     "views": 5,
-     "likes": 0,
-     "reposts": 0
-    }
+   "snapshot": "data/metrics/2026-11-23.json (read 2026-11-23T15:42Z, 61.6 h after the Instagram post)",
+   "instagram": {
+    "reach": 127,
+    "views": 152,
+    "likes": 1,
+    "shares": 0,
+    "saves": 0,
+    "skip_rate_pct": 45.2,
+    "avg_watch_s": 12.2
+   },
+   "facebook": {
+    "plays": 264,
+    "reactions": 0,
+    "shares": 0
+   },
+   "threads": {
+    "views": 5,
+    "likes": 0,
+    "reposts": 0
    },
    "tiktok": {
     "views": 578,
@@ -666,13 +664,11 @@
     "age_h": 50.5,
     "source": "live.json at origin/live-stats e5b341e"
    },
-   "instagram_live_json_50h": {
-    "views": 152,
-    "likes": 1,
-    "shares": 0,
-    "read_at": "2026-11-23T04:37:47Z"
-   },
-   "method": "Scored at the first daily snapshot at least 48 h after posting (scripts/scoreboard.ts, data/experiments.json 'scoring'). Facebook plays = snapshot 'views' (excl. replays), reactions = snapshot 'likes'. TikTok/YouTube from live.json versions kept in the local reflog of origin/live-stats (the branch keeps one commit); first read at least 48 h old. YouTube shares come from live.json only and were never checked in Studio."
+   "method": "Scored at the first daily snapshot at least 48 h after posting (scripts/scoreboard.ts, data/experiments.json 'scoring'). Facebook plays = snapshot 'views' (excl. replays), reactions = snapshot 'likes'. TikTok/YouTube from the first live.json read at least 48 h after that network's own post time, taken from the local reflog of origin/live-stats (the branch keeps one commit). YouTube shares come from live.json only and were never checked in Studio. Filled at the 30 Nov review.",
+   "instagram_shares_per_1000_reached": 0.0,
+   "all_networks_shares_per_1000": 1.12,
+   "all_networks_note": "2 shares+reposts / 1788 (IG reach + FB plays + Threads views + TikTok views + YouTube views)",
+   "was_provisional": "23 Nov: provisional at 35 h from the 2026-11-22 snapshot (IG reach 127, FB 263 plays); final values above."
   }
  },
  {
@@ -718,33 +714,52 @@
    "Before install: mdx hook and question must be set to line 0 and the closing question.",
    "Risk note: Mbappe passed Giroud's record on 16 Jun 2026 (fact check C12). Past tense 'was his alone' is correct and must stay; expect comments."
   ],
-  "owner_verdict": "not found (searched 23 Nov: docs/growth-log.md, git log messages since 16 Nov, owner-taste.md, lessons.md, story-development.md, docs/fact-checks, sample-folder PROVENANCE and gate3 files). The Defoe-page decision flagged in fixes was not recorded either; the page posted as 'Defoe v Giroud'.",
+  "owner_verdict": "not found (re-searched 30 Nov: git log messages since 21 Nov on all branches, owner-taste.md (unchanged since 19 Nov), lessons.md, story-development.md, docs/growth-log.md, docs/incidents, drafts/*, sample-folder PROVENANCE/CHECK files). The Defoe-page decision is still unrecorded; the page posted as 'Defoe v Giroud'.",
   "outcome": {
    "posted_as": "story 034 defoe-v-giroud-22-november: Facebook reel 1481754780598301, Instagram and Threads 2026-11-22T02:02Z (data/sent.json)",
    "mapping_evidence": "sent.json reel sha1 20a9b8b8210beb5ffa889dc3abdc5f93bfefd3ff = sha1 of ~/Developer/football-stories-samples/story-034/final.mp4; its lines.json is this script with the fix applied (line 8 'Not bad for a striker...' deleted). Page title stayed 'Defoe v Giroud' (the F7 risk flagged above)",
-   "snapshot": "NOT SCORED YET: data/metrics/2026-11-22.json was read 11.0 h after posting; score from data/metrics/2026-11-24.json",
-   "provisional_11h_from_2026-11-22_snapshot": {
-    "instagram": {
-     "reach": 508,
-     "views": 585,
-     "likes": 15,
-     "shares": 1,
-     "saves": 4,
-     "skip_rate_pct": 29.4,
-     "avg_watch_s": 17.9
-    },
-    "facebook": {
-     "plays": 294,
-     "reactions": 2,
-     "shares": 0
-    },
-    "threads": {
-     "views": 13,
-     "likes": 0,
-     "reposts": 0
-    }
+   "snapshot": "data/metrics/2026-11-24.json (read 2026-11-24T15:32Z, 61.5 h after the Instagram post)",
+   "instagram": {
+    "reach": 512,
+    "views": 590,
+    "likes": 15,
+    "shares": 1,
+    "saves": 4,
+    "skip_rate_pct": 29.7,
+    "avg_watch_s": 17.7
    },
-   "method": "Scored at the first daily snapshot at least 48 h after posting (scripts/scoreboard.ts, data/experiments.json 'scoring'). Facebook plays = snapshot 'views' (excl. replays), reactions = snapshot 'likes'. TikTok/YouTube from live.json versions kept in the local reflog of origin/live-stats (the branch keeps one commit); first read at least 48 h old. YouTube shares come from live.json only and were never checked in Studio."
+   "facebook": {
+    "plays": 899,
+    "reactions": 3,
+    "shares": 0
+   },
+   "threads": {
+    "views": 13,
+    "likes": 0,
+    "reposts": 0
+   },
+   "tiktok": {
+    "views": 334,
+    "likes": 8,
+    "shares": 0,
+    "read_at": "2026-11-24T02:11:14Z",
+    "age_h": 48.1,
+    "source": "live.json at origin/live-stats 9f5c414 (reflog)"
+   },
+   "youtube": {
+    "views": 1230,
+    "likes": 12,
+    "shares": 0,
+    "read_at": "2026-11-24T02:11:14Z",
+    "age_h": 48.1,
+    "source": "live.json at origin/live-stats 9f5c414 (reflog)"
+   },
+   "method": "Scored at the first daily snapshot at least 48 h after posting (scripts/scoreboard.ts, data/experiments.json 'scoring'). Facebook plays = snapshot 'views' (excl. replays), reactions = snapshot 'likes'. TikTok/YouTube from the first live.json read at least 48 h after that network's own post time, taken from the local reflog of origin/live-stats (the branch keeps one commit). YouTube shares come from live.json only and were never checked in Studio. Filled at the 30 Nov review.",
+   "scored_words_note": "The logged 12/14 is the pre-fix script; the posted lines.json has the fix (line 8 deleted, 150 words), projected 14 but never re-scored.",
+   "instagram_shares_per_1000_reached": 1.95,
+   "all_networks_shares_per_1000": 0.33,
+   "all_networks_note": "1 shares+reposts / 2988 (IG reach + FB plays + Threads views + TikTok views + YouTube views)",
+   "was_provisional": "23 Nov: provisional at 11 h (IG reach 508, 1 share, 4 saves); final values above."
   }
  },
  {
@@ -838,8 +853,52 @@
    "story-036 has no PROVENANCE.md (the other three do): write it before build.",
    "Barton tweet reads '1' in the original: caption must show it as tweeted."
   ],
-  "owner_verdict": "not found (searched 23 Nov: docs/growth-log.md, git log messages since 16 Nov, owner-taste.md, lessons.md, story-development.md, docs/fact-checks, sample-folder PROVENANCE and gate3 files)",
-  "outcome": "not posted yet: built in commit 83280f5 with all four script fixes applied (story-036/lines.json); story 036 is dated 2026-11-24; first 48 h snapshot will be 2026-11-26. Not re-scored after the fixes."
+  "owner_verdict": "not found (re-searched 30 Nov: git log messages since 21 Nov on all branches, owner-taste.md (unchanged since 19 Nov), lessons.md, story-development.md, docs/growth-log.md, docs/incidents, drafts/*, sample-folder PROVENANCE/CHECK files).",
+  "outcome": {
+   "posted_as": "story 036 aguero-9320-manchester-city-2012: Facebook reel 2388693101921054, Instagram and Threads 2026-11-24T00:03Z (data/sent.json)",
+   "mapping_evidence": "sent.json reel sha1 44e528d9f3447f4e2daa960da6c01906343f2058 = sha1 of ~/Developer/football-stories-samples/story-036/final.mp4 (checked 30 Nov). Its lines.json carries the evaluator's fixes (line 0 'Man City had forty-four shots. They went into stoppage time losing.', Hughes line gone, 9 lines, 126 words).",
+   "snapshot": "data/metrics/2026-11-26.json (read 2026-11-26T14:46Z, 62.7 h after the Instagram post)",
+   "instagram": {
+    "reach": 128,
+    "views": 142,
+    "likes": 0,
+    "shares": 0,
+    "saves": 0,
+    "skip_rate_pct": 54.3,
+    "avg_watch_s": 16.8
+   },
+   "facebook": {
+    "plays": 208,
+    "reactions": 1,
+    "shares": 0
+   },
+   "threads": {
+    "views": 26,
+    "likes": 0,
+    "reposts": 0
+   },
+   "tiktok": {
+    "views": 343,
+    "likes": 5,
+    "shares": 0,
+    "read_at": "2026-11-26T00:58:05Z",
+    "age_h": 48.7,
+    "source": "live.json at origin/live-stats 919966b (reflog)"
+   },
+   "youtube": {
+    "views": 334,
+    "likes": 2,
+    "shares": 0,
+    "read_at": "2026-11-26T00:58:05Z",
+    "age_h": 48.7,
+    "source": "live.json at origin/live-stats 919966b (reflog)"
+   },
+   "method": "Scored at the first daily snapshot at least 48 h after posting (scripts/scoreboard.ts, data/experiments.json 'scoring'). Facebook plays = snapshot 'views' (excl. replays), reactions = snapshot 'likes'. TikTok/YouTube from the first live.json read at least 48 h after that network's own post time, taken from the local reflog of origin/live-stats (the branch keeps one commit). YouTube shares come from live.json only and were never checked in Studio. Filled at the 30 Nov review.",
+   "scored_words_note": "Posted after a FAILED gate 2 (12/14, S1=1, S3=1) with the fixes applied but never re-scored (the fix list said 'Re-score after the edit'). No gate 3 score found.",
+   "instagram_shares_per_1000_reached": 0.0,
+   "all_networks_shares_per_1000": 0.0,
+   "all_networks_note": "0 shares+reposts / 1039 (IG reach + FB plays + Threads views + TikTok views + YouTube views)"
+  }
  },
  {
   "story": "037 (story-037, Best v Maradona)",
@@ -885,7 +944,51 @@
    "Before install: story mdx hook is still 'Same date, 15 years apart: football lost George Best and Diego Maradona. Best or Maradona?' and must be set to line 0; question already matches line 8. PROVENANCE also proposes feeling: other -> paradox (test 1).",
    "Style note, not scored: tense shifts (lines 2-3 present 'scores', 'wins'; lines 4-7 past). Fine to leave since voice is in progress."
   ],
-  "owner_verdict": "not found (searched 23 Nov: docs/growth-log.md, git log messages since 16 Nov, owner-taste.md, lessons.md, story-development.md, docs/fact-checks, sample-folder PROVENANCE and gate3 files)",
-  "outcome": "not posted yet: built in commit 83280f5; story 037 is dated 2026-11-25; first 48 h snapshot will be 2026-11-27."
+  "owner_verdict": "not found (re-searched 30 Nov: git log messages since 21 Nov on all branches, owner-taste.md (unchanged since 19 Nov), lessons.md, story-development.md, docs/growth-log.md, docs/incidents, drafts/*, sample-folder PROVENANCE/CHECK files).",
+  "outcome": {
+   "posted_as": "story 037 best-v-maradona-25-november: Facebook reel 1154243477090205, Instagram and Threads 2026-11-25T00:03Z; TikTok and YouTube 04:12-04:14Z, four hours late (Zernio records 08787aa, d6374fc) (data/sent.json, live.json)",
+   "mapping_evidence": "sent.json reel sha1 18257b2876959d89a540bbee4452a7f1a0af1ea7 = sha1 of ~/Developer/football-stories-samples/story-037/final.mp4 (checked 30 Nov); lines.json line 0 and last line are the scored lines 0 and 8.",
+   "snapshot": "data/metrics/2026-11-27.json (read 2026-11-27T14:44Z, 62.7 h after the Instagram post)",
+   "instagram": {
+    "reach": 1209,
+    "views": 1459,
+    "likes": 46,
+    "shares": 0,
+    "saves": 1,
+    "skip_rate_pct": 33.0,
+    "avg_watch_s": 18.2
+   },
+   "facebook": {
+    "plays": 197,
+    "reactions": 0,
+    "shares": 0
+   },
+   "threads": {
+    "views": 6,
+    "likes": 0,
+    "reposts": 0
+   },
+   "tiktok": {
+    "views": 111,
+    "likes": 10,
+    "shares": 0,
+    "read_at": "2026-11-28T00:11:53Z",
+    "age_h": 68.0,
+    "source": "live.json at origin/live-stats 6f2746e (reflog); the reads before it were 44.8-45.9 h old, none between 48 and 68 h"
+   },
+   "youtube": {
+    "views": 1008,
+    "likes": 14,
+    "shares": 0,
+    "read_at": "2026-11-28T00:11:53Z",
+    "age_h": 68.0,
+    "source": "live.json at origin/live-stats 6f2746e (reflog)"
+   },
+   "method": "Scored at the first daily snapshot at least 48 h after posting (scripts/scoreboard.ts, data/experiments.json 'scoring'). Facebook plays = snapshot 'views' (excl. replays), reactions = snapshot 'likes'. TikTok/YouTube from the first live.json read at least 48 h after that network's own post time, taken from the local reflog of origin/live-stats (the branch keeps one commit). YouTube shares come from live.json only and were never checked in Studio. Filled at the 30 Nov review.",
+   "note": "Second 'high reach, no shares' case after Zidane 908: 1,209 reached on Instagram, 0 shares on all five networks.",
+   "instagram_shares_per_1000_reached": 0.0,
+   "all_networks_shares_per_1000": 0.0,
+   "all_networks_note": "0 shares+reposts / 2531 (IG reach + FB plays + Threads views + TikTok views + YouTube views)"
+  }
  }
 ]
