@@ -1264,6 +1264,31 @@
       "at": "2026-12-01T00:02:31.109Z",
       "detail": "thread 18104971808535524 (cards, Reel in reply, topic Football)",
       "story": "raul-v-messi-1-december"
+    },
+    {
+      "number": 70,
+      "network": "facebook",
+      "status": "posted",
+      "at": "2026-12-02T00:02:43.609Z",
+      "detail": "posted reel 1545684450731455 (music: sports-documentary)",
+      "story": "oli-mcburnie-hull-city",
+      "reel": "d7b6730c3b1ccc02765fa1a277dfb18489b6d45e"
+    },
+    {
+      "number": 70,
+      "network": "instagram",
+      "status": "posted",
+      "at": "2026-12-02T00:02:43.609Z",
+      "detail": "reel media 18034025873906268",
+      "story": "oli-mcburnie-hull-city"
+    },
+    {
+      "number": 70,
+      "network": "threads",
+      "status": "posted",
+      "at": "2026-12-02T00:02:43.609Z",
+      "detail": "thread 18505103014096070 (cards, Reel in reply, topic Football)",
+      "story": "oli-mcburnie-hull-city"
     }
   ]
 }
