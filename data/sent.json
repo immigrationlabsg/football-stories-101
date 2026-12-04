@@ -1314,6 +1314,31 @@
       "at": "2026-12-03T00:02:43.950Z",
       "detail": "thread 17996648928026507 (cards, Reel in reply, topic Football)",
       "story": "luka-modric-worst-signing-ballon-dor"
+    },
+    {
+      "number": 72,
+      "network": "facebook",
+      "status": "posted",
+      "at": "2026-12-04T00:02:36.130Z",
+      "detail": "posted reel 1668195904754132 (music: sports-documentary)",
+      "story": "paul-mcgrath-united-offer-villa-god",
+      "reel": "2f41ff0bf8fb204376a1ed6b1680b6055697cef8"
+    },
+    {
+      "number": 72,
+      "network": "instagram",
+      "status": "posted",
+      "at": "2026-12-04T00:02:36.130Z",
+      "detail": "reel media 18172624855473966",
+      "story": "paul-mcgrath-united-offer-villa-god"
+    },
+    {
+      "number": 72,
+      "network": "threads",
+      "status": "posted",
+      "at": "2026-12-04T00:02:36.130Z",
+      "detail": "thread 18141518368656214 (cards, Reel in reply, topic Football)",
+      "story": "paul-mcgrath-united-offer-villa-god"
     }
   ]
 }
