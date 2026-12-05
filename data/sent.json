@@ -1339,6 +1339,31 @@
       "at": "2026-12-04T00:02:36.130Z",
       "detail": "thread 18141518368656214 (cards, Reel in reply, topic Football)",
       "story": "paul-mcgrath-united-offer-villa-god"
+    },
+    {
+      "number": 73,
+      "network": "facebook",
+      "status": "posted",
+      "at": "2026-12-05T02:02:29.983Z",
+      "detail": "posted reel 1610495744182734 (music: cinematic-trailer)",
+      "story": "andre-pierre-gignac-france-ten-mexico",
+      "reel": "772c27451c35b70232338acc09bc697b28bb2a77"
+    },
+    {
+      "number": 73,
+      "network": "instagram",
+      "status": "posted",
+      "at": "2026-12-05T02:02:29.983Z",
+      "detail": "reel media 18136135897764436",
+      "story": "andre-pierre-gignac-france-ten-mexico"
+    },
+    {
+      "number": 73,
+      "network": "threads",
+      "status": "posted",
+      "at": "2026-12-05T02:02:29.983Z",
+      "detail": "thread 18182927977446941 (cards, Reel in reply, topic Football)",
+      "story": "andre-pierre-gignac-france-ten-mexico"
     }
   ]
 }
