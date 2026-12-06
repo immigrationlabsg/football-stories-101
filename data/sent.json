@@ -1364,6 +1364,31 @@
       "at": "2026-12-05T02:02:29.983Z",
       "detail": "thread 18182927977446941 (cards, Reel in reply, topic Football)",
       "story": "andre-pierre-gignac-france-ten-mexico"
+    },
+    {
+      "number": 74,
+      "network": "facebook",
+      "status": "posted",
+      "at": "2026-12-06T02:02:45.113Z",
+      "detail": "posted reel 1938295883838677 (music: sports-documentary)",
+      "story": "morocco-spain-thousand-penalties",
+      "reel": "dc1aeb70ee8c46d8726aa85804950cc70923e7e4"
+    },
+    {
+      "number": 74,
+      "network": "instagram",
+      "status": "posted",
+      "at": "2026-12-06T02:02:45.113Z",
+      "detail": "reel media 18473648980191834",
+      "story": "morocco-spain-thousand-penalties"
+    },
+    {
+      "number": 74,
+      "network": "threads",
+      "status": "posted",
+      "at": "2026-12-06T02:02:45.113Z",
+      "detail": "thread 18113887601247563 (cards, Reel in reply, topic Football)",
+      "story": "morocco-spain-thousand-penalties"
     }
   ]
 }
