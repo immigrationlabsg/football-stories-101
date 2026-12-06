@@ -66,6 +66,10 @@ GUARD=()
 # A test can never post, push or start a run, whatever the model decides.
 [[ $MODE == test ]] && GUARD=(--disallowedTools "Bash(gh workflow:*)" "Bash(gh run rerun:*)" "Bash(gh run cancel:*)" "Bash(gh api:*)" "Bash(git push:*)" "Bash(git commit:*)" "Bash(curl:*)" "Edit" "Write")
 # The instruction goes in on stdin: --disallowedTools takes every argument after it.
+# Long-lived sign-in (claude setup-token, lasts a year), kept in the Mac's Keychain by ops/mac/save-token.sh. Without it
+# claude uses the normal sign-in, which ends after about a month: every job stopped on 3 Dec 2026.
+TOKEN=$(security find-generic-password -s fs101-claude-token -w 2>/dev/null)
+[[ -n $TOKEN ]] && export CLAUDE_CODE_OAUTH_TOKEN=$TOKEN
 OUT=$(print -r -- "$PROMPT" | claude -p --permission-mode auto "${GUARD[@]}" 2>&1)
 STATUS=$?
 print -r -- "$OUT" >> "$LOG"
