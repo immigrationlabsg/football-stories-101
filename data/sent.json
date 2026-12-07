@@ -1389,6 +1389,31 @@
       "at": "2026-12-06T02:02:45.113Z",
       "detail": "thread 18113887601247563 (cards, Reel in reply, topic Football)",
       "story": "morocco-spain-thousand-penalties"
+    },
+    {
+      "number": 75,
+      "network": "facebook",
+      "status": "posted",
+      "at": "2026-12-07T00:02:39.569Z",
+      "detail": "posted reel 1165525475861704 (music: cinematic-trailer) UNCONFIRMED: checking Facebook Reel 1165525475861704 failed: https://graph.facebook.com/v21.0/1165525475861704 responded 400: Unsupported get request. Object with ID '116552",
+      "story": "gattuso-lazio-top-with-spending-capped",
+      "reel": "5665c7b0e3eb9dafbacb867da47ca1250f4e61b0"
+    },
+    {
+      "number": 75,
+      "network": "instagram",
+      "status": "posted",
+      "at": "2026-12-07T00:02:39.569Z",
+      "detail": "reel media 18165858262501046",
+      "story": "gattuso-lazio-top-with-spending-capped"
+    },
+    {
+      "number": 75,
+      "network": "threads",
+      "status": "posted",
+      "at": "2026-12-07T00:02:39.569Z",
+      "detail": "thread 18105695858545204 (cards, Reel in reply, topic Football)",
+      "story": "gattuso-lazio-top-with-spending-capped"
     }
   ]
 }
