@@ -990,5 +990,835 @@
    "all_networks_shares_per_1000": 0.0,
    "all_networks_note": "0 shares+reposts / 2531 (IG reach + FB plays + Threads views + TikTok views + YouTube views)"
   }
+ },
+ {
+  "story": "070 (story-070, McBurnie)",
+  "gate": "1 pitch",
+  "date": "2026-12-01",
+  "scores": {
+   "P1": {
+    "score": 2,
+    "evidence": "Open loop passes taste (19 Nov rule); evaluator: honest no-way value closer to 1"
+   },
+   "P2": {
+    "score": 1,
+    "evidence": "Known in the UK, not a global name"
+   },
+   "P3": {
+    "score": 2,
+    "evidence": "Record signing, two relegations, free transfer, Wembley winner, PL streak"
+   },
+   "P4": {
+    "score": 2,
+    "evidence": "Split verdict (premise wrong: fixed)"
+   },
+   "P5": {
+    "score": 2,
+    "evidence": "BBC via AOL, Wikipedia, Sky"
+   }
+  },
+  "total": 9,
+  "bar": "8/10 with P1=2",
+  "pass": true,
+  "fixes": [
+   "Closing question premise wrong (signed Aug 2025): use \"McBurnie at thirty: late bloomer, or hot streak?\""
+  ],
+  "owner_verdict": "approved (script): 'script approved by the owner 1 Dec 2026 after independent evaluator review' (docs/fact-checks/070.md line 3, the project's words); finished Reel confirmed 2 Dec 2026 (commit b757290, data/new-style.json).",
+  "logged_note": "Transcribed at the 7 Dec 2026 review from an independent reel-evaluator report that was not logged at the time (~/Developer/football-stories-samples/batch-2dec/eval-A.md section 02); scores are that evaluator's, on the draft as written on 1 Dec, BEFORE its fixes. The words actually posted were edited per the fixes and never re-scored by an evaluator (the evaluator's post-fix total is a projection only).",
+  "projected_after_fixes": null,
+  "outcome": {
+   "posted_as": "story 070 oli-mcburnie-hull-city: Facebook reel 1545684450731455, Instagram and Threads 2026-12-02T00:02Z (data/sent.json)",
+   "mapping_evidence": "sent.json reel sha1 d7b6730c3b1ccc02765fa1a277dfb18489b6d45e = sha1 of ~/Developer/football-stories-samples/story-070/final.mp4 (checked 7 Dec). The posted words are the post-fix version, NOT the draft scored here; posted line 0: 'Oli McBurnie has never scored more than six goals in a Premier League season. It's December, and he already has five.'; last line: 'McBurnie at thirty: late bloomer, or hot streak?'.",
+   "snapshot": "data/metrics/2026-12-04.json (read 2026-12-04T05:43Z, 53.7 h after the Instagram post)",
+   "instagram": {
+    "reach": 301,
+    "views": 339,
+    "likes": 4,
+    "shares": 12,
+    "saves": 0,
+    "skip_rate_pct": 27.5,
+    "avg_watch_s": 14.8
+   },
+   "facebook": {
+    "plays": 247,
+    "reactions": 1,
+    "shares": 0
+   },
+   "threads": {
+    "views": 66,
+    "likes": 0,
+    "reposts": 0
+   },
+   "tiktok": {
+    "views": 402,
+    "likes": 11,
+    "shares": 1,
+    "read_at": "2026-12-04T02:10:30Z",
+    "age_h": 50.1,
+    "source": "live.json, local reflog of origin/live-stats"
+   },
+   "youtube": {
+    "views": 1233,
+    "likes": 17,
+    "shares": 0,
+    "read_at": "2026-12-04T02:10:30Z",
+    "age_h": 50.1,
+    "source": "live.json, local reflog of origin/live-stats"
+   },
+   "method": "First daily snapshot at least 48 h after the Instagram post (data/metrics read_at); Facebook plays = snapshot views, reactions = likes. TikTok/YouTube from the first live.json read at least 48 h after that network's own post time. Computed by script (/tmp/evalrev/outcomes.py), not by hand. Filled at the 7 Dec review.",
+   "instagram_shares_per_1000_reached": 39.87,
+   "all_networks_shares_per_1000": 5.78,
+   "all_networks_note": "13 shares+reposts / 2249 (IG reach + FB plays + Threads views + TikTok views + YouTube views)"
+  }
+ },
+ {
+  "story": "070 (story-070, McBurnie)",
+  "gate": "2 script",
+  "date": "2026-12-01",
+  "scores": {
+   "S1": {
+    "score": 2,
+    "evidence": "Two short sentences, one figure each, Pochettino shape"
+   },
+   "S2": {
+    "score": 2,
+    "evidence": "Line 1 is the 2019 record move"
+   },
+   "S3": {
+    "score": 2,
+    "evidence": "No side facts"
+   },
+   "S4": {
+    "score": 1,
+    "evidence": "Best of six, first La Liga goal in April, EFL fee ban; one point off for the misleading verbatim quote in line 4"
+   },
+   "S5": {
+    "score": 2,
+    "evidence": "Line 8 returns to six and the Forest game"
+   },
+   "S6": {
+    "score": 2,
+    "evidence": "Both six and five told"
+   },
+   "S7": {
+    "score": 2,
+    "evidence": "156 words; tight against music end_src"
+   }
+  },
+  "total": 13,
+  "bar": "12/14 with S1,S3=2",
+  "pass": true,
+  "fixes": [
+   "Line 4 to reported speech: \"Leaving for Spain, he thought his Premier League days were over.\"",
+   "Line 9 and question: \"McBurnie at thirty: late bloomer, or hot streak?\"",
+   "Evaluator share rank: 3 of 4 (\"a neat stat, not a no way\"; would send only to a Hull or Sheffield United mate)"
+  ],
+  "owner_verdict": "approved (script): 'script approved by the owner 1 Dec 2026 after independent evaluator review' (docs/fact-checks/070.md line 3, the project's words); finished Reel confirmed 2 Dec 2026 (commit b757290, data/new-style.json).",
+  "logged_note": "Transcribed at the 7 Dec 2026 review from an independent reel-evaluator report that was not logged at the time (~/Developer/football-stories-samples/batch-2dec/eval-A.md section 02); scores are that evaluator's, on the draft as written on 1 Dec, BEFORE its fixes. The words actually posted were edited per the fixes and never re-scored by an evaluator (the evaluator's post-fix total is a projection only).",
+  "projected_after_fixes": "14/14",
+  "outcome": {
+   "posted_as": "story 070 oli-mcburnie-hull-city: Facebook reel 1545684450731455, Instagram and Threads 2026-12-02T00:02Z (data/sent.json)",
+   "mapping_evidence": "sent.json reel sha1 d7b6730c3b1ccc02765fa1a277dfb18489b6d45e = sha1 of ~/Developer/football-stories-samples/story-070/final.mp4 (checked 7 Dec). The posted words are the post-fix version, NOT the draft scored here; posted line 0: 'Oli McBurnie has never scored more than six goals in a Premier League season. It's December, and he already has five.'; last line: 'McBurnie at thirty: late bloomer, or hot streak?'.",
+   "snapshot": "data/metrics/2026-12-04.json (read 2026-12-04T05:43Z, 53.7 h after the Instagram post)",
+   "instagram": {
+    "reach": 301,
+    "views": 339,
+    "likes": 4,
+    "shares": 12,
+    "saves": 0,
+    "skip_rate_pct": 27.5,
+    "avg_watch_s": 14.8
+   },
+   "facebook": {
+    "plays": 247,
+    "reactions": 1,
+    "shares": 0
+   },
+   "threads": {
+    "views": 66,
+    "likes": 0,
+    "reposts": 0
+   },
+   "tiktok": {
+    "views": 402,
+    "likes": 11,
+    "shares": 1,
+    "read_at": "2026-12-04T02:10:30Z",
+    "age_h": 50.1,
+    "source": "live.json, local reflog of origin/live-stats"
+   },
+   "youtube": {
+    "views": 1233,
+    "likes": 17,
+    "shares": 0,
+    "read_at": "2026-12-04T02:10:30Z",
+    "age_h": 50.1,
+    "source": "live.json, local reflog of origin/live-stats"
+   },
+   "method": "First daily snapshot at least 48 h after the Instagram post (data/metrics read_at); Facebook plays = snapshot views, reactions = likes. TikTok/YouTube from the first live.json read at least 48 h after that network's own post time. Computed by script (/tmp/evalrev/outcomes.py), not by hand. Filled at the 7 Dec review.",
+   "instagram_shares_per_1000_reached": 39.87,
+   "all_networks_shares_per_1000": 5.78,
+   "all_networks_note": "13 shares+reposts / 2249 (IG reach + FB plays + Threads views + TikTok views + YouTube views)"
+  }
+ },
+ {
+  "story": "071 (story-071, Modric)",
+  "gate": "1 pitch",
+  "date": "2026-12-01",
+  "scores": {
+   "P1": {
+    "score": 1,
+    "evidence": "Hook gives away the name; worst-signing angle re-shared often (SportBible 2018, 2022)"
+   },
+   "P2": {
+    "score": 2,
+    "evidence": "Global name, Ballon d'Or anniversary"
+   },
+   "P3": {
+    "score": 2,
+    "evidence": "Worst signing to best player"
+   },
+   "P4": {
+    "score": 2,
+    "evidence": "Split verdict: right call or robbery"
+   },
+   "P5": {
+    "score": 2,
+    "evidence": "IBTimes UK, Planet Football"
+   }
+  },
+  "total": 9,
+  "bar": "8/10 with P1=2",
+  "pass": false,
+  "fixes": [
+   "Open-loop hook; Old Trafford 2013 turning point replaces the Hajduk/refugee lines; projected Gate 1 10/10"
+  ],
+  "owner_verdict": "approved (script): 'script approved by the owner 1 Dec 2026 after independent evaluator review' (docs/fact-checks/071.md line 3, the project's words); finished Reel confirmed 2 Dec 2026 (commit b757290, data/new-style.json).",
+  "logged_note": "Transcribed at the 7 Dec 2026 review from an independent reel-evaluator report that was not logged at the time (~/Developer/football-stories-samples/batch-2dec/eval-C.md section 03); scores are that evaluator's, on the draft as written on 1 Dec, BEFORE its fixes. The words actually posted were edited per the fixes and never re-scored by an evaluator (the evaluator's post-fix total is a projection only).",
+  "projected_after_fixes": "10/10",
+  "outcome": {
+   "posted_as": "story 071 luka-modric-worst-signing-ballon-dor: Facebook reel 1796280411485682, Instagram and Threads 2026-12-03T00:02Z (data/sent.json)",
+   "mapping_evidence": "sent.json reel sha1 03d1337656ae1772677f214d05e382260d76f089 = sha1 of ~/Developer/football-stories-samples/story-071/final.mp4 (checked 7 Dec). The posted words are the post-fix version, NOT the draft scored here; posted line 0: 'Marca's readers voted him Spain's worst signing. Six years later, he won the Ballon d'Or. Which game turned it?'; last line: 'Modrić over Ronaldo in 2018: right call, or robbery?'.",
+   "snapshot": "data/metrics/2026-12-05.json (read 2026-12-05T13:59Z, 62.0 h after the Instagram post)",
+   "instagram": {
+    "reach": 161,
+    "views": 171,
+    "likes": 3,
+    "shares": 0,
+    "saves": 0,
+    "skip_rate_pct": 41.5,
+    "avg_watch_s": 12.8
+   },
+   "facebook": {
+    "plays": 196,
+    "reactions": 2,
+    "shares": 0
+   },
+   "threads": {
+    "views": 12,
+    "likes": 1,
+    "reposts": 0
+   },
+   "tiktok": {
+    "views": 245,
+    "likes": 3,
+    "shares": 0,
+    "read_at": "2026-12-05T02:07:34Z",
+    "age_h": 50.0,
+    "source": "live.json, local reflog of origin/live-stats"
+   },
+   "youtube": {
+    "views": 4,
+    "likes": 0,
+    "shares": 0,
+    "read_at": "2026-12-05T02:07:34Z",
+    "age_h": 50.0,
+    "source": "live.json, local reflog of origin/live-stats"
+   },
+   "method": "First daily snapshot at least 48 h after the Instagram post (data/metrics read_at); Facebook plays = snapshot views, reactions = likes. TikTok/YouTube from the first live.json read at least 48 h after that network's own post time. Computed by script (/tmp/evalrev/outcomes.py), not by hand. Filled at the 7 Dec review.",
+   "instagram_shares_per_1000_reached": 0.0,
+   "all_networks_shares_per_1000": 0.0,
+   "all_networks_note": "0 shares+reposts / 618 (IG reach + FB plays + Threads views + TikTok views + YouTube views)"
+  }
+ },
+ {
+  "story": "071 (story-071, Modric)",
+  "gate": "2 script",
+  "date": "2026-12-01",
+  "scores": {
+   "S1": {
+    "score": 2,
+    "evidence": "One open-loop question, one hard fact, 20 words"
+   },
+   "S2": {
+    "score": 2,
+    "evidence": "Line 1: Summer 2012, Real sign Modric"
+   },
+   "S3": {
+    "score": 1,
+    "evidence": "Lines 3-4 flashback detour (Hajduk, refugee years)"
+   },
+   "S4": {
+    "score": 2,
+    "evidence": "Eight starts at the poll, Marca vote, corner for Ramos 93rd minute"
+   },
+   "S5": {
+    "score": 2,
+    "evidence": "Line 9 ties back to the worst signing"
+   },
+   "S6": {
+    "score": 1,
+    "evidence": "Body never shows the turn from flop to starter"
+   },
+   "S7": {
+    "score": 2,
+    "evidence": "156 words"
+   }
+  },
+  "total": 12,
+  "bar": "12/14 with S1,S3=2",
+  "pass": false,
+  "fixes": [
+   "Cut lines 3-4; add Old Trafford March 2013 as the turning point (Al Jazeera, Goal Spain); projected 14/14, 144 words"
+  ],
+  "owner_verdict": "approved (script): 'script approved by the owner 1 Dec 2026 after independent evaluator review' (docs/fact-checks/071.md line 3, the project's words); finished Reel confirmed 2 Dec 2026 (commit b757290, data/new-style.json).",
+  "logged_note": "Transcribed at the 7 Dec 2026 review from an independent reel-evaluator report that was not logged at the time (~/Developer/football-stories-samples/batch-2dec/eval-C.md section 03); scores are that evaluator's, on the draft as written on 1 Dec, BEFORE its fixes. The words actually posted were edited per the fixes and never re-scored by an evaluator (the evaluator's post-fix total is a projection only).",
+  "projected_after_fixes": "14/14",
+  "outcome": {
+   "posted_as": "story 071 luka-modric-worst-signing-ballon-dor: Facebook reel 1796280411485682, Instagram and Threads 2026-12-03T00:02Z (data/sent.json)",
+   "mapping_evidence": "sent.json reel sha1 03d1337656ae1772677f214d05e382260d76f089 = sha1 of ~/Developer/football-stories-samples/story-071/final.mp4 (checked 7 Dec). The posted words are the post-fix version, NOT the draft scored here; posted line 0: 'Marca's readers voted him Spain's worst signing. Six years later, he won the Ballon d'Or. Which game turned it?'; last line: 'Modrić over Ronaldo in 2018: right call, or robbery?'.",
+   "snapshot": "data/metrics/2026-12-05.json (read 2026-12-05T13:59Z, 62.0 h after the Instagram post)",
+   "instagram": {
+    "reach": 161,
+    "views": 171,
+    "likes": 3,
+    "shares": 0,
+    "saves": 0,
+    "skip_rate_pct": 41.5,
+    "avg_watch_s": 12.8
+   },
+   "facebook": {
+    "plays": 196,
+    "reactions": 2,
+    "shares": 0
+   },
+   "threads": {
+    "views": 12,
+    "likes": 1,
+    "reposts": 0
+   },
+   "tiktok": {
+    "views": 245,
+    "likes": 3,
+    "shares": 0,
+    "read_at": "2026-12-05T02:07:34Z",
+    "age_h": 50.0,
+    "source": "live.json, local reflog of origin/live-stats"
+   },
+   "youtube": {
+    "views": 4,
+    "likes": 0,
+    "shares": 0,
+    "read_at": "2026-12-05T02:07:34Z",
+    "age_h": 50.0,
+    "source": "live.json, local reflog of origin/live-stats"
+   },
+   "method": "First daily snapshot at least 48 h after the Instagram post (data/metrics read_at); Facebook plays = snapshot views, reactions = likes. TikTok/YouTube from the first live.json read at least 48 h after that network's own post time. Computed by script (/tmp/evalrev/outcomes.py), not by hand. Filled at the 7 Dec review.",
+   "instagram_shares_per_1000_reached": 0.0,
+   "all_networks_shares_per_1000": 0.0,
+   "all_networks_note": "0 shares+reposts / 618 (IG reach + FB plays + Threads views + TikTok views + YouTube views)"
+  }
+ },
+ {
+  "story": "072 (story-072, McGrath)",
+  "gate": "1 pitch",
+  "date": "2026-12-01",
+  "scores": {
+   "P1": {
+    "score": 2,
+    "evidence": "Paid to quit, then best player in England"
+   },
+   "P2": {
+    "score": 1,
+    "evidence": "Known in UK and Ireland"
+   },
+   "P3": {
+    "score": 2,
+    "evidence": "Clear setback to triumph"
+   },
+   "P4": {
+    "score": 2,
+    "evidence": "Ferguson: right call, or a mistake?"
+   },
+   "P5": {
+    "score": 2,
+    "evidence": "Telegraph via Yahoo, These Football Times, Balls.ie"
+   }
+  },
+  "total": 9,
+  "bar": "8/10 with P1=2",
+  "pass": true,
+  "fixes": [],
+  "owner_verdict": "approved (script): 'script approved by the owner 1 Dec 2026 after independent evaluator review' (docs/fact-checks/072.md line 3, the project's words); finished Reel confirmed 2 Dec 2026 (commit b757290, data/new-style.json).",
+  "logged_note": "Transcribed at the 7 Dec 2026 review from an independent reel-evaluator report that was not logged at the time (~/Developer/football-stories-samples/batch-2dec/eval-A.md section 04); scores are that evaluator's, on the draft as written on 1 Dec, BEFORE its fixes. The words actually posted were edited per the fixes and never re-scored by an evaluator (the evaluator's post-fix total is a projection only).",
+  "projected_after_fixes": null,
+  "outcome": {
+   "posted_as": "story 072 paul-mcgrath-united-offer-villa-god: Facebook reel 1668195904754132, Instagram and Threads 2026-12-04T00:02Z (data/sent.json)",
+   "mapping_evidence": "sent.json reel sha1 2f41ff0bf8fb204376a1ed6b1680b6055697cef8 = sha1 of ~/Developer/football-stories-samples/story-072/final.mp4 (checked 7 Dec). The posted words are the post-fix version, NOT the draft scored here; posted line 0: 'Manchester United offered Paul McGrath £100,000 to quit. Four years later, his fellow pros voted him the best in England.'; last line: 'Ferguson letting McGrath go: right call, or a mistake?'.",
+   "snapshot": "data/metrics/2026-12-06.json (read 2026-12-06T14:11Z, 62.2 h after the Instagram post)",
+   "instagram": {
+    "reach": 109,
+    "views": 122,
+    "likes": 1,
+    "shares": 0,
+    "saves": 0,
+    "skip_rate_pct": 46.3,
+    "avg_watch_s": 8.0
+   },
+   "facebook": {
+    "plays": 268,
+    "reactions": 1,
+    "shares": 1
+   },
+   "threads": {
+    "views": 1,
+    "likes": 0,
+    "reposts": 0
+   },
+   "tiktok": {
+    "views": 605,
+    "likes": 10,
+    "shares": 0,
+    "read_at": "2026-12-06T02:09:14Z",
+    "age_h": 50.1,
+    "source": "live.json, local reflog of origin/live-stats"
+   },
+   "youtube": {
+    "views": 1279,
+    "likes": 15,
+    "shares": 0,
+    "read_at": "2026-12-06T02:09:14Z",
+    "age_h": 50.0,
+    "source": "live.json, local reflog of origin/live-stats"
+   },
+   "method": "First daily snapshot at least 48 h after the Instagram post (data/metrics read_at); Facebook plays = snapshot views, reactions = likes. TikTok/YouTube from the first live.json read at least 48 h after that network's own post time. Computed by script (/tmp/evalrev/outcomes.py), not by hand. Filled at the 7 Dec review.",
+   "instagram_shares_per_1000_reached": 0.0,
+   "all_networks_shares_per_1000": 0.44,
+   "all_networks_note": "1 shares+reposts / 2262 (IG reach + FB plays + Threads views + TikTok views + YouTube views)"
+  }
+ },
+ {
+  "story": "072 (story-072, McGrath)",
+  "gate": "2 script",
+  "date": "2026-12-01",
+  "scores": {
+   "S1": {
+    "score": 1,
+    "evidence": "25 words, too long for frame 0; \"England's players\" reads as the national team"
+   },
+   "S2": {
+    "score": 2,
+    "evidence": "1985 final, straight in"
+   },
+   "S3": {
+    "score": 2,
+    "evidence": "Childhood, Baggio, Ireland cut"
+   },
+   "S4": {
+    "score": 2,
+    "evidence": "Offer terms, Ferguson's words, exercise-bike regime, PFA vote"
+   },
+   "S5": {
+    "score": 2,
+    "evidence": "Behind United plus best in England"
+   },
+   "S6": {
+    "score": 2,
+    "evidence": "All told"
+   },
+   "S7": {
+    "score": 2,
+    "evidence": "144 words"
+   }
+  },
+  "total": 13,
+  "bar": "12/14 with S1,S3=2",
+  "pass": false,
+  "fixes": [
+   "Line 0: \"Manchester United offered Paul McGrath £100,000 to quit. Four years later, his fellow pros voted him the best in England.\"",
+   "Line 8 rewritten to \"1993. Villa finish second, behind United...\"",
+   "Evaluator share rank: 1 of 4 (\"Yes, to any United or Villa fan\")"
+  ],
+  "owner_verdict": "approved (script): 'script approved by the owner 1 Dec 2026 after independent evaluator review' (docs/fact-checks/072.md line 3, the project's words); finished Reel confirmed 2 Dec 2026 (commit b757290, data/new-style.json).",
+  "logged_note": "Transcribed at the 7 Dec 2026 review from an independent reel-evaluator report that was not logged at the time (~/Developer/football-stories-samples/batch-2dec/eval-A.md section 04); scores are that evaluator's, on the draft as written on 1 Dec, BEFORE its fixes. The words actually posted were edited per the fixes and never re-scored by an evaluator (the evaluator's post-fix total is a projection only).",
+  "projected_after_fixes": "14/14",
+  "outcome": {
+   "posted_as": "story 072 paul-mcgrath-united-offer-villa-god: Facebook reel 1668195904754132, Instagram and Threads 2026-12-04T00:02Z (data/sent.json)",
+   "mapping_evidence": "sent.json reel sha1 2f41ff0bf8fb204376a1ed6b1680b6055697cef8 = sha1 of ~/Developer/football-stories-samples/story-072/final.mp4 (checked 7 Dec). The posted words are the post-fix version, NOT the draft scored here; posted line 0: 'Manchester United offered Paul McGrath £100,000 to quit. Four years later, his fellow pros voted him the best in England.'; last line: 'Ferguson letting McGrath go: right call, or a mistake?'.",
+   "snapshot": "data/metrics/2026-12-06.json (read 2026-12-06T14:11Z, 62.2 h after the Instagram post)",
+   "instagram": {
+    "reach": 109,
+    "views": 122,
+    "likes": 1,
+    "shares": 0,
+    "saves": 0,
+    "skip_rate_pct": 46.3,
+    "avg_watch_s": 8.0
+   },
+   "facebook": {
+    "plays": 268,
+    "reactions": 1,
+    "shares": 1
+   },
+   "threads": {
+    "views": 1,
+    "likes": 0,
+    "reposts": 0
+   },
+   "tiktok": {
+    "views": 605,
+    "likes": 10,
+    "shares": 0,
+    "read_at": "2026-12-06T02:09:14Z",
+    "age_h": 50.1,
+    "source": "live.json, local reflog of origin/live-stats"
+   },
+   "youtube": {
+    "views": 1279,
+    "likes": 15,
+    "shares": 0,
+    "read_at": "2026-12-06T02:09:14Z",
+    "age_h": 50.0,
+    "source": "live.json, local reflog of origin/live-stats"
+   },
+   "method": "First daily snapshot at least 48 h after the Instagram post (data/metrics read_at); Facebook plays = snapshot views, reactions = likes. TikTok/YouTube from the first live.json read at least 48 h after that network's own post time. Computed by script (/tmp/evalrev/outcomes.py), not by hand. Filled at the 7 Dec review.",
+   "instagram_shares_per_1000_reached": 0.0,
+   "all_networks_shares_per_1000": 0.44,
+   "all_networks_note": "1 shares+reposts / 2262 (IG reach + FB plays + Threads views + TikTok views + YouTube views)"
+  }
+ },
+ {
+  "story": "073 (story-073, Gignac (Gignac-only rewrite))",
+  "gate": "1 pitch",
+  "date": "2026-12-01",
+  "scores": {
+   "P1": {
+    "score": 2,
+    "evidence": "Open loop passes taste; pay cut a real no-way"
+   },
+   "P2": {
+    "score": 1,
+    "evidence": "Known in France and Mexico"
+   },
+   "P3": {
+    "score": 2,
+    "evidence": "Let go by Marseille, then France's 10 and Tigres legend"
+   },
+   "P4": {
+    "score": 2,
+    "evidence": "Wasted talent, or the perfect move?"
+   },
+   "P5": {
+    "score": 2,
+    "evidence": "Wikipedia Euro 2016 squads, Slate.fr excerpt, FFF, theScore"
+   }
+  },
+  "total": 9,
+  "bar": "8/10 with P1=2",
+  "pass": true,
+  "fixes": [],
+  "owner_verdict": "approved (script): 'script approved by the owner 1 Dec 2026 after independent evaluator review' (docs/fact-checks/073.md line 3, the project's words); finished Reel confirmed 2 Dec 2026 (commit b757290, data/new-style.json).",
+  "logged_note": "Transcribed at the 7 Dec 2026 review from an independent reel-evaluator report that was not logged at the time (~/Developer/football-stories-samples/batch-2dec/eval-C.md section 05 (eval-B scored the earlier Gignac v Kolo Muani draft 8/10 and 10/14 FAIL; not posted)); scores are that evaluator's, on the draft as written on 1 Dec, BEFORE its fixes. The words actually posted were edited per the fixes and never re-scored by an evaluator (the evaluator's post-fix total is a projection only).",
+  "projected_after_fixes": null,
+  "outcome": "pending: posted 2026-12-05T02:02Z; no snapshot yet at least 48 h old (newest 2026-12-06T14:11Z, 36.2 h). Score from data/metrics/2026-12-07.json at the next review."
+ },
+ {
+  "story": "073 (story-073, Gignac (Gignac-only rewrite))",
+  "gate": "2 script",
+  "date": "2026-12-01",
+  "scores": {
+   "S1": {
+    "score": 2,
+    "evidence": "Open-loop question, 18 words, one hard fact"
+   },
+   "S2": {
+    "score": 1,
+    "evidence": "Line 1 starts on \"born on this day in 1985\""
+   },
+   "S3": {
+    "score": 2,
+    "evidence": "No side lines"
+   },
+   "S4": {
+    "score": 2,
+    "evidence": "Pay cut offered, Tigres came first, first Liga MX player at a Euro, statue promised"
+   },
+   "S5": {
+    "score": 1,
+    "evidence": "Line 9 overstates: he was not France's 10 when Marseille let him go"
+   },
+   "S6": {
+    "score": 2,
+    "evidence": "How answered"
+   },
+   "S7": {
+    "score": 2,
+    "evidence": "160 words"
+   }
+  },
+  "total": 12,
+  "bar": "12/14 with S1,S3=2",
+  "pass": true,
+  "fixes": [
+   "Birthday to an on-screen chip; payoff no longer overstates; statue second source via Wayback (Fox Sports MX). Projected 14/14, 157 words"
+  ],
+  "owner_verdict": "approved (script): 'script approved by the owner 1 Dec 2026 after independent evaluator review' (docs/fact-checks/073.md line 3, the project's words); finished Reel confirmed 2 Dec 2026 (commit b757290, data/new-style.json).",
+  "logged_note": "Transcribed at the 7 Dec 2026 review from an independent reel-evaluator report that was not logged at the time (~/Developer/football-stories-samples/batch-2dec/eval-C.md section 05); scores are that evaluator's, on the draft as written on 1 Dec, BEFORE its fixes. The words actually posted were edited per the fixes and never re-scored by an evaluator (the evaluator's post-fix total is a projection only).",
+  "projected_after_fixes": "14/14",
+  "outcome": "pending: posted 2026-12-05T02:02Z; no snapshot yet at least 48 h old (newest 2026-12-06T14:11Z, 36.2 h). Score from data/metrics/2026-12-07.json at the next review."
+ },
+ {
+  "story": "074 (story-074, Morocco v Spain)",
+  "gate": "1 pitch",
+  "date": "2026-12-01",
+  "scores": {
+   "P1": {
+    "score": 2,
+    "evidence": "Quotable shock line (share-test rule A)"
+   },
+   "P2": {
+    "score": 2,
+    "evidence": "World Cup knockout tie"
+   },
+   "P3": {
+    "score": 2,
+    "evidence": "Most prepared team scores zero"
+   },
+   "P4": {
+    "score": 2,
+    "evidence": "Bounou's genius, or Spanish nerves?"
+   },
+   "P5": {
+    "score": 2,
+    "evidence": "FourFourTwo, Goal/theScore (AFP)"
+   }
+  },
+  "total": 10,
+  "bar": "8/10 with P1=2",
+  "pass": true,
+  "fixes": [],
+  "owner_verdict": "approved (script): 'script approved by the owner 1 Dec 2026 after independent evaluator review' (docs/fact-checks/074.md line 3, the project's words); finished Reel confirmed 2 Dec 2026 (commit b757290, data/new-style.json).",
+  "logged_note": "Transcribed at the 7 Dec 2026 review from an independent reel-evaluator report that was not logged at the time (~/Developer/football-stories-samples/batch-2dec/eval-B.md section 06); scores are that evaluator's, on the draft as written on 1 Dec, BEFORE its fixes. The words actually posted were edited per the fixes and never re-scored by an evaluator (the evaluator's post-fix total is a projection only).",
+  "projected_after_fixes": null,
+  "outcome": "pending: posted 2026-12-06T02:02Z; first snapshot at least 48 h old will be 2026-12-08.json."
+ },
+ {
+  "story": "074 (story-074, Morocco v Spain)",
+  "gate": "2 script",
+  "date": "2026-12-01",
+  "scores": {
+   "S1": {
+    "score": 1,
+    "evidence": "Two facts, two sentences, over 20 words, states the outcome"
+   },
+   "S2": {
+    "score": 2,
+    "evidence": "Line 1 the shoot-out setting"
+   },
+   "S3": {
+    "score": 2,
+    "evidence": "Every line is the homework, a kick or one of the two men"
+   },
+   "S4": {
+    "score": 2,
+    "evidence": "Homework, Bounou's route, Simon's save, Hakimi's academy"
+   },
+   "S5": {
+    "score": 2,
+    "evidence": "Line 9 returns to a thousand penalties"
+   },
+   "S6": {
+    "score": 2,
+    "evidence": "Both men told"
+   },
+   "S7": {
+    "score": 2,
+    "evidence": "159 words"
+   }
+  },
+  "total": 13,
+  "bar": "12/14 with S1,S3=2",
+  "pass": false,
+  "fixes": [
+   "Line 0: \"Spain's players were each told to practise a thousand penalties. Against Morocco, they scored none.\"",
+   "Line 3 Bounou/Zamora rewrite",
+   "Evaluator: best share potential of its three"
+  ],
+  "owner_verdict": "approved (script): 'script approved by the owner 1 Dec 2026 after independent evaluator review' (docs/fact-checks/074.md line 3, the project's words); finished Reel confirmed 2 Dec 2026 (commit b757290, data/new-style.json).",
+  "logged_note": "Transcribed at the 7 Dec 2026 review from an independent reel-evaluator report that was not logged at the time (~/Developer/football-stories-samples/batch-2dec/eval-B.md section 06); scores are that evaluator's, on the draft as written on 1 Dec, BEFORE its fixes. The words actually posted were edited per the fixes and never re-scored by an evaluator (the evaluator's post-fix total is a projection only).",
+  "projected_after_fixes": "14/14",
+  "outcome": "pending: posted 2026-12-06T02:02Z; first snapshot at least 48 h old will be 2026-12-08.json."
+ },
+ {
+  "story": "075 (story-075, Gattuso at Lazio)",
+  "gate": "1 pitch",
+  "date": "2026-12-01",
+  "scores": {
+   "P1": {
+    "score": 2,
+    "evidence": "With the mixed hook; with hook A alone honestly 1"
+   },
+   "P2": {
+    "score": 2,
+    "evidence": "Gattuso a global name"
+   },
+   "P3": {
+    "score": 2,
+    "evidence": "Zenica to a record start"
+   },
+   "P4": {
+    "score": 2,
+    "evidence": "Title contenders, or a bubble?"
+   },
+   "P5": {
+    "score": 1,
+    "evidence": "Best start in Serie A history rests on 2 minor outlets"
+   }
+  },
+  "total": 9,
+  "bar": "8/10 with P1=2",
+  "pass": true,
+  "fixes": [],
+  "owner_verdict": "approved (script): 'script approved by the owner 2 Dec 2026 after independent evaluator review' (docs/fact-checks/075.md line 3, the project's words). Not in data/new-style.json and not in commit b757290 (070-074 and 076 only): no recorded owner confirmation of the finished Reel found.",
+  "logged_note": "Transcribed at the 7 Dec 2026 review from an independent reel-evaluator report that was not logged at the time (~/Developer/football-stories-samples/batch-2dec/eval-A.md section 07); scores are that evaluator's, on the draft as written on 1 Dec, BEFORE its fixes. The words actually posted were edited per the fixes and never re-scored by an evaluator (the evaluator's post-fix total is a projection only).",
+  "projected_after_fixes": null,
+  "outcome": "pending: posted 2026-12-07T00:02Z; first snapshot at least 48 h old will be 2026-12-09.json."
+ },
+ {
+  "story": "075 (story-075, Gattuso at Lazio)",
+  "gate": "2 script",
+  "date": "2026-12-01",
+  "scores": {
+   "S1": {
+    "score": 2,
+    "evidence": "Allowed under taste, borderline; three figures"
+   },
+   "S2": {
+    "score": 2,
+    "evidence": "Line 1 straight to Zenica"
+   },
+   "S3": {
+    "score": 1,
+    "evidence": "With hook A, lines 1-3 are off the hook's question"
+   },
+   "S4": {
+    "score": 2,
+    "evidence": "Spending cap, 4,600 season tickets, Bastoni red"
+   },
+   "S5": {
+    "score": 2,
+    "evidence": "Five short of survival target"
+   },
+   "S6": {
+    "score": 1,
+    "evidence": "The how of 35 points is one line"
+   },
+   "S7": {
+    "score": 2,
+    "evidence": "130 words"
+   }
+  },
+  "total": 12,
+  "bar": "12/14 with S1,S3=2",
+  "pass": false,
+  "fixes": [
+   "Mixed hook: \"In March, Gattuso's Italy missed the World Cup. How is his Lazio top of Serie A, with spending frozen?\"",
+   "Line 7: \"a club-record start\" (soften the record claim)",
+   "Evaluator share rank: 2 of 4"
+  ],
+  "owner_verdict": "see the gate 1 row: script approved 2 Dec (fact-check 075); no recorded confirmation of the finished Reel.",
+  "logged_note": "Transcribed at the 7 Dec 2026 review from an independent reel-evaluator report that was not logged at the time (~/Developer/football-stories-samples/batch-2dec/eval-A.md section 07); scores are that evaluator's, on the draft as written on 1 Dec, BEFORE its fixes. The words actually posted were edited per the fixes and never re-scored by an evaluator (the evaluator's post-fix total is a projection only).",
+  "projected_after_fixes": "14/14",
+  "outcome": "pending: posted 2026-12-07T00:02Z; first snapshot at least 48 h old will be 2026-12-09.json."
+ },
+ {
+  "story": "076 (story-076, Platini Tokyo)",
+  "gate": "1 pitch",
+  "date": "2026-12-01",
+  "scores": {
+   "P1": {
+    "score": 2,
+    "evidence": "World-final wonder goal that does not count, iconic pose"
+   },
+   "P2": {
+    "score": 2,
+    "evidence": "Platini, Juventus"
+   },
+   "P3": {
+    "score": 2,
+    "evidence": "Goal taken away, then wins with last kick"
+   },
+   "P4": {
+    "score": 2,
+    "evidence": "Robbed, or right call?"
+   },
+   "P5": {
+    "score": 2,
+    "evidence": "Goal Italia, Trivela"
+   }
+  },
+  "total": 10,
+  "bar": "8/10 with P1=2",
+  "pass": true,
+  "fixes": [],
+  "owner_verdict": "approved (script): 'script approved by the owner 1 Dec 2026 after independent evaluator review' (docs/fact-checks/076.md line 3, the project's words); finished Reel confirmed 2 Dec 2026 (commit b757290, data/new-style.json).",
+  "logged_note": "Transcribed at the 7 Dec 2026 review from an independent reel-evaluator report that was not logged at the time (~/Developer/football-stories-samples/batch-2dec/eval-B.md section 08); scores are that evaluator's, on the draft as written on 1 Dec, BEFORE its fixes. The words actually posted were edited per the fixes and never re-scored by an evaluator (the evaluator's post-fix total is a projection only).",
+  "projected_after_fixes": null,
+  "outcome": "not posted yet (scheduled 8 Dec 2026)."
+ },
+ {
+  "story": "076 (story-076, Platini Tokyo)",
+  "gate": "2 script",
+  "date": "2026-12-01",
+  "scores": {
+   "S1": {
+    "score": 2,
+    "evidence": "One plain contradiction, 12 words, if \"most famous\" is dropped"
+   },
+   "S2": {
+    "score": 2,
+    "evidence": "Line 1 is Tokyo"
+   },
+   "S3": {
+    "score": 2,
+    "evidence": "Every line is this match"
+   },
+   "S4": {
+    "score": 2,
+    "evidence": "Disallowed at 1-1, disputed reason, Tacconi saves, last kick, first world title"
+   },
+   "S5": {
+    "score": 2,
+    "evidence": "Line 9 ties the penalty to the goal that did not count"
+   },
+   "S6": {
+    "score": 1,
+    "evidence": "Why it did not count is only \"accounts differ\""
+   },
+   "S7": {
+    "score": 2,
+    "evidence": "134 words"
+   }
+  },
+  "total": 13,
+  "bar": "12/14 with S1,S3=2",
+  "pass": true,
+  "fixes": [
+   "Drop \"most famous\"; add a line-4 reason; projected 14/14"
+  ],
+  "owner_verdict": "approved (script): 'script approved by the owner 1 Dec 2026 after independent evaluator review' (docs/fact-checks/076.md line 3, the project's words); finished Reel confirmed 2 Dec 2026 (commit b757290, data/new-style.json).",
+  "logged_note": "Transcribed at the 7 Dec 2026 review from an independent reel-evaluator report that was not logged at the time (~/Developer/football-stories-samples/batch-2dec/eval-B.md section 08); scores are that evaluator's, on the draft as written on 1 Dec, BEFORE its fixes. The words actually posted were edited per the fixes and never re-scored by an evaluator (the evaluator's post-fix total is a projection only).",
+  "projected_after_fixes": "14/14",
+  "outcome": "not posted yet (scheduled 8 Dec 2026)."
  }
 ]

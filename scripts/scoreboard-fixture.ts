@@ -52,6 +52,11 @@ const experiments = {
       compare: { previous: { stories: { from: 28, to: 34 }, label: 'the week before' } },
       bar: { likesPerPost: { pctAbove: 30, against: 'baseline' }, shares: { minShares: 3, minPosts: 2, ratesAbove: 'baseline' } },
     },
+    // A bar written as text (like the share test of 19-28 Nov): nothing in it can be scored, so it must never read as cleared.
+    {
+      id: 'text-bar', kind: 'test', name: 'Text bar test', status: 'ended', start: '2026-11-23', end: '2026-11-29', change: 'text bar', counted: { stories: { from: 35, to: 41 }, rule: 'stories 35-41' }, excludeStories: '900-908',
+      bar: { main: 'shares per 1,000 reached above the trial', guardrails: 'skip at or below the trial' },
+    },
   ],
 };
 const expFile = path.join(root, 'experiments.json');
@@ -83,6 +88,8 @@ run('one snapshot', one, '2026-11-30T00:00:00Z', ['Snapshots in', ': 1.', 'NOT E
 const keep = path.join(root, 'keep');
 writeSnapshots(keep, { igLikes: (s) => (s >= 35 && s <= 41 ? 4 : 2), fbLikes: (s) => (s >= 35 && s <= 41 ? 1 : 0), thLikes: (s) => (s >= 35 && s <= 41 ? 1 : 0), igShares: (s) => (s === 36 ? 2 : s === 38 ? 1 : 0), skip: (s) => (s >= 35 && s <= 41 ? 50 : 55) }, '2026-11-10', '2026-12-03');
 const keepText = run('keep', keep, '2026-12-02T05:00:00Z', ['Verdict', 'KEEP: the bar is cleared and the early signs agree', 'likes per post: PASS', 'shares: PASS', '3 shares from 2 different stories', 'quiz', 'comparison', 'No missing days'], ['MISSING DAYS']);
+if (!keepText.includes('NO MACHINE VERDICT: this bar is written as text')) failures.push('text bar: expected NO MACHINE VERDICT for a bar written as text');
+if ((keepText.match(/KEEP: the bar is cleared/g) ?? []).length !== 1) failures.push('text bar: a bar written as text must never print KEEP (found 7 Dec 2026 on the share test)');
 if (!/Stories scored \| 7 \| 9 \| 7/.test(keepText)) failures.push('keep: expected 7 test stories, 9 baseline stories and 7 previous-week stories scored');
 
 // 4. A test that misses on likes and shares: dropped.
@@ -129,4 +136,4 @@ if (failures.length) {
   console.error(`Scoreboard fixture FAILED:\n- ${failures.join('\n- ')}`);
   process.exit(1);
 }
-console.log('Scoreboard fixture passed: no snapshots, one snapshot, keep, drop, extend, a single outlier post, shares from one story, a Facebook Reel without a timestamp and a missing day all behave as the plan says.');
+console.log('Scoreboard fixture passed: no snapshots, one snapshot, keep, drop, extend, a single outlier post, shares from one story, a Facebook Reel without a timestamp, a bar written as text and a missing day all behave as the plan says.');

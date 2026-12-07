@@ -414,6 +414,9 @@ const outlierText = (a: Agg | null) => {
 const missingText = (g: Group) => [g.notPosted.length ? `not posted yet (or not in any snapshot): ${g.notPosted.map((x) => String(x).padStart(3, '0')).join(', ')}` : '', g.notScoredYet.length ? `posted but no score at the scoring age yet: ${g.notScoredYet.map((x) => String(x).padStart(3, '0')).join(', ')}` : ''].filter(Boolean).join('; ');
 type Kind = 'KEEP' | 'DROP' | 'EXTEND' | 'NOT ENOUGH DATA';
 function decide(legs: Leg[], earlyBad: boolean, early: string, extended: boolean): { kind: Kind; text: string } {
+  // A bar written as free text (no machine-readable legs) must never read as "cleared": every() on an empty list is true.
+  // Found 7 Dec 2026: the share test's text bar printed KEEP while its main measure (shares per 1,000) was far below the trial.
+  if (!legs.length) return { kind: 'NOT ENOUGH DATA', text: 'NO MACHINE VERDICT: this bar is written as text, so no part of it was scored here; read it by hand against the figures above' };
   const nd = legs.filter((l) => l.status === 'n/a');
   if (nd.length) return { kind: 'NOT ENOUGH DATA', text: `NOT ENOUGH DATA (${nd.map((l) => l.name).join(', ')} cannot be read yet)` };
   if (legs.every((l) => l.status === 'pass')) return earlyBad ? { kind: 'EXTEND', text: 'EXTEND once: the bar is cleared but the early signs move the other way' } : { kind: 'KEEP', text: `KEEP: the bar is cleared${early === 'not available' ? ' (early signs not available)' : ' and the early signs agree'}` };

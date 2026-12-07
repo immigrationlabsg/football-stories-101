@@ -32,7 +32,9 @@
       "id": "share-test",
       "kind": "test",
       "name": "Share test: quotable shock-line hook + split-verdict closing",
-      "status": "running",
+      "status": "ended",
+      "ended": "Counted posts 033-040 all scored by the 6 Dec snapshot (040 at 58.5 h; no 30 Nov snapshot exists, the run filed as 1 Dec). The Wednesday 2 Dec keep-or-drop decision (task 6b) was never recorded; found at the 7 Dec review (task 6a), which reports the final numbers and leaves the decision to task 6b on 9 Dec. Bar and guardrails unchanged. The SHARE-TEST-2026-11 blocks stay in the skill until that decision.",
+      "result": "7 Dec review (docs/growth-log.md, Weekly review 7 Dec): main measure missed, Instagram shares per 1,000 reached 0.41 (1 / 2,464) against the trial's 11.54; without 033 and 036, 0.45. Guardrails: IG reach median 127.5 pass, skip 44.7% pass, watch 13.4 s pass, TikTok median 356.5 pass, YouTube median 722 fail. Share floor (3 from 2 posts): Meta only 2 from 2, not met; with TikTok public counts 6 from 5, met. Scoreboard verdict before the 7 Dec fix: KEEP/EXTEND, wrongly, because the text bar had no scored parts; after the fix: NO MACHINE VERDICT. The bar is read by hand above.",
       "start": "2026-11-19",
       "end": "2026-11-28",
       "change": "Two additions to the narrated-reel skill (SHARE-TEST-2026-11 blocks): (A) the hook is one quotable shock line; (B) the closing question is a split verdict. Topic choice and script structure unchanged.",
@@ -105,7 +107,8 @@
       "id": "test-3",
       "kind": "test",
       "name": "Test 3: Threads text takes",
-      "status": "planned",
+      "status": "postponed",
+      "postponed": "Set at the 7 Dec review (task 6a), on the first day of its week: test 3 is not running and cannot be scored as written. (1) No Threads text take was posted on 7 Dec (snapshots, data/sent.json and live.json hold no Threads post without a story number at 04:45Z), and although scripts/lib/meta.ts postThreads() can post a text-only Threads post, no workflow or script calls it for text takes. (2) The counted stories are wrong: 049-055 were moved to draft (except 052 and 054); the daily posts of 7-13 Dec are 075, 076, 079, 052, 077, 054, 078. Starting mid-week would break the Monday-Sunday rule, and this review changes no post or schedule. 7-13 Dec is a week with no new test. New dates wait on the owner (proposal in docs/growth-log.md, Weekly review 7 Dec); the dates, stories and bar below are unchanged from 16 Nov and must be rewritten, and the text-take posting route built and checked, before it runs.",
       "start": "2026-12-07",
       "end": "2026-12-13",
       "change": "Threads only: one short text take a day on that day's football news, one topic tag, each with a fact-check entry; card posts continue. Facebook and Instagram stay as controls.",
@@ -137,7 +140,7 @@
       "counted": {
         "stories": { "from": 59, "to": 68 },
         "storiesConfirmed": false,
-        "rule": "All 10 daily posts of 17-26 Dec. The numbers 059-068 assume one story a day with no gaps from 020 on 8 Nov; confirm them against the story files when the countdown is built, and correct this entry before 17 Dec. Extras (900-999, the 20:00 series; 909 exists since 9 Nov) do not count."
+        "rule": "All 10 daily posts of 17-26 Dec. The numbers 059-068 assume one story a day with no gaps from 020 on 8 Nov; at the 7 Dec review they were already wrong (most dailies since 2 Dec carry new numbers 070-079, 052 and 054 kept theirs, and no story is dated after 15 Dec yet; the compare window 049-058 is wrong too, as 049, 050, 051, 053, 055 and 057 are drafts), so confirm them against the story files when the countdown is built, and correct this entry before 17 Dec. Extras (900-999, the 20:00 series; 909 exists since 9 Nov) do not count."
       },
       "excludeStories": "900-999",
       "compare": { "previous": { "stories": { "from": 49, "to": 58 }, "label": "the 10 days before (7-16 Dec)" } },
