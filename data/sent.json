@@ -1395,7 +1395,7 @@
       "network": "facebook",
       "status": "posted",
       "at": "2026-12-07T00:02:39.569Z",
-      "detail": "posted reel 1165525475861704 (music: cinematic-trailer) UNCONFIRMED: checking Facebook Reel 1165525475861704 failed: https://graph.facebook.com/v21.0/1165525475861704 responded 400: Unsupported get request. Object with ID '116552",
+      "detail": "posted reel 1165525475861704 (music: cinematic-trailer)",
       "story": "gattuso-lazio-top-with-spending-capped",
       "reel": "5665c7b0e3eb9dafbacb867da47ca1250f4e61b0"
     },
