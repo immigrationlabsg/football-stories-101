@@ -1414,6 +1414,31 @@
       "at": "2026-12-07T00:02:39.569Z",
       "detail": "thread 18105695858545204 (cards, Reel in reply, topic Football)",
       "story": "gattuso-lazio-top-with-spending-capped"
+    },
+    {
+      "number": 76,
+      "network": "facebook",
+      "status": "posted",
+      "at": "2026-12-08T00:03:45.870Z",
+      "detail": "posted reel 1697988181970636 (music: sports-documentary)",
+      "story": "platini-tokyo-goal-never-counted",
+      "reel": "cb23a243f92809d04cf618e2681d50e002904213"
+    },
+    {
+      "number": 76,
+      "network": "instagram",
+      "status": "posted",
+      "at": "2026-12-08T00:03:45.870Z",
+      "detail": "reel media 18065678561539017",
+      "story": "platini-tokyo-goal-never-counted"
+    },
+    {
+      "number": 76,
+      "network": "threads",
+      "status": "posted",
+      "at": "2026-12-08T00:03:45.870Z",
+      "detail": "thread 17924103783524587 (cards, Reel in reply, topic Football)",
+      "story": "platini-tokyo-goal-never-counted"
     }
   ]
 }
