@@ -1439,6 +1439,31 @@
       "at": "2026-12-08T00:03:45.870Z",
       "detail": "thread 17924103783524587 (cards, Reel in reply, topic Football)",
       "story": "platini-tokyo-goal-never-counted"
+    },
+    {
+      "number": 79,
+      "network": "facebook",
+      "status": "posted",
+      "at": "2026-12-09T00:02:54.842Z",
+      "detail": "posted reel 1123330853860405 (music: cinematic-trailer)",
+      "story": "paolo-rossi-banned-to-ballon-dor",
+      "reel": "fc5e5115677c8fed5ab42cc4b6f15bca6d10b0fd"
+    },
+    {
+      "number": 79,
+      "network": "instagram",
+      "status": "posted",
+      "at": "2026-12-09T00:02:54.842Z",
+      "detail": "reel media 17878798653693344",
+      "story": "paolo-rossi-banned-to-ballon-dor"
+    },
+    {
+      "number": 79,
+      "network": "threads",
+      "status": "posted",
+      "at": "2026-12-09T00:02:54.842Z",
+      "detail": "thread 18098832881166769 (cards, Reel in reply, topic Football)",
+      "story": "paolo-rossi-banned-to-ballon-dor"
     }
   ]
 }
