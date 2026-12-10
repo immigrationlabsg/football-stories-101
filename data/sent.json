@@ -1464,6 +1464,31 @@
       "at": "2026-12-09T00:02:54.842Z",
       "detail": "thread 18098832881166769 (cards, Reel in reply, topic Football)",
       "story": "paolo-rossi-banned-to-ballon-dor"
+    },
+    {
+      "number": 52,
+      "network": "facebook",
+      "status": "posted",
+      "at": "2026-12-10T00:03:46.369Z",
+      "detail": "posted reel 3311973902332561 (music: sports-documentary)",
+      "story": "benzema-v-salah-10-december",
+      "reel": "f1b04940110710b6f2ae6dfa7d36bf2047282a6b"
+    },
+    {
+      "number": 52,
+      "network": "instagram",
+      "status": "posted",
+      "at": "2026-12-10T00:03:46.369Z",
+      "detail": "reel media 17906537988374806",
+      "story": "benzema-v-salah-10-december"
+    },
+    {
+      "number": 52,
+      "network": "threads",
+      "status": "posted",
+      "at": "2026-12-10T00:03:46.369Z",
+      "detail": "thread 18575923642078134 (cards, Reel in reply, topic Football)",
+      "story": "benzema-v-salah-10-december"
     }
   ]
 }
