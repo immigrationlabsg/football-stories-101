@@ -114,6 +114,13 @@ Assigned numbers are reserved. Status: drafted, scheduled, sent. Add new angles 
 | 103 | Moments | Munich, 7 July 1974: the missing corner flags and Neeskens's penalty before a German touched the ball | reserved |
 | 104 | Players | Sarina Wiegman: a PE teacher who never played at a Euros, then won three as a coach | reserved |
 | 105 | Clubs | Bayer Leverkusen: "Neverkusen" lost three trophies in 11 days in 2002, then the unbeaten title of 2024 and the one final they lost | reserved |
+| 108 | Eras | Hungary's Golden Team, 1950–56: 31 matches unbeaten over four years, and the one defeat was the World Cup final (follow-up of 002: Wembley, the 7–1 and the 1956 break-up are told there; one-line recap only) | reserved |
+| 109 | Moments | Córdoba, 21 June 1978: Archie Gemmill's goal against the Netherlands was still not enough, and the 1,000th World Cup goal came in the same match | reserved |
+| 110 | Players | Just Fontaine: 13 goals at the 1958 World Cup in borrowed boots, and the broken leg in 1960 he never came back from (he retired in 1962) | reserved |
+| 111 | Clubs | Red Star Belgrade, Bari 1991: European champions after a goalless final, then a team broken up within a year and "home" ties played in Hungary and Bulgaria | reserved |
+| 112 | Eras | Chelsea 2004–05: 15 goals conceded in 38 league games, a Premier League record that still stands | reserved |
+| 113 | Moments | Amsterdam, 29 June 2000: Italy with ten men, five Dutch penalties missed, and Totti's chip (same tournament as 061, the Euro 2000 final: keep a week apart) | reserved |
+| 114 | Players | Alexia Putellas: had to leave Barcelona's youth set-up when it had no team for her age, back in 2012, and the first Spaniard to win the Ballon d'Or since 1960 | reserved |
 
 ## Rules for new angles
 - **One legend per week (owner, 26 Oct 2026).** The same player is never featured in two pieces less than seven days
