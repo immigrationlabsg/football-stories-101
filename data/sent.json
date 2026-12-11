@@ -1489,6 +1489,31 @@
       "at": "2026-12-10T00:03:46.369Z",
       "detail": "thread 18575923642078134 (cards, Reel in reply, topic Football)",
       "story": "benzema-v-salah-10-december"
+    },
+    {
+      "number": 77,
+      "network": "facebook",
+      "status": "posted",
+      "at": "2026-12-11T00:03:05.978Z",
+      "detail": "posted reel 40840735815540985 (music: cinematic-trailer)",
+      "story": "patrik-schick-juventus-medical-top-scorer",
+      "reel": "4119503396677ec2777cca0f8f21a60adce9822e"
+    },
+    {
+      "number": 77,
+      "network": "instagram",
+      "status": "posted",
+      "at": "2026-12-11T00:03:05.978Z",
+      "detail": "reel media 18116920217140805",
+      "story": "patrik-schick-juventus-medical-top-scorer"
+    },
+    {
+      "number": 77,
+      "network": "threads",
+      "status": "posted",
+      "at": "2026-12-11T00:03:05.978Z",
+      "detail": "thread 17994839091086970 (cards, Reel in reply, topic Football)",
+      "story": "patrik-schick-juventus-medical-top-scorer"
     }
   ]
 }
