@@ -1,0 +1,1136 @@
+{
+ "schema": 1,
+ "day": "2026-12-08",
+ "read_at": "2026-12-08T07:20:02.298Z",
+ "counts": {
+  "bbc": 77,
+  "guardian": 57,
+  "google-trends": 30,
+  "wikipedia": 149
+ },
+ "errors": [
+  "espn: answered but sent 0 items"
+ ],
+ "hooks": [
+  {
+   "type": "new",
+   "score": 3.6,
+   "names": [
+    "Mauricio Pochettino"
+   ],
+   "why": [
+    "BBC: Pochettino criticises Premier League over Yoro injury",
+    "GUARDIAN: Barrow and Exeter get chance to slay Premier League giants in FA Cup third-round draw",
+    "GUARDIAN: Manchester United not planning to alter pre-match travel plans after fans’ blockade",
+    "GUARDIAN: Premier League: 10 talking points from the weekend’s action"
+   ],
+   "headline": "Mauricio Pochettino is trending: pitch a lesser-known story about them, opened with today's news.",
+   "coveredIn": [
+    32
+   ]
+  },
+  {
+   "type": "anniversary",
+   "score": 3.3,
+   "anniversary": {
+    "date": "12-08",
+    "year": 1985,
+    "title": "Juventus win the Intercontinental Cup on penalties vs Argentinos Juniors",
+    "people": [
+     "Michel Platini",
+     "Gaetano Scirea",
+     "Antonio Cabrini",
+     "Giovanni Trapattoni"
+    ],
+    "clubs": [
+     "Juventus F.C.",
+     "Argentinos Juniors"
+    ],
+    "countries": [
+     "Italy",
+     "Argentina"
+    ],
+    "angle": "The win made Juventus the first club to win every official continental competition plus the world title, and Platini scored the decisive penalty.",
+    "round": false,
+    "sources": [
+     "https://en.wikipedia.org/wiki/1985_Intercontinental_Cup",
+     "https://www.juventus.com/en/news/articles/8-december-1985-juve-s-first-intercontinental-cup-crown"
+    ],
+    "yearsAgo": 41,
+    "inDays": 0
+   },
+   "names": [],
+   "headline": "Today (12-08): 41 years since Juventus win the Intercontinental Cup on penalties vs Argentinos Juniors. Angle: The win made Juventus the first club to win every official continental competition plus the world title, and Platini scored the decisive penalty.",
+   "why": [],
+   "coveredIn": [
+    76
+   ]
+  },
+  {
+   "type": "anniversary",
+   "score": 3.24,
+   "anniversary": {
+    "date": "12-09",
+    "year": 2012,
+    "title": "Messi scores his 86th goal of 2012, breaking Gerd Muller's calendar-year record",
+    "people": [
+     "Lionel Messi",
+     "Gerd Müller"
+    ],
+    "clubs": [
+     "FC Barcelona",
+     "Real Betis"
+    ],
+    "countries": [
+     "Argentina",
+     "Spain",
+     "Germany"
+    ],
+    "angle": "Muller's record of 85 goals (set in 1972) had stood for about 40 years; Messi, 25, passed it with a double at Real Betis, 74 goals for Barcelona and 12 for Argentina.",
+    "round": false,
+    "sources": [
+     "https://www.fcbarcelona.cat/ca/noticies/1147115/messi-breaks-mullers-record-of-goals-scored-in-a-calendar-year",
+     "https://www.aljazeera.com/sports/2012/12/10/majestic-messi-rewrites-the-record-books"
+    ],
+    "yearsAgo": 14,
+    "inDays": 1
+   },
+   "names": [
+    "Lionel Messi",
+    "Real Betis",
+    "Spain",
+    "Germany"
+   ],
+   "headline": "In 1 day (12-09): 14 years since Messi scores his 86th goal of 2012, breaking Gerd Muller's calendar-year record. Angle: Muller's record of 85 goals (set in 1972) had stood for about 40 years; Messi, 25, passed it with a double at Real Betis, 74 goals for Barcelona and 12 for Argentina.",
+   "why": [
+    "Wikipedia es: 2,434 reads of \"Lionel Messi\""
+   ],
+   "coveredIn": [
+    10,
+    13,
+    19,
+    20,
+    28,
+    43,
+    71,
+    911
+   ]
+  },
+  {
+   "type": "anniversary",
+   "score": 3.06,
+   "anniversary": {
+    "date": "12-14",
+    "year": 1986,
+    "title": "River Plate beat Steaua Bucharest 1-0 to win the Intercontinental Cup",
+    "people": [
+     "Antonio Alzamendi",
+     "Norberto Alonso",
+     "Anghel Iordănescu"
+    ],
+    "clubs": [
+     "Club Atlético River Plate",
+     "FC Steaua București"
+    ],
+    "countries": [
+     "Argentina",
+     "Romania",
+     "Japan"
+    ],
+    "angle": "The Tokyo final kicked off at 4 a.m. Romanian time so it was not shown live in Romania, and Norberto Alonso retired after it, his last match as a player.",
+    "round": true,
+    "sources": [
+     "https://en.wikipedia.org/wiki/1986_Intercontinental_Cup",
+     "https://rsssf.org/tablest/toyota86.html"
+    ],
+    "yearsAgo": 40,
+    "inDays": 6
+   },
+   "names": [
+    "Romania"
+   ],
+   "headline": "In 6 days (12-14): 40 years since River Plate beat Steaua Bucharest 1-0 to win the Intercontinental Cup (round anniversary). Angle: The Tokyo final kicked off at 4 a.m. Romanian time so it was not shown live in Romania, and Norberto Alonso retired after it, his last match as a player.",
+   "why": []
+  },
+  {
+   "type": "anniversary",
+   "score": 3.03,
+   "anniversary": {
+    "date": "12-18",
+    "year": 2016,
+    "title": "Cristiano Ronaldo hat-trick wins Real Madrid the Club World Cup vs Kashima Antlers",
+    "people": [
+     "Cristiano Ronaldo",
+     "Karim Benzema",
+     "Gaku Shibasaki"
+    ],
+    "clubs": [
+     "Real Madrid CF",
+     "Kashima Antlers"
+    ],
+    "countries": [
+     "Spain",
+     "Japan"
+    ],
+    "angle": "Ronaldo was the first player to score a hat-trick in a Club World Cup final, and Kashima's Gaku Shibasaki scored twice to force extra time at 2-2.",
+    "round": true,
+    "sources": [
+     "https://en.wikipedia.org/wiki/2016_FIFA_Club_World_Cup",
+     "https://www.tntsports.co.uk/football/club-world-cup/2016/cristiano-ronaldo-hat-trick-seals-extra-time-win-for-real-madrid-against-kashima-antlers-in-final_sto5985981/story.shtml"
+    ],
+    "yearsAgo": 10,
+    "inDays": 10
+   },
+   "names": [
+    "Cristiano Ronaldo",
+    "Spain"
+   ],
+   "headline": "In 10 days (12-18): 10 years since Cristiano Ronaldo hat-trick wins Real Madrid the Club World Cup vs Kashima Antlers (round anniversary). Angle: Ronaldo was the first player to score a hat-trick in a Club World Cup final, and Kashima's Gaku Shibasaki scored twice to force extra time at 2-2.",
+   "why": [
+    "Wikipedia en: 15,836 reads of \"Cristiano Ronaldo\"",
+    "Wikipedia es: 2,520 reads of \"Cristiano Ronaldo\"",
+    "Wikipedia pt: 1,018 reads of \"Cristiano Ronaldo\""
+   ],
+   "coveredIn": [
+    10,
+    13,
+    24,
+    29,
+    34,
+    43,
+    71,
+    900,
+    911
+   ]
+  },
+  {
+   "type": "anniversary",
+   "score": 2.94,
+   "anniversary": {
+    "date": "12-10",
+    "year": 2022,
+    "title": "Morocco beat Portugal to become the first African World Cup semi-finalist",
+    "people": [
+     "Youssef En-Nesyri",
+     "Walid Cheddira",
+     "Cristiano Ronaldo"
+    ],
+    "clubs": [],
+    "countries": [
+     "Morocco",
+     "Portugal"
+    ],
+    "angle": "Morocco became the first African and Arab nation to reach a World Cup semi-final, winning 1-0 on a header from Youssef En-Nesyri just before half-time.",
+    "round": false,
+    "sources": [
+     "https://en.wikipedia.org/wiki/2022_FIFA_World_Cup_knockout_stage",
+     "https://www.thedailystar.net/sports/sports-special/fifa-world-cup-2022/news/morocco-beat-portugal-go-through-world-cup-semi-final-3192831"
+    ],
+    "yearsAgo": 4,
+    "inDays": 2
+   },
+   "names": [
+    "Cristiano Ronaldo",
+    "Portugal"
+   ],
+   "headline": "In 2 days (12-10): 4 years since Morocco beat Portugal to become the first African World Cup semi-finalist. Angle: Morocco became the first African and Arab nation to reach a World Cup semi-final, winning 1-0 on a header from Youssef En-Nesyri just before half-time.",
+   "why": [
+    "Wikipedia en: 15,836 reads of \"Cristiano Ronaldo\"",
+    "Wikipedia es: 2,520 reads of \"Cristiano Ronaldo\"",
+    "Wikipedia pt: 1,018 reads of \"Cristiano Ronaldo\""
+   ],
+   "coveredIn": [
+    10,
+    13,
+    29,
+    43,
+    71,
+    900,
+    911
+   ]
+  },
+  {
+   "type": "anniversary",
+   "score": 2.72,
+   "anniversary": {
+    "date": "12-18",
+    "year": 2011,
+    "title": "Barcelona beat Santos 4-0 in the Club World Cup final",
+    "people": [
+     "Lionel Messi",
+     "Xavi",
+     "Cesc Fàbregas",
+     "Neymar",
+     "David Villa"
+    ],
+    "clubs": [
+     "FC Barcelona",
+     "Santos FC"
+    ],
+    "countries": [
+     "Spain",
+     "Brazil",
+     "Japan"
+    ],
+    "angle": "Neymar, then 19, was largely held quiet in the final, and Barcelona had lost striker David Villa to a fractured shin in the semi-final.",
+    "round": true,
+    "sources": [
+     "https://en.wikipedia.org/wiki/2011_FIFA_Club_World_Cup",
+     "https://www.aljazeera.com/amp/sports/2011/12/18/barca-on-top-of-the-world"
+    ],
+    "yearsAgo": 15,
+    "inDays": 10
+   },
+   "names": [
+    "Lionel Messi",
+    "Neymar",
+    "Spain",
+    "Brazil"
+   ],
+   "headline": "In 10 days (12-18): 15 years since Barcelona beat Santos 4-0 in the Club World Cup final (round anniversary). Angle: Neymar, then 19, was largely held quiet in the final, and Barcelona had lost striker David Villa to a fractured shin in the semi-final.",
+   "why": [
+    "Wikipedia es: 2,434 reads of \"Lionel Messi\"",
+    "Wikipedia pt: 1,290 reads of \"Neymar\""
+   ],
+   "coveredIn": [
+    10,
+    13,
+    19,
+    20,
+    28,
+    43,
+    71,
+    906,
+    911
+   ]
+  },
+  {
+   "type": "new",
+   "score": 2.7,
+   "names": [
+    "Peter Murphy"
+   ],
+   "why": [
+    "BBC: Can anyone catch Arsenal in Premier League title race?",
+    "BBC: Are we finally seeing the best of De Zerbi's Spurs?",
+    "BBC: Were Sunderland 'lucky' with penalty decisions?"
+   ],
+   "headline": "Peter Murphy is trending: pitch a lesser-known story about them, opened with today's news.",
+   "coveredIn": [
+    33
+   ]
+  },
+  {
+   "type": "new",
+   "score": 2.69,
+   "names": [
+    "Romano Floriani Mussolini"
+   ],
+   "why": [
+    "Wikipedia en: 34,521 reads of \"Romano Floriani Mussolini\"",
+    "Wikipedia es: 7,807 reads of \"Romano Floriani Mussolini\"",
+    "Wikipedia pt: 3,618 reads of \"Romano Floriani Mussolini\""
+   ],
+   "headline": "Romano Floriani Mussolini is trending: pitch a lesser-known story about them, opened with today's news."
+  },
+  {
+   "type": "anniversary",
+   "score": 2.58,
+   "anniversary": {
+    "date": "12-17",
+    "year": 2006,
+    "title": "Internacional beat Barcelona 1-0 in the Club World Cup final",
+    "people": [
+     "Adriano Gabiru",
+     "Deco",
+     "Ronaldinho"
+    ],
+    "clubs": [
+     "Sport Club Internacional",
+     "FC Barcelona"
+    ],
+    "countries": [
+     "Brazil",
+     "Spain",
+     "Japan"
+    ],
+    "angle": "Substitute Adriano Gabiru scored the 82nd-minute winner, and Barcelona's Deco won the tournament's Golden Ball despite losing the final.",
+    "round": true,
+    "sources": [
+     "https://en.wikipedia.org/wiki/2006_FIFA_Club_World_Cup",
+     "https://espndeportes.espn.com/futbol/reporte/_/juegoId/211916"
+    ],
+    "yearsAgo": 20,
+    "inDays": 9
+   },
+   "names": [
+    "Brazil",
+    "Spain"
+   ],
+   "headline": "In 9 days (12-17): 20 years since Internacional beat Barcelona 1-0 in the Club World Cup final (round anniversary). Angle: Substitute Adriano Gabiru scored the 82nd-minute winner, and Barcelona's Deco won the tournament's Golden Ball despite losing the final.",
+   "why": [],
+   "coveredIn": [
+    31,
+    40
+   ]
+  },
+  {
+   "type": "new",
+   "score": 2.19,
+   "names": [
+    "Thando Mngomeni"
+   ],
+   "why": [
+    "BBC: Former South Africa footballer found murdered in Johannesburg",
+    "Wikipedia en: 27,190 reads of \"Thando Mngomeni\""
+   ],
+   "headline": "Thando Mngomeni is trending: pitch a lesser-known story about them, opened with today's news."
+  },
+  {
+   "type": "anniversary",
+   "score": 2.17,
+   "anniversary": {
+    "date": "12-13",
+    "year": 1981,
+    "title": "Flamengo beat Liverpool 3-0 in the Intercontinental Cup in Tokyo",
+    "people": [
+     "Zico",
+     "Bob Paisley",
+     "Bruce Grobbelaar"
+    ],
+    "clubs": [
+     "CR Flamengo",
+     "Liverpool F.C."
+    ],
+    "countries": [
+     "Brazil",
+     "England",
+     "Japan"
+    ],
+    "angle": "It was Liverpool's first Intercontinental Cup appearance: they had declined to play in 1977 and 1978.",
+    "round": false,
+    "sources": [
+     "https://en.wikipedia.org/wiki/1981_Intercontinental_Cup",
+     "https://rsssf.org/tablest/toyota81.html"
+    ],
+    "yearsAgo": 45,
+    "inDays": 5
+   },
+   "names": [
+    "Brazil",
+    "England"
+   ],
+   "headline": "In 5 days (12-13): 45 years since Flamengo beat Liverpool 3-0 in the Intercontinental Cup in Tokyo. Angle: It was Liverpool's first Intercontinental Cup appearance: they had declined to play in 1977 and 1978.",
+   "why": []
+  },
+  {
+   "type": "bank",
+   "score": 2.12,
+   "story": {
+    "number": 52,
+    "title": "Benzema v Salah / Two openers on 10 December that won nothing on the night",
+    "date": "2026-12-10"
+   },
+   "names": [
+    "Wayne Rooney",
+    "Liverpool",
+    "England",
+    "Everton",
+    "Barcelona",
+    "Real Madrid",
+    "Spain",
+    "France"
+   ],
+   "headline": "Story 052 \"Benzema v Salah / Two openers on 10 December that won nothing on the night\" (due 2026-12-10) features Wayne Rooney, trending now: move it up or open with today's news.",
+   "why": [
+    "BBC: I'm a Celebrity winner Rooney's brand could 'skyrocket'",
+    "Wikipedia en: 29,196 reads of \"Wayne Rooney\""
+   ]
+  },
+  {
+   "type": "anniversary",
+   "score": 2.05,
+   "anniversary": {
+    "date": "12-21",
+    "year": 2008,
+    "title": "Manchester United win the Club World Cup with ten men",
+    "people": [
+     "Wayne Rooney",
+     "Nemanja Vidić",
+     "Alex Ferguson"
+    ],
+    "clubs": [
+     "Manchester United F.C.",
+     "LDU Quito"
+    ],
+    "countries": [
+     "England",
+     "Ecuador",
+     "Japan"
+    ],
+    "angle": "Nemanja Vidic was sent off soon after half-time, and Wayne Rooney scored the 73rd-minute winner against LDU Quito.",
+    "round": false,
+    "sources": [
+     "https://en.wikipedia.org/wiki/2008_FIFA_Club_World_Cup",
+     "https://tntsports.co.uk/football/international/2007-2008/man-utd-win-world-cup_sto1790269/story.shtml"
+    ],
+    "yearsAgo": 18,
+    "inDays": 13
+   },
+   "names": [
+    "Wayne Rooney",
+    "England"
+   ],
+   "headline": "In 13 days (12-21): 18 years since Manchester United win the Club World Cup with ten men. Angle: Nemanja Vidic was sent off soon after half-time, and Wayne Rooney scored the 73rd-minute winner against LDU Quito.",
+   "why": [
+    "BBC: I'm a Celebrity winner Rooney's brand could 'skyrocket'",
+    "Wikipedia en: 29,196 reads of \"Wayne Rooney\""
+   ],
+   "coveredIn": [
+    22,
+    41,
+    72
+   ]
+  },
+  {
+   "type": "bank",
+   "score": 1.83,
+   "story": {
+    "number": 54,
+    "title": "David Beckham v Greece / Five failed free kicks, then the one that sent England to the World Cup",
+    "date": "2026-12-12"
+   },
+   "names": [
+    "Diego Simeone",
+    "Manchester United",
+    "England",
+    "Germany"
+   ],
+   "headline": "Story 054 \"David Beckham v Greece / Five failed free kicks, then the one that sent England to the World Cup\" (due 2026-12-12) features Diego Simeone, trending now: move it up or open with today's news.",
+   "why": [
+    "GUARDIAN: European football: Betis strike late to seal incredible 6-5 win over Atlético"
+   ]
+  },
+  {
+   "type": "new",
+   "score": 1.8,
+   "names": [
+    "Pep Guardiola"
+   ],
+   "why": [
+    "BBC: Maresca 'did not speak' about charges when joining Man City",
+    "BBC: The part-timers who won three Wembley finals in a row"
+   ],
+   "headline": "Pep Guardiola is trending: pitch a lesser-known story about them, opened with today's news.",
+   "coveredIn": [
+    20
+   ]
+  },
+  {
+   "type": "new",
+   "score": 1.8,
+   "names": [
+    "Harry Kane"
+   ],
+   "why": [
+    "BBC: 73 goals from dropping deep - we ask Kane to break down how he did it",
+    "GUARDIAN: Harry Kane favourite to win BBC Sports Personality of the Year as shortlist revealed"
+   ],
+   "headline": "Harry Kane is trending: pitch a lesser-known story about them, opened with today's news.",
+   "coveredIn": [
+    32
+   ]
+  },
+  {
+   "type": "new",
+   "score": 1.61,
+   "names": [
+    "Ez Abde"
+   ],
+   "why": [
+    "GUARDIAN: European football: Betis strike late to seal incredible 6-5 win over Atlético",
+    "Wikipedia es: 6,128 reads of \"Ez Abde\""
+   ],
+   "headline": "Ez Abde is trending: pitch a lesser-known story about them, opened with today's news."
+  },
+  {
+   "type": "new",
+   "score": 1.6,
+   "names": [
+    "Primera División de México"
+   ],
+   "why": [
+    "GUARDIAN: Evelyn Shores scores first US goal as Americans beat Mexico to finish third",
+    "Wikipedia es: 5,970 reads of \"Primera División de México\""
+   ],
+   "headline": "Primera División de México is trending: pitch a lesser-known story about them, opened with today's news."
+  },
+  {
+   "type": "anniversary",
+   "score": 1.5,
+   "anniversary": {
+    "date": "12-15",
+    "year": 1995,
+    "title": "The Bosman ruling at the European Court of Justice",
+    "people": [
+     "Jean-Marc Bosman"
+    ],
+    "clubs": [
+     "RFC Liège"
+    ],
+    "countries": [
+     "Belgium",
+     "European Union"
+    ],
+    "angle": "Bosman's wages at Liege were cut by roughly 70-75% when he was frozen out, and he received about 312,000 pounds in compensation in 1998.",
+    "round": false,
+    "sources": [
+     "https://en.wikipedia.org/wiki/Bosman_ruling",
+     "https://www.skysports.com/football/news/11095/10100134/how-the-bosman-rule-changed-football-20-years-on"
+    ],
+    "yearsAgo": 31,
+    "inDays": 7
+   },
+   "names": [],
+   "headline": "In 7 days (12-15): 31 years since The Bosman ruling at the European Court of Justice. Angle: Bosman's wages at Liege were cut by roughly 70-75% when he was frozen out, and he received about 312,000 pounds in compensation in 1998.",
+   "why": []
+  },
+  {
+   "type": "new",
+   "score": 1.45,
+   "names": [
+    "Cristiano Ronaldo"
+   ],
+   "why": [
+    "Wikipedia en: 15,836 reads of \"Cristiano Ronaldo\"",
+    "Wikipedia es: 2,520 reads of \"Cristiano Ronaldo\"",
+    "Wikipedia pt: 1,018 reads of \"Cristiano Ronaldo\""
+   ],
+   "headline": "Cristiano Ronaldo is trending: pitch a lesser-known story about them, opened with today's news.",
+   "coveredIn": [
+    10,
+    13,
+    29,
+    43,
+    71,
+    900,
+    911
+   ]
+  },
+  {
+   "type": "anniversary",
+   "score": 1.34,
+   "anniversary": {
+    "date": "12-19",
+    "year": 2009,
+    "title": "Barcelona win a record sixth trophy of the year at the Club World Cup",
+    "people": [
+     "Lionel Messi",
+     "Pedro (footballer, born 1987)",
+     "Pep Guardiola"
+    ],
+    "clubs": [
+     "FC Barcelona",
+     "Estudiantes de La Plata"
+    ],
+    "countries": [
+     "Spain",
+     "Argentina",
+     "United Arab Emirates"
+    ],
+    "angle": "Barcelona were still losing until Pedro equalised about a minute from the end of normal time; Messi's 110th-minute winner gave them six trophies in one calendar year, beating Liverpool's five in 2001.",
+    "round": false,
+    "sources": [
+     "https://en.wikipedia.org/wiki/2009_FIFA_Club_World_Cup",
+     "https://www.uefa.com/news-media/news/01e0-0e739798900a-e1e6996d2c7f-1000--dominant-barca-claim-world-crown"
+    ],
+    "yearsAgo": 17,
+    "inDays": 11
+   },
+   "names": [
+    "Lionel Messi",
+    "Pep Guardiola",
+    "Spain"
+   ],
+   "headline": "In 11 days (12-19): 17 years since Barcelona win a record sixth trophy of the year at the Club World Cup. Angle: Barcelona were still losing until Pedro equalised about a minute from the end of normal time; Messi's 110th-minute winner gave them six trophies in one calendar year, beating Liverpool's five in 2001.",
+   "why": [
+    "Wikipedia es: 2,434 reads of \"Lionel Messi\"",
+    "BBC: Maresca 'did not speak' about charges when joining Man City",
+    "BBC: The part-timers who won three Wembley finals in a row"
+   ],
+   "coveredIn": [
+    10,
+    13,
+    19,
+    20,
+    28,
+    43,
+    71,
+    911
+   ]
+  },
+  {
+   "type": "anniversary",
+   "score": 1.14,
+   "anniversary": {
+    "date": "12-18",
+    "year": 2022,
+    "title": "Argentina beat France on penalties in the World Cup final",
+    "people": [
+     "Lionel Messi",
+     "Kylian Mbappé",
+     "Emiliano Martínez",
+     "Geoff Hurst"
+    ],
+    "clubs": [],
+    "countries": [
+     "Argentina",
+     "France",
+     "Qatar"
+    ],
+    "angle": "Mbappe became only the second man to score a hat-trick in a World Cup final, after Geoff Hurst in 1966, yet ended on the losing side.",
+    "round": false,
+    "sources": [
+     "https://en.wikipedia.org/wiki/2022_FIFA_World_Cup_final",
+     "https://www.cnbc.com/2022/12/18/argentina-beats-france-4-2-on-penalties-to-win-the-world-cup.html"
+    ],
+    "yearsAgo": 4,
+    "inDays": 10
+   },
+   "names": [
+    "Lionel Messi",
+    "Kylian Mbappé",
+    "Emiliano Martínez",
+    "France"
+   ],
+   "headline": "In 10 days (12-18): 4 years since Argentina beat France on penalties in the World Cup final. Angle: Mbappe became only the second man to score a hat-trick in a World Cup final, after Geoff Hurst in 1966, yet ended on the losing side.",
+   "why": [
+    "Wikipedia es: 2,434 reads of \"Lionel Messi\"",
+    "Wikipedia es: 1,682 reads of \"Kylian Mbappé\"",
+    "Wikipedia es: 1,710 reads of \"Emiliano Martínez\""
+   ],
+   "coveredIn": [
+    10,
+    13,
+    19,
+    20,
+    28,
+    34,
+    43,
+    71,
+    911
+   ]
+  },
+  {
+   "type": "new",
+   "score": 1.13,
+   "names": [
+    "Ángel Correa"
+   ],
+   "why": [
+    "Wikipedia es: 16,439 reads of \"Ángel Correa\"",
+    "Wikipedia pt: 1,088 reads of \"Ángel Correa\""
+   ],
+   "headline": "Ángel Correa is trending: pitch a lesser-known story about them, opened with today's news."
+  },
+  {
+   "type": "bank",
+   "score": 1.12,
+   "story": {
+    "number": 56,
+    "title": "Cameroon 1 Argentina 0 / The night the world champions lost to a team that finished with nine",
+    "date": "2026-12-14"
+   },
+   "names": [
+    "Diego Maradona",
+    "England",
+    "Cameroon"
+   ],
+   "headline": "Story 056 \"Cameroon 1 Argentina 0 / The night the world champions lost to a team that finished with nine\" (due 2026-12-14) features Diego Maradona, trending now: move it up or open with today's news.",
+   "why": [
+    "GUARDIAN: The story of how Pelé and Maradona went from friends to bitter rivals"
+   ]
+  }
+ ],
+ "heat": [
+  {
+   "name": "England",
+   "kind": "country",
+   "heat": 8.17,
+   "why": [
+    "BBC: I'm a Celebrity winner Rooney's brand could 'skyrocket'",
+    "BBC: England to host Nations League finals if Three Lions beat Norway",
+    "BBC: The young Lionesses with a point to prove before Brazil 2027",
+    "GUARDIAN: Coroner apologises to family of Maddy Cusack after further delay to inquest"
+   ]
+  },
+  {
+   "name": "Manchester City",
+   "kind": "club",
+   "heat": 6,
+   "why": [
+    "BBC: The unexpected and surprising details in the 958-page Man City document",
+    "BBC: Who are the Man City officials in 'sham' funding 'circle of trust'?",
+    "BBC: Maresca 'did not speak' about charges when joining Man City",
+    "GUARDIAN: Manchester City findings have exposed a weak point in football regulator’s powers | Barney Ronay"
+   ]
+  },
+  {
+   "name": "Manchester United",
+   "kind": "club",
+   "heat": 6,
+   "why": [
+    "BBC: Man Utd drawn away to Chelsea in FA Cup third round",
+    "BBC: I'm a Celebrity winner Rooney's brand could 'skyrocket'",
+    "BBC: Pochettino criticises Premier League over Yoro injury",
+    "GUARDIAN: Manchester United not planning to alter pre-match travel plans after fans’ blockade"
+   ]
+  },
+  {
+   "name": "Arsenal",
+   "kind": "club",
+   "heat": 6,
+   "why": [
+    "BBC: Haaland wants to join Barcelona - Tuesday's gossip",
+    "BBC: Late Gabriel header rescues point for Arsenal against Spurs",
+    "BBC: Can anyone catch Arsenal in Premier League title race?",
+    "GUARDIAN: Arteta insists Arsenal are better than last season – but the stats say different"
+   ]
+  },
+  {
+   "name": "Liverpool",
+   "kind": "club",
+   "heat": 5.17,
+   "why": [
+    "BBC: Bezos consortium wins approval to buy Liverpool stake",
+    "BBC: From Anfield to Harvard: Origi on Liverpool and life after football",
+    "GUARDIAN: Consortium including Amazon founder Jeff Bezos approved to buy 38% stake in Liverpool",
+    "Google Trends GB: \"jarell quansah liverpool transfer rumors\" (500+ searches) - Liverpool 'increasingly likely' to sign England star in £50m transfer deal"
+   ]
+  },
+  {
+   "name": "Mauricio Pochettino",
+   "kind": "person",
+   "heat": 4,
+   "why": [
+    "BBC: Pochettino criticises Premier League over Yoro injury",
+    "GUARDIAN: Barrow and Exeter get chance to slay Premier League giants in FA Cup third-round draw",
+    "GUARDIAN: Manchester United not planning to alter pre-match travel plans after fans’ blockade",
+    "GUARDIAN: Premier League: 10 talking points from the weekend’s action"
+   ]
+  },
+  {
+   "name": "Wales",
+   "kind": "country",
+   "heat": 4,
+   "why": [
+    "BBC: Wales memories led Coleman to shock Lithuania role",
+    "BBC: Is this the end for Wales' 'golden generation'?",
+    "BBC: Wales feel the pain at someone else's party",
+    "GUARDIAN: Football prophecies: the grandchildren who were correctly predicted to play for their country | The Knowledge"
+   ]
+  },
+  {
+   "name": "Newcastle United",
+   "kind": "club",
+   "heat": 4,
+   "why": [
+    "BBC: Hume penalty earns Sunderland Tyne-Wear derby victory",
+    "BBC: Were Sunderland 'lucky' with penalty decisions?",
+    "BBC: Fascinated by the human brain - now working as a psychologist at a Premier League club",
+    "GUARDIAN: Football Daily | Amar Dedic loses his man, his head and place on the pitch in barmy 20 minutes"
+   ]
+  },
+  {
+   "name": "Sunderland",
+   "kind": "club",
+   "heat": 4,
+   "why": [
+    "BBC: Hume penalty earns Sunderland Tyne-Wear derby victory",
+    "BBC: Were Sunderland 'lucky' with penalty decisions?",
+    "GUARDIAN: Sunderland take derby glory as 10-man Newcastle rue Amar Dedic antics",
+    "GUARDIAN: Premier League: 10 talking points from the weekend’s action"
+   ]
+  },
+  {
+   "name": "Chelsea",
+   "kind": "club",
+   "heat": 3,
+   "why": [
+    "BBC: Man Utd drawn away to Chelsea in FA Cup third round",
+    "GUARDIAN: Barrow and Exeter get chance to slay Premier League giants in FA Cup third-round draw",
+    "GUARDIAN: How the Guardian ranked the 100 best female footballers in the world 2026"
+   ]
+  },
+  {
+   "name": "Norway",
+   "kind": "country",
+   "heat": 3,
+   "why": [
+    "BBC: England to host Nations League finals if Three Lions beat Norway",
+    "BBC: Sweden or Serbia? England learn Euro 2028 qualifying opponents",
+    "BBC: Wales feel the pain at someone else's party"
+   ]
+  },
+  {
+   "name": "Peter Murphy",
+   "kind": "person",
+   "heat": 3,
+   "why": [
+    "BBC: Can anyone catch Arsenal in Premier League title race?",
+    "BBC: Are we finally seeing the best of De Zerbi's Spurs?",
+    "BBC: Were Sunderland 'lucky' with penalty decisions?"
+   ]
+  },
+  {
+   "name": "Brazil",
+   "kind": "country",
+   "heat": 3,
+   "why": [
+    "BBC: The young Lionesses with a point to prove before Brazil 2027",
+    "GUARDIAN: Lionesses face fresh cycle challenge of blending old and new in time for World Cup | Suzanne Wrack",
+    "GUARDIAN: ‘It gives motivation to other girls’: Malawi ready to scorch a trail at the 2027 World Cup"
+   ]
+  },
+  {
+   "name": "Everton",
+   "kind": "club",
+   "heat": 3,
+   "why": [
+    "BBC: Fulham twice come from behind to draw with Everton",
+    "BBC: Pickford fined £86k for careless driving in Lamborghini",
+    "GUARDIAN: England goalkeeper Jordan Pickford fined £87,000 for careless driving"
+   ]
+  },
+  {
+   "name": "Scotland",
+   "kind": "country",
+   "heat": 3,
+   "why": [
+    "BBC: Denmark eye revenge over Scotland in Euro 2028 qualifying - Riemer",
+    "BBC: Denmark out for 'revenge' against Scotland - Riemer",
+    "BBC: What does missing World Cup mean for women's football in Scotland?"
+   ]
+  },
+  {
+   "name": "Romano Floriani Mussolini",
+   "kind": "person",
+   "heat": 2.99,
+   "why": [
+    "Wikipedia en: 34,521 reads of \"Romano Floriani Mussolini\"",
+    "Wikipedia es: 7,807 reads of \"Romano Floriani Mussolini\"",
+    "Wikipedia pt: 3,618 reads of \"Romano Floriani Mussolini\""
+   ]
+  },
+  {
+   "name": "Gustavo Gómez",
+   "kind": "person",
+   "heat": 2.5,
+   "why": [
+    "Google Trends GB: \"selena gomez\" (200+ searches) - How Selena Gomez fell in love with London while filming Only Murders",
+    "Wikipedia pt: 2,647 reads of \"Gustavo Gómez\""
+   ]
+  },
+  {
+   "name": "Wayne Rooney",
+   "kind": "person",
+   "heat": 2.47,
+   "why": [
+    "BBC: I'm a Celebrity winner Rooney's brand could 'skyrocket'",
+    "Wikipedia en: 29,196 reads of \"Wayne Rooney\""
+   ]
+  },
+  {
+   "name": "Thando Mngomeni",
+   "kind": "person",
+   "heat": 2.43,
+   "why": [
+    "BBC: Former South Africa footballer found murdered in Johannesburg",
+    "Wikipedia en: 27,190 reads of \"Thando Mngomeni\""
+   ]
+  },
+  {
+   "name": "Rangers F.C.",
+   "kind": "club",
+   "heat": 2,
+   "why": [
+    "BBC: VAR dominates narrative in cup final dress rehearsal",
+    "BBC: Podcast: Rangers back on top after dramatic night at Hibs"
+   ]
+  },
+  {
+   "name": "Barcelona",
+   "kind": "club",
+   "heat": 2,
+   "why": [
+    "BBC: Haaland wants to join Barcelona - Tuesday's gossip",
+    "GUARDIAN: European football: Inter salvage point in wild 4-4 draw; Barcelona ease nine points clear"
+   ]
+  },
+  {
+   "name": "Pep Guardiola",
+   "kind": "person",
+   "heat": 2,
+   "why": [
+    "BBC: Maresca 'did not speak' about charges when joining Man City",
+    "BBC: The part-timers who won three Wembley finals in a row"
+   ]
+  },
+  {
+   "name": "Denmark",
+   "kind": "country",
+   "heat": 2,
+   "why": [
+    "BBC: Denmark eye revenge over Scotland in Euro 2028 qualifying - Riemer",
+    "BBC: Denmark out for 'revenge' against Scotland - Riemer"
+   ]
+  },
+  {
+   "name": "Sheffield United",
+   "kind": "club",
+   "heat": 2,
+   "why": [
+    "BBC: Sheff Utd win appeal against Tanganga red card",
+    "GUARDIAN: Coroner apologises to family of Maddy Cusack after further delay to inquest"
+   ]
+  },
+  {
+   "name": "Harry Kane",
+   "kind": "person",
+   "heat": 2,
+   "why": [
+    "BBC: 73 goals from dropping deep - we ask Kane to break down how he did it",
+    "GUARDIAN: Harry Kane favourite to win BBC Sports Personality of the Year as shortlist revealed"
+   ]
+  },
+  {
+   "name": "Spain",
+   "kind": "country",
+   "heat": 2,
+   "why": [
+    "GUARDIAN: Betis’ mind-bending win over Atlético was the game of any and every season",
+    "GUARDIAN: Women’s World Cup 2027 power rankings: Spain lead the way, USA wobble"
+   ]
+  },
+  {
+   "name": "Lazio",
+   "kind": "club",
+   "heat": 2,
+   "why": [
+    "GUARDIAN: Lazio prove again they are unmissable in rehearsal for pivotal Rome derby",
+    "GUARDIAN: European football: Betis strike late to seal incredible 6-5 win over Atlético"
+   ]
+  },
+  {
+   "name": "Atalanta",
+   "kind": "club",
+   "heat": 2,
+   "why": [
+    "GUARDIAN: Lazio prove again they are unmissable in rehearsal for pivotal Rome derby",
+    "GUARDIAN: European football: Betis strike late to seal incredible 6-5 win over Atlético"
+   ]
+  },
+  {
+   "name": "United States",
+   "kind": "country",
+   "heat": 2,
+   "why": [
+    "GUARDIAN: Evelyn Shores scores first US goal as Americans beat Mexico to finish third",
+    "GUARDIAN: Sluggish USWNT lose 1-0 to Jamaica: what went wrong and what does it mean for the World Cup?"
+   ]
+  },
+  {
+   "name": "Ez Abde",
+   "kind": "person",
+   "heat": 1.79,
+   "why": [
+    "GUARDIAN: European football: Betis strike late to seal incredible 6-5 win over Atlético",
+    "Wikipedia es: 6,128 reads of \"Ez Abde\""
+   ]
+  },
+  {
+   "name": "Primera División de México",
+   "kind": "person",
+   "heat": 1.78,
+   "why": [
+    "GUARDIAN: Evelyn Shores scores first US goal as Americans beat Mexico to finish third",
+    "Wikipedia es: 5,970 reads of \"Primera División de México\""
+   ]
+  },
+  {
+   "name": "Cristiano Ronaldo",
+   "kind": "person",
+   "heat": 1.61,
+   "why": [
+    "Wikipedia en: 15,836 reads of \"Cristiano Ronaldo\"",
+    "Wikipedia es: 2,520 reads of \"Cristiano Ronaldo\"",
+    "Wikipedia pt: 1,018 reads of \"Cristiano Ronaldo\""
+   ]
+  },
+  {
+   "name": "Ángel Correa",
+   "kind": "person",
+   "heat": 1.25,
+   "why": [
+    "Wikipedia es: 16,439 reads of \"Ángel Correa\"",
+    "Wikipedia pt: 1,088 reads of \"Ángel Correa\""
+   ]
+  },
+  {
+   "name": "Axel Werner",
+   "kind": "person",
+   "heat": 1.21,
+   "why": [
+    "Wikipedia es: 16,124 reads of \"Axel Werner\""
+   ]
+  },
+  {
+   "name": "Mike Tomlin",
+   "kind": "person",
+   "heat": 1.18,
+   "why": [
+    "Wikipedia en: 15,242 reads of \"Mike Tomlin\""
+   ]
+  },
+  {
+   "name": "AC Milan",
+   "kind": "club",
+   "heat": 1,
+   "why": [
+    "BBC: Haaland wants to join Barcelona - Tuesday's gossip"
+   ]
+  },
+  {
+   "name": "Djibril Cissé",
+   "kind": "person",
+   "heat": 1,
+   "why": [
+    "BBC: Haaland wants to join Barcelona - Tuesday's gossip"
+   ]
+  },
+  {
+   "name": "Milan",
+   "kind": "club",
+   "heat": 1,
+   "why": [
+    "BBC: Haaland wants to join Barcelona - Tuesday's gossip"
+   ]
+  },
+  {
+   "name": "Erling Haaland",
+   "kind": "person",
+   "heat": 1,
+   "why": [
+    "BBC: Haaland wants to join Barcelona - Tuesday's gossip"
+   ]
+  },
+  {
+   "name": "Tottenham Hotspur",
+   "kind": "club",
+   "heat": 1,
+   "why": [
+    "BBC: Are we finally seeing the best of De Zerbi's Spurs?"
+   ]
+  }
+ ]
+}
