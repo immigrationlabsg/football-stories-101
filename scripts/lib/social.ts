@@ -136,7 +136,11 @@ export function socialPosts(story: LoadedStory, ctx: { kind: 'scheduled' | 'arch
   }
   // A voiced Reel opens every caption with its spoken hook, the same words as the Reel's first frame and the YouTube
   // title (owner, 11 Nov 2026: "match hook for all platforms").
-  const hookLine = story.data.narratedReel && story.data.hook ? story.data.hook.trim().replace(/([^.!?])$/, '$1.') : '';
+  const spokenHook = story.data.narratedReel && story.data.hook ? story.data.hook.trim().replace(/([^.!?])$/, '$1.') : '';
+  // Test 4 (owner's OK 9 Nov 2026, data/experiments.json): "Day 1/10" to "Day 10/10" in the caption of the ten
+  // "Countdown to Boxing Day" stories, 17-26 Dec 2026. Only stories in that series carry it.
+  const countdown = story.data.series === 'Countdown to Boxing Day' && story.data.seriesOrder ? `Day ${story.data.seriesOrder}/10 to Boxing Day.` : '';
+  const hookLine = [countdown, spokenHook].filter(Boolean).join('\n\n');
   const opening = [hookLine, m ? [head, REVEAL, tailOfOpening, afterReveal].filter(Boolean).join('\n\n') : plain].filter(Boolean).join('\n\n');
   const facebook = [
     opening,

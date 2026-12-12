@@ -1,0 +1,73 @@
+{
+  "A": {
+    "player": "Jimmy Greaves",
+    "want": "Greaves's face, clearly visible, ideally from his Tottenham years (1961-70). Paint him in Tottenham's plain early-1960s white home shirt (navy collar and cuffs, no sponsor, no maker logo) for the 16 Dec 1961 debut; the painter must check the 1961-62 shirt against a real photo before adding any badge. No Spurs-era match photo of Greaves that names him was found on Commons (see notes).",
+    "queries": ["Jimmy Greaves", "Jimmy Greaves 1961", "Greaves Bestanddeelnr", "Tottenham Hotspur Atletico Madrid 1963"],
+    "candidates": [
+      {
+        "commons": "File:Jimmy Greaves (cropped).jpg",
+        "licence": "CC BY-SA 3.0 nl",
+        "author": "Jack de Nijs for Anefo (Nationaal Archief)",
+        "date": "1964-12-08",
+        "what": "Black-and-white head-and-shoulders portrait at Schiphol, Amsterdam, on an England trip: sheepskin-collared coat, shirt and tie. Face very clear. Spurs era, but not in kit.",
+        "verdict": "Best safely licensed face reference. Crop of File:Bobby Charlton en rechts Jimmy Greaves voor het Hiltonhotel te Amsterdam, Bestanddeelnr 917-2183.jpg / the Anefo arrival series (the full Anefo originals are CC0)."
+      },
+      {
+        "commons": "File:Bobby Charlton en rechts Jimmy Greaves voor het Hiltonhotel te Amsterdam, Bestanddeelnr 917-2183.jpg",
+        "licence": "CC0",
+        "author": "Jack de Nijs for Anefo",
+        "date": "1964-12-08",
+        "what": "Charlton and Greaves (right) outside the Hilton, Amsterdam, wearing caps ('met mutsen op'). Named in the archive caption.",
+        "verdict": "Second face reference; caps hide the hair."
+      },
+      {
+        "commons": "File:Jimmy Greaves - 1961 - AC Milan.jpg",
+        "licence": "Public domain (as tagged on Commons; doubtful, see note)",
+        "author": "Popperfoto/Getty Images (per Commons); source given as gazzettadelsud.it, 19 Sep 2021",
+        "date": "1961-08",
+        "what": "Colour portrait in AC Milan's red-and-black striped shirt, hands on hips, face very clear. 470 x 626 px.",
+        "verdict": "The best likeness and it fits the Milan thread, but the public-domain claim rests on a Getty/Popperfoto picture copied from a newspaper site, so it may be deleted or contested. Use only after the producer checks the licence basis on the file page (e.g. a PD-Italy tag). Low resolution."
+      },
+      {
+        "commons": "File:Jimmy Greaves 1959.jpg",
+        "licence": "Public domain (crop of File:England national football team, 28 October 1959.jpg, from Rekord-Magasinet nr 1, 1960; the file also carries a CC-BY-SA-4.0 category, so check the page)",
+        "author": "Eskil Malmberg (team photo) / crop by Hesekiel",
+        "date": "1959-10-28",
+        "what": "Colour crop from the England team photo at Wembley: white England shirt with three-lions badge, arms folded. Chelsea era, aged 19.",
+        "verdict": "Younger face (two years before the debut); England kit, not Spurs. Backup only."
+      }
+    ],
+    "notes": "Commons search found Anefo's 15 May 1963 Cup Winners' Cup final series (Tottenham v Atlético Madrid, Rotterdam, CC0, Harry Pot), but no file there names Greaves: the team group 'Nr 14 en 15 Elftal Tottenham Hots, Bestanddeelnr 915-1586' is not captioned by player, so it cannot count as a verified photo of him. A real photo of Greaves exists (several), but no named photo of him in Spurs kit was found."
+  },
+  "B": {
+    "player": "Kaká",
+    "want": "Kaká in AC Milan's red-and-black striped adidas home shirt with the bwin sponsor and number 22, face clearly visible (2007-08 era kit).",
+    "queries": ["Kaka AC Milan", "Kaká Milan 2007", "Kaka Milan 22", "Kaka of AC Milan"],
+    "candidates": [
+      {
+        "commons": "File:Kaka of AC Milan, April 19, 2009.jpg",
+        "licence": "CC BY 2.0",
+        "author": "Tsutomu Takasu (Flickr: gowestphoto)",
+        "date": "2009-04-19",
+        "what": "Kaká in action, Milan v Torino, San Siro. Commons categories: 'A.C. Milan team jerseys (adidas)', 'Bwin'.",
+        "verdict": "First choice. Already in data/reference-photos.json for story 013 (Henry v Kaká), so it is a verified photo of him; the shirt is the 2008-09 version, so the painter should check the 2007-08 detail if it differs."
+      },
+      {
+        "commons": "File:Kaka06052007.jpg",
+        "licence": "CC BY-SA 3.0",
+        "author": "Roberto Vicario",
+        "date": "2007-05-06",
+        "what": "Kaká, 2007 (453 x 680 px). Not viewed at full size here.",
+        "verdict": "Backup from the right year; check the kit and face before use."
+      },
+      {
+        "commons": "File:Kaka in Moscow 2007.jpg",
+        "licence": "CC BY-SA 3.0",
+        "author": "Мельников Александр",
+        "date": "2007-08-03",
+        "what": "Kaká in Moscow, 2007 (416 x 580 px). Not viewed here.",
+        "verdict": "Backup; check kit and face first."
+      }
+    ]
+  }
+}

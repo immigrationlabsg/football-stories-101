@@ -1,0 +1,20 @@
+{
+  "A": {
+    "player": "Zlatan Ibrahimović",
+    "want": "Ibrahimović in Sweden's yellow shirt around 2012, ideally in action; first choice is the Euro 2012 v England photo (2) (yellow number 10, captain's armband, passing the ball, crowd in yellow behind). It was viewed at full size on 28 Nov 2026: real Umbro maker logo and the Sweden badge are visible, so paint them as the photo shows them. Small file (525 x 656), so check the painting's sharpness at full size.",
+    "queries": [
+      "Zlatan Ibrahimović Sweden 2012",
+      "Zlatan Ibrahimovic Euro 2012",
+      "Ibrahimović Sverige landslaget (rate-limited, HTTP 429 four times; not completed)"
+    ],
+    "candidates": [
+      { "file": "File:Zlatan Ibrahimović Euro 2012 vs England (2).JPG", "licence": "CC BY-SA 3.0", "author": "Илья Хохлов (Ilya Khokhlov)", "size": "525x656", "note": "FIRST CHOICE. Viewed: action shot, yellow No. 10 shirt, armband. The Commons date reads 2012-06-17, but the Sweden v England Euro 2012 match was on 15 June 2012; the file name and description say 'vs England'. Treat the date field as unreliable and the match as stated in the description." },
+      { "file": "File:Zlatan Ibrahimović Euro 2012 vs England.JPG", "licence": "CC BY-SA 3.0", "author": "Илья Хохлов (Ilya Khokhlov)", "size": "435x656", "note": "Viewed: standing portrait, yellow No. 10, armband. Same date caveat." },
+      { "file": "File:Zlatan Ibrahimović goal celebration Euro 2012 vs France.jpg", "licence": "CC BY-SA 3.0", "author": "Дмитрий Неймырок", "size": "656x437", "note": "Not viewed. Sweden v France, 19 June 2012 per the match; the Commons date reads 2012-06-25." },
+      { "file": "File:Zlatan Ibrahimović Euro 2012 vs France 05.jpg", "licence": "CC BY-SA 3.0", "author": "Дмитрий Неймырок", "size": "656x437", "note": "Not viewed." },
+      { "file": "File:Zlatan Ibrahimović Euro 2012 vs Ukraine.JPG", "licence": "CC BY-SA 3.0", "author": "Илья Хохлов (Ilya Khokhlov)", "size": "656x435", "note": "Not viewed." },
+      { "file": "File:Goteborg Gamla Ullevi SWE-ICE 15 Zlatan Ibrahimovic.jpg", "licence": "CC BY-SA 3.0", "author": "Andrzej Otrębski", "size": "902x1543", "note": "Not viewed. Sweden v Iceland friendly, Gamla Ullevi, 30 May 2012. Largest file of the set." },
+      { "file": "File:Sweden-England kick-off.jpg", "licence": "CC BY 2.0", "author": "Erik Cleves Kristensen", "size": "3232x3232", "note": "Euro 2012 Sweden v England kick-off, 15 June 2012. Not viewed; a wide scene, so a named player is not guaranteed to be identifiable. Usable for a stadium shot only." }
+    ]
+  }
+}

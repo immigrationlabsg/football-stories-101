@@ -61,59 +61,61 @@ Assigned numbers are reserved. Status: drafted, scheduled, sent. Add new angles 
 | 052 | Moments | On this day: Benzema v Salah / Two openers on 10 December that won nothing on the night | scheduled |
 | 053 | Players | Guess the legend / Jay-Jay Okocha: a friend's training session, a record fee, Olympic gold and a run past Oliver Kahn | cancelled (owner, 18 Nov 2026: no more quizzes) |
 | 054 | Moments | David Beckham v Greece / Five failed free kicks, then the one that sent England to the World Cup (6 October 2001) | scheduled |
-| 055 | Players | Lily Parr and the Dick, Kerr Ladies: 53,000 at Goodison, then a ban (moved from 030) | scheduled |
+| 055 | Moments | On this day: Zico v Messi / Two 3–0 nights on 13 December, 41 years apart | scheduled |
 | 056 | Moments | Italia 90 opening match: Cameroon beat the world champions with nine men (moved from 032) | scheduled |
 | 057 | Moments | On this day: Pelé v Cristiano Ronaldo / A 1,000th goal, a hat-trick in Sweden and one night in Zurich (moved from 031) (held as draft: redone as a new-style 20:00 extra on 19 Nov) | held |
-| 058 | Clubs | Parma in the 1990s: the small-town club Parmalat built, and how it fell | reserved |
-| 059 | Eras | France 1998–2000: World Cup and European champions back to back | reserved |
-| 060 | Moments | Rivaldo v Valencia, 17 June 2001: the overhead kick that put Barcelona in the Champions League | reserved |
-| 061 | Players | Zlatan Ibrahimović: from Rosengård to the 30-yard bicycle kick against England | reserved |
-| 062 | Clubs | Super Depor: Deportivo La Coruña, champions of Spain in 2000 | reserved |
-| 063 | Eras | Manchester United's Class of 92: six youth-team players and a first team (follow-up of 047) | reserved |
+| 058 | Players | Lily Parr and the Dick, Kerr Ladies: 53,000 at Goodison, then a ban (moved from 055) | scheduled |
+| 059 | Moments | On this day: Greaves v Kaká / Two great days on 16 December, with Milan between them | scheduled (16 Dec) |
+| 060 | Clubs | Parma in the 1990s: the small-town club Parmalat built, and how it fell | scheduled (17 Dec, countdown day 1) |
+| 061 | Eras | France 1998–2000: World Cup and European champions back to back | scheduled (18 Dec, countdown day 2) |
+| 062 | Moments | Rivaldo v Valencia, 17 June 2001: the overhead kick that put Barcelona in the Champions League | scheduled (19 Dec, countdown day 3) |
+| 063 | Players | Zlatan Ibrahimović: from Rosengård to the 30-yard bicycle kick against England | scheduled (20 Dec, countdown day 4) |
+| 064 | Clubs | Super Depor: Deportivo La Coruña, champions of Spain in 2000 | scheduled (21 Dec, countdown day 5) |
+| 065 | Eras | Manchester United's Class of 92: six youth-team players and a first team | scheduled (22 Dec, countdown day 6) |
 | — | Moments | Berlin, 9 July 2006: Zidane's last match and the headbutt | used by extra 908 (15 Nov); do not draft |
 | — | Moments | Cristiano Ronaldo, Solna, 19 November 2013: the hat-trick after the Ballon d'Or deadline (the Ronaldo half of 057, redone without Pelé) | used by extra 911 (19 Nov); do not draft |
-| 064 | Players | Ronaldo (R9), the second career: Real Madrid, the Old Trafford hat-trick and Corinthians (follow-up of 001) | reserved |
-| 065 | Clubs | Galatasaray 2000: Hagi and the first European trophy for a Turkish club | reserved |
-| 066 | Eras | Van Gaal's Ajax 1994–95: an unbeaten league season and the Champions League, built on the club's own academy (follow-up of 004) | reserved |
-| 067 | Moments | Pasadena, 17 July 1994: Roberto Baggio's penalty | reserved |
-| 068 | Players | Romário at Barcelona: the hat-trick in the 5–0 against Real Madrid, January 1994 | reserved |
-| 069 | Clubs | Monaco 2004: a Champions League final from a club in a city of 38,000 | reserved |
-| 070 | Eras | The USA women's team, 1991–99: two World Cups and 90,185 at the Rose Bowl | reserved |
-| 071 | Moments | Wembley, 15 June 1996: Gascoigne's goal against Scotland | reserved |
-| 072 | Players | Didier Drogba: Munich 2012, the late header and the last penalty of the Champions League final (follow-up of 026; the 2005 peace appeal is already told in 026) | reserved |
-| 073 | Clubs | Leeds United 2001: a Champions League semi-final, then the debts | reserved |
-| 074 | Eras | Brazil 1970: Pelé, and Jairzinho scoring in every match of the World Cup | reserved |
-| 075 | Moments | Selhurst Park, 25 January 1995: Cantona's kick and what came after | reserved |
-| 076 | Players | Andriy Shevchenko: from the Chernobyl evacuation to the 2004 Ballon d'Or | reserved |
-| 077 | Clubs | Corinthians Democracy: Sócrates and the club that let its players vote, 1982–84 | reserved |
-| 078 | Eras | Spain 2008–12: three major tournaments in a row, ending 4–0 against Italy | reserved |
-| 079 | Moments | Belgrade, 20 June 1976: Panenka's chip, practised for chocolate and beer | reserved |
-| 080 | Players | Johan Cruyff and the 1978 World Cup: the reason he gave 30 years later (follow-up of 004) | reserved |
-| 081 | Clubs | Lyon's women: five European titles in a row and eight in all (follow-up of 024) | reserved |
-| 082 | Eras | Bayern Munich 1974–76: three European Cups and the square posts of Hampden | reserved |
-| 083 | Moments | Daejeon, 18 June 2002: Ahn Jung-hwan's golden goal and the row with Perugia | reserved |
-| 084 | Players | Stanley Matthews: the first Ballon d'Or, won at 41 | reserved |
-| 085 | Clubs | Steaua Bucharest, Seville 1986: Duckadam saved all four Barcelona penalties, and his top-level career ended that summer | reserved |
-| 086 | Eras | Liverpool under Bob Paisley, 1974–83: the reluctant number two who won three European Cups | reserved |
-| 087 | Moments | Munich, 25 June 1988: Van Basten began Euro 88 on the bench and ended it with the volley | reserved |
-| 088 | Players | Homare Sawa: Japan had never beaten the USA in 25 games, then the 2011 World Cup final | reserved |
-| 089 | Clubs | Kaiserslautern 1997–98: promoted, then champions of Germany at the first attempt | reserved |
-| 090 | Eras | Mourinho's Porto 2002–04: the UEFA Cup, the Champions League, and a team broken up within weeks | reserved |
-| 091 | Moments | Hamburg, 22 June 1974: East Germany beat West Germany, and the losers won the World Cup | reserved |
-| 092 | Players | Ada Hegerberg: the first women's Ballon d'Or, won while she refused to play for Norway | reserved |
-| 093 | Clubs | Blackburn Rovers 1994–95: champions after losing on the final day at Anfield | reserved |
-| 094 | Eras | Brazil 1982: Zico, Sócrates, Falcão, and the draw they could not get against Italy | reserved |
-| 095 | Moments | Lyon, 3 June 1997: Roberto Carlos's free kick against France, and the physics paper that explained it | reserved |
-| 096 | Players | Gianluigi Buffon: the midfielder who became a goalkeeper because of Cameroon's Thomas N'Kono | reserved |
-| 097 | Clubs | Marseille 1993: European champions, then barred from defending the title | reserved |
-| 098 | Eras | Cruyff's Barcelona Dream Team, 1991–94: the first European Cup, then a 4–0 final defeat | reserved |
-| 099 | Moments | Gijón, 25 June 1982: West Germany 1–0 Austria, both went through and Algeria went home (never "fixed": collusion was never proven; same tournament as 094, keep a week apart) | reserved |
-| 100 | Players | Luís Figo at Camp Nou, 23 November 2002: the pig's head, the long stoppage and his old coach's blame (follow-up of 050; 7+ days from 050) | reserved |
-| 101 | Clubs | Inter, Madrid, 22 May 2010: the Italian treble winners started the final with no Italian | reserved |
-| 102 | Eras | Estudiantes de La Plata 1967–70: Zubeldía's team of doctors and the world title won at Old Trafford | reserved |
-| 103 | Moments | Munich, 7 July 1974: the missing corner flags and Neeskens's penalty before a German touched the ball | reserved |
-| 104 | Players | Sarina Wiegman: a PE teacher who never played at a Euros, then won three as a coach | reserved |
-| 105 | Clubs | Bayer Leverkusen: "Neverkusen" lost three trophies in 11 days in 2002, then the unbeaten title of 2024 and the one final they lost | reserved |
+| 066 | Players | Ronaldo (R9), the second career: Real Madrid, the Old Trafford hat-trick and Corinthians (follow-up of 001) | reserved |
+| 067 | Clubs | Galatasaray 2000: Hagi and the first European trophy for a Turkish club | reserved |
+| 068 | Eras | Van Gaal's Ajax 1994–95: an unbeaten league season and the Champions League, built on the club's own academy (follow-up of 004) | reserved |
+| 069 | Moments | Pasadena, 17 July 1994: Roberto Baggio's penalty | reserved |
+| 070 | Players | Romário at Barcelona: the hat-trick in the 5–0 against Real Madrid, January 1994 | reserved |
+| 071 | Clubs | Monaco 2004: a Champions League final from a club in a city of 38,000 | reserved |
+| 072 | Eras | The USA women's team, 1991–99: two World Cups and 90,185 at the Rose Bowl | reserved |
+| 073 | Moments | Wembley, 15 June 1996: Gascoigne's goal against Scotland | reserved |
+| 074 | Players | Didier Drogba: Munich 2012, the late header and the last penalty of the Champions League final (follow-up of 026; the 2005 peace appeal is already told in 026) | reserved |
+| 075 | Clubs | Leeds United 2001: a Champions League semi-final, then the debts (follow-up of 913: the extra Reel on 26 Nov 2026 already tells the semi, the debts and minus 15; take a new angle) | reserved |
+| 076 | Eras | Brazil 1970: Pelé, and Jairzinho scoring in every match of the World Cup | reserved |
+| 077 | Moments | Selhurst Park, 25 January 1995: Cantona's kick and what came after | reserved |
+| 078 | Players | Andriy Shevchenko: from the Chernobyl evacuation to the 2004 Ballon d'Or | reserved |
+| 079 | Clubs | Corinthians Democracy: Sócrates and the club that let its players vote, 1982–84 | reserved |
+| 080 | Eras | Spain 2008–12: three major tournaments in a row, ending 4–0 against Italy | reserved |
+| 081 | Moments | Belgrade, 20 June 1976: Panenka's chip, practised for chocolate and beer | reserved |
+| 082 | Players | Johan Cruyff and the 1978 World Cup: the reason he gave 30 years later (follow-up of 004) | reserved |
+| 083 | Clubs | Lyon's women: five European titles in a row and eight in all (follow-up of 024) | reserved |
+| 084 | Eras | Bayern Munich 1974–76: three European Cups and the square posts of Hampden | reserved |
+| 085 | Moments | Daejeon, 18 June 2002: Ahn Jung-hwan's golden goal and the row with Perugia | reserved |
+| 086 | Players | Stanley Matthews: the first Ballon d'Or, won at 41 | reserved |
+| 087 | Clubs | Steaua Bucharest, Seville 1986: Duckadam saved all four Barcelona penalties, and his top-level career ended that summer | reserved |
+| 088 | Eras | Liverpool under Bob Paisley, 1974–83: the reluctant number two who won three European Cups | reserved |
+| 089 | Moments | Munich, 25 June 1988: Van Basten began Euro 88 on the bench and ended it with the volley | reserved |
+| 090 | Players | Homare Sawa: Japan had never beaten the USA in 25 games, then the 2011 World Cup final | reserved |
+| 091 | Clubs | Kaiserslautern 1997–98: promoted, then champions of Germany at the first attempt | reserved |
+| 092 | Eras | Mourinho's Porto 2002–04: the UEFA Cup, the Champions League, and a team broken up within weeks | reserved |
+| 093 | Moments | Hamburg, 22 June 1974: East Germany beat West Germany, and the losers won the World Cup | reserved |
+| 094 | Players | Ada Hegerberg: the first women's Ballon d'Or, won while she refused to play for Norway | reserved |
+| 095 | Clubs | Blackburn Rovers 1994–95: champions after losing on the final day at Anfield | reserved |
+| 096 | Eras | Brazil 1982: Zico, Sócrates, Falcão, and the draw they could not get against Italy | reserved |
+| 097 | Moments | Lyon, 3 June 1997: Roberto Carlos's free kick against France, and the physics paper that explained it | reserved |
+| 098 | Players | Gianluigi Buffon: the midfielder who became a goalkeeper because of Cameroon's Thomas N'Kono | reserved |
+| 099 | Clubs | Marseille 1993: European champions, then barred from defending the title | reserved |
+| 100 | Eras | Cruyff's Barcelona Dream Team, 1991–94: the first European Cup, then a 4–0 final defeat | reserved |
+| 101 | Moments | Gijón, 25 June 1982: West Germany 1–0 Austria, both went through and Algeria went home (never "fixed": collusion was never proven; same tournament as 094, keep a week apart) | reserved |
+| 102 | Players | Luís Figo at Camp Nou, 23 November 2002: the pig's head, the long stoppage and his old coach's blame (follow-up of 050; 7+ days from 050) | reserved |
+| 103 | Clubs | Inter, Madrid, 22 May 2010: the Italian treble winners started the final with no Italian | reserved |
+| 104 | Eras | Estudiantes de La Plata 1967–70: Zubeldía's team of doctors and the world title won at Old Trafford | reserved |
+| 105 | Moments | Munich, 7 July 1974: the missing corner flags and Neeskens's penalty before a German touched the ball | reserved |
+| 106 | Players | Sarina Wiegman: a PE teacher who never played at a Euros, then won three as a coach | reserved |
+| 107 | Clubs | Bayer Leverkusen: "Neverkusen" lost three trophies in 11 days in 2002, then the unbeaten title of 2024 and the one final they lost | reserved |
 | 108 | Eras | Hungary's Golden Team, 1950–56: 31 matches unbeaten over four years, and the one defeat was the World Cup final (follow-up of 002: Wembley, the 7–1 and the 1956 break-up are told there; one-line recap only) | reserved |
 | 109 | Moments | Córdoba, 21 June 1978: Archie Gemmill's goal against the Netherlands was still not enough, and the 1,000th World Cup goal came in the same match | reserved |
 | 110 | Players | Just Fontaine: 13 goals at the 1958 World Cup in borrowed boots, and the broken leg in 1960 he never came back from (he retired in 1962) | reserved |

@@ -1,0 +1,62 @@
+{
+  "A": {
+    "player": "Zico",
+    "want": "Zico in Flamengo's red-and-black hooped shirt, ideally 1981, face clearly visible (the Tokyo match kit was Flamengo's white away shirt per Wikipedia's kit box, but no free photo of it was found; the red-and-black home shirt of the same season is the recognisable choice)",
+    "queries": ["Zico Flamengo", "Zico 1981", "Zico Brasil 1982", "Flamengo v cobreloa 1981"],
+    "commonsFound": [
+      {
+        "file": "File:Zico flamengo elgrafico.jpg",
+        "licence": "Public domain",
+        "author": "Unknown author (El Gráfico)",
+        "date": "1981",
+        "size": "4423 x 2866",
+        "description": "Zico playing for Flamengo",
+        "note": "First choice: 1981, Flamengo, large file. Check at full size that his face is clear enough to paint from."
+      },
+      {
+        "file": "File:Flamengo v cobreloa 1981 06.jpg",
+        "licence": "Public domain",
+        "author": "Unknown author",
+        "date": "1981-11-23",
+        "size": "654 x 469",
+        "description": "Flamengo team before the Libertadores play-off in Montevideo; Zico is in the bottom row",
+        "note": "Team group, small file: only a fallback for likeness or kit reference."
+      },
+      {
+        "file": "File:Zico y pele en flamengo 1979.jpg",
+        "licence": "Public domain",
+        "author": "Ricardo Alfieri",
+        "date": "1979-04-06",
+        "size": "486 x 1012",
+        "description": "Zico and Pelé during a benefit match in Rio de Janeiro",
+        "note": "Shows Pelé too; crop or use only as a likeness check."
+      }
+    ]
+  },
+  "B": {
+    "player": "Lionel Messi",
+    "want": "Messi in Argentina's sky-blue-and-white striped adidas number 10 shirt at the 2022 World Cup, face clearly visible",
+    "queries": ["Lionel Messi Argentina 2022", "Lionel Messi WC2022", "Messi Argentina World Cup 2022"],
+    "commonsFound": [
+      {
+        "file": "File:Lionel-Messi-Argentina-2022-FIFA-World-Cup.jpg",
+        "licence": "CC BY 4.0",
+        "author": "Hossein Zohrevand",
+        "date": "2022-11-26",
+        "size": "533 x 798",
+        "description": "Lionel Messi playing for Argentina at the 2022 FIFA World Cup",
+        "note": "First choice: the 2022 World Cup shirt. Several cropped and upscaled derivatives of this file exist on Commons."
+      },
+      {
+        "file": "File:Lionel Messi WC2022.jpg",
+        "licence": "CC BY 4.0",
+        "author": "Hossein Zohrevand",
+        "date": "2022-12-02",
+        "size": "720 x 744",
+        "description": "Messi with Argentina at the 2022 World Cup in Qatar",
+        "note": "Alternative from the same photographer."
+      }
+    ],
+    "caution": "data/reference-photos.json (key 028, the Baggio v Messi comparison) records that OpenAI refused every new Messi painting on 26 Oct 2026 and an earlier Messi painting was reused with the owner's approval. A new 2022 Argentina painting may be refused again; if so, the owner decides (the earlier paintings show Barcelona kits, which do not match this story)."
+  }
+}

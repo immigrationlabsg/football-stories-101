@@ -138,8 +138,9 @@
       "end": "2026-12-26",
       "change": "'Day 1/10' to 'Day 10/10' countdown to Boxing Day on the 10 daily stories. Comparisons and the quiz pause for those 10 days. The one 10-day test (an exception to Monday-Sunday).",
       "counted": {
-        "stories": { "from": 59, "to": 68 },
+        "stories": { "from": 60, "to": 69 },
         "storiesConfirmed": false,
+        "storiesNote": "Corrected 12 Dec 2026 (weekly drafting run): 060-065 are dated 17-22 Dec with series \"Countdown to Boxing Day\", seriesOrder 1-6; 066-069 (23-26 Dec) are still to be written, so storiesConfirmed stays false until they exist. The caption line \"Day N/10 to Boxing Day.\" is added by scripts/lib/social.ts from the series; the Reel shows it on the first frame. The compare window (49-58) is still wrong and is not a number range any more (7-16 Dec: 075, 076, 079, 052, 077, 054, 078, 056, 058, 059): for the weekly review.",
         "rule": "All 10 daily posts of 17-26 Dec. The numbers 059-068 assume one story a day with no gaps from 020 on 8 Nov; at the 7 Dec review they were already wrong (most dailies since 2 Dec carry new numbers 070-079, 052 and 054 kept theirs, and no story is dated after 15 Dec yet; the compare window 049-058 is wrong too, as 049, 050, 051, 053, 055 and 057 are drafts), so confirm them against the story files when the countdown is built, and correct this entry before 17 Dec. Extras (900-999, the 20:00 series; 909 exists since 9 Nov) do not count."
       },
       "excludeStories": "900-999",

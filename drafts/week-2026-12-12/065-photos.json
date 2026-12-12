@@ -1,0 +1,51 @@
+{
+  "story": "065-manchester-united-class-of-92",
+  "featured": "Paul Scholes (listed first in players); the hook is about Scholes and Phil Neville missing the 1992 final",
+  "note": "Licences read from each file's Commons wikitext (action=raw) on 12 Dec 2026; the Commons API was rate-limiting this session. Previews were downloaded at 1000-1280 px and looked at. No 1990s Manchester United photo with a clear face was found on Commons for any of the six; the 1990s photos (1999 FA Cup final, Michael Cairns) are long shots, faces not readable. data/reference-photos.json not edited (another agent owns it).",
+  "candidates": [
+    {
+      "rank": 1,
+      "file": "File:P Scholes.jpg",
+      "url": "https://commons.wikimedia.org/wiki/File:P_Scholes.jpg",
+      "licence": "CC BY 2.0 (Flickr)",
+      "author": "James Adams (Flickr: jmage)",
+      "date": "2008-08-06",
+      "shows": "Paul Scholes, waist-up, three-quarter view, looking at the camera; clear face, dark background",
+      "kit": "Manchester United red home shirt 2007-09 (Nike swoosh, AIG sponsor as the photo shows), white shorts",
+      "use": "Best face for the hero painting of the featured player"
+    },
+    {
+      "rank": 2,
+      "file": "File:Paul Scholes.jpg",
+      "url": "https://commons.wikimedia.org/wiki/File:Paul_Scholes.jpg",
+      "licence": "CC BY 2.0 (Flickr, FlickreviewR passed)",
+      "author": "Austin Osuide",
+      "date": "2006-12-09 (Manchester United v Manchester City)",
+      "shows": "Paul Scholes full length at Old Trafford, head turned to the right, crowd behind; face clear but smaller",
+      "kit": "Manchester United red home shirt 2006-07 (AIG sponsor, Premier League sleeve badge), white shorts, black socks",
+      "use": "Alternative hero"
+    },
+    {
+      "rank": 3,
+      "file": "File:University of Salford Fashion students design work presented in a catwalk show at Hotel Football, attended by Gary & Phil Neville, Ryan Giggs, Nicky Butt, Paul Scholes (Class of 92) during the Salford City FC 75th Anniversary Dinner.jpg",
+      "url": "https://commons.wikimedia.org/wiki/File:University_of_Salford_Fashion_students_design_work_presented_in_a_catwalk_show_at_Hotel_Football,_attended_by_Gary_%26_Phil_Neville,_Ryan_Giggs,_Nicky_Butt,_Paul_Scholes_(Class_of_92)_during_the_Salford_City_FC_75th_Anniversary_Dinner.jpg",
+      "licence": "CC BY 2.0 (Flickr, FlickreviewR passed 2020-09-25)",
+      "author": "University of Salford Press Office",
+      "date": "2015-03-05",
+      "shows": "Five of the six (left to right Nicky Butt, Gary Neville, Phil Neville, Paul Scholes, Ryan Giggs) standing in dark suits on a red stage, with three women between them; all faces clear. Beckham is not in it. Single-player crops exist: File:GaryNevilleCO92.jpg, File:ScholesyCO92.jpg, File:NickyButtCO92.jpg",
+      "kit": "None (suits, 2015); a Salford City crest is on the backdrop, which the painting must leave out (no club crests)",
+      "use": "Group option for a 'class' picture or the Reel; the three women must be left out of any painting"
+    },
+    {
+      "rank": 4,
+      "file": "File:1999 FA Cup Final teams line up.jpg",
+      "url": "https://commons.wikimedia.org/wiki/File:1999_FA_Cup_Final_teams_line_up.jpg",
+      "licence": "CC BY 2.0 (Flickr, FlickreviewR passed)",
+      "author": "Michael Cairns",
+      "date": "1999-05-22 (FA Cup final, Wembley)",
+      "shows": "Both teams lined up before the 1999 FA Cup final, seen from behind and far away; the United players' backs read P NEVILLE 12, G NEVILLE 2, BECKHAM 7, GIGGS 11 side by side. No faces",
+      "kit": "Manchester United red home shirt of 1999 with white shorts and black socks; maker and sponsor too small to read at this size, check at full resolution before painting",
+      "use": "Only a true 1990s United-shirt photo of the group; usable for a from-behind scene (names on backs), not for a face"
+    }
+  ]
+}

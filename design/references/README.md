@@ -96,3 +96,14 @@ Save a photo from this folder on your phone, attach it in ChatGPT with the promp
 | 905-1.jpg | 905 | CC BY-SA 3.0 | Светлана Бекетова | [Commons](https://commons.wikimedia.org/wiki/File:Luka_Modri%C4%87_in_2018.jpg) |
 | 043-1.jpg | 043 | CC BY-SA 2.0 | Jan S0L0 | [Commons](https://commons.wikimedia.org/wiki/File:Ra%C3%BAl_Gonz%C3%A1lez_in_Real_Madrid_2009.jpg) |
 | 043-2.jpg | 043 | CC BY 2.0 | Laia from Reus, Catalonia | [Commons](https://commons.wikimedia.org/wiki/File:Lionel_Messi_-_Reus.jpg) |
+| 055-1.jpg | 055 | Public domain | Unknown author (El Gráfico) | [Commons](https://commons.wikimedia.org/wiki/File:Zico_flamengo_elgrafico.jpg) |
+| 055-2.jpg | 055 | CC BY 4.0 | Hossein Zohrevand | [Commons](https://commons.wikimedia.org/wiki/File:Lionel_Messi_WC2022.jpg) |
+| 058-1.jpg | 058 | Public domain | Unknown author | [Commons](https://commons.wikimedia.org/wiki/File:Lily_Parr_(1905-1978)_school_portrait.jpg) |
+| 059-1.jpg | 059 | CC0 | Jack de Nijs for Anefo | [Commons](https://commons.wikimedia.org/wiki/File:Aankomst_Engelse_voetbalelftal_op_Schiphol,_Bestanddeelnr_917-2187.jpg) |
+| 059-2.jpg | 059 | CC BY 2.0 | Tsutomu Takasu | [Commons](https://commons.wikimedia.org/wiki/File:Kaka_of_AC_Milan,_April_19,_2009.jpg) |
+| 060-1.jpg | 060 | Public domain | Unknown author | [Commons](https://commons.wikimedia.org/wiki/File:Fabio_Cannavaro_Napoli_1990.jpg) |
+| 061-1.jpg | 061 | CC BY-SA 3.0 | Roberto Vicario | [Commons](https://commons.wikimedia.org/wiki/File:David_Trezeguet.jpg) |
+| 062-1.jpg | 062 | CC BY 3.0 br | Laura Cortizo/Portal da Copa | [Commons](https://commons.wikimedia.org/wiki/File:Rivaldo_(full_version).jpg) |
+| 063-1.jpg | 063 | CC BY-SA 3.0 | Илья Хохлов | [Commons](https://commons.wikimedia.org/wiki/File:Zlatan_Ibrahimovi%C4%87_Euro_2012_vs_England_(2).JPG) |
+| 064-1.jpg | 064 | Public domain | Knurftendans | [Commons](https://commons.wikimedia.org/wiki/File:Roy_Makaay_001.jpg) |
+| 065-1.jpg | 065 | CC BY 2.0 | James Adams | [Commons](https://commons.wikimedia.org/wiki/File:P_Scholes.jpg) |

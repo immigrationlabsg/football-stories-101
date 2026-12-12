@@ -1,0 +1,53 @@
+{
+  "A": {
+    "player": "Rivaldo",
+    "want": "A clear photo of Rivaldo's face (a Barcelona-era photo, 1997-2002, would be best). The Commons searches found none from his Barcelona years, so the clearest face photo is the first choice. He is to be painted as he looked in 2001, aged 29, in Barcelona's blue and claret, from the real photo's likeness only.",
+    "queries": [
+      "Commons category: Category:Rivaldo (4 files, all listed below)",
+      "Commons file search: Rivaldo Barcelona (0 results)",
+      "Commons file search: Rivaldo football",
+      "Commons file search: Rivaldo Brazil 2002",
+      "Commons file search: Rivaldo 1999",
+      "Commons file search: Rivaldo Olympiacos (no photo)",
+      "Commons file search: Rivaldo 2001 (no photo)",
+      "Commons file search: Rivaldo Ferreira, Rivaldo Brasil seleção, Rivaldo AEK, Rivaldo São Paulo (rate-limited by the Commons API, HTTP 429 text, after several retries 25-30 s apart)"
+    ],
+    "candidates": [
+      {
+        "file": "File:Rivaldo (full version).jpg",
+        "licence": "CC BY 3.0 br",
+        "author": "Laura Cortizo/Portal da Copa",
+        "date": "2014-05-23",
+        "size": "450 x 300",
+        "note": "First choice. Commons description: 'Former Brazilian footballer Rivaldo.' Clearest face; he is 42 here, in civilian clothes, so the painting would age him back only as far as the photo allows."
+      },
+      {
+        "file": "File:Rivaldo.jpg",
+        "licence": "CC BY 3.0 br",
+        "author": "Laura Cortizo/Portal da Copa",
+        "date": "2014-05-23",
+        "size": "229 x 300",
+        "note": "A crop of the same photo; small."
+      },
+      {
+        "file": "File:Rivaldo bunyodkor 2010.jpg",
+        "licence": "CC BY-SA 4.0",
+        "author": "w:User:Nursultan12",
+        "date": "2020-April-19 (upload date given as the date)",
+        "size": "438 x 386",
+        "note": "Rivaldo in Bunyodkor kit, 2010. The file page gives 'Rivaldo(2).jpg' as its description; check the uploader's own-work claim before use. Do not copy the Bunyodkor kit or any logo onto a Barcelona shirt."
+      },
+      {
+        "file": "File:Rivaldo e Juninho Pernambucano.jpg",
+        "licence": "CC BY-SA 3.0",
+        "author": "Juniorpetjua (compilation)",
+        "date": "2009-08-23",
+        "size": "478 x 300",
+        "note": "A compilation of two photos (Rivaldo and Juninho); last choice."
+      }
+    ],
+    "excluded": [
+      "File:RivaldoWearingNike.jpg, File:F7KBpuhWgAAgI5r.jpg, File:F7KBpugW0AANjAH.jpg: CC0 but of a different person (Commons: 'Rivaldo Soares'), not the footballer."
+    ]
+  }
+}

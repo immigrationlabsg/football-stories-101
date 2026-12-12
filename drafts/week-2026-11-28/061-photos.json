@@ -1,0 +1,58 @@
+{
+  "story": 61,
+  "note": "Every file name below comes from the Commons search API or the Category:David_Trezeguet page, fetched 28 Nov 2026; licence and author from the file's imageinfo/extmetadata or raw wikitext. No Commons file shows Trezeguet in a France match shirt; the closest France photo is the 1998 World Cup celebration (candidate 1). The painting brief: paint only the player confirmed as Trezeguet, never the others in the frame.",
+  "players": [
+    {
+      "player": "David Trezeguet",
+      "want": "Trezeguet in France colours, ideally around 1998 to 2000; failing that a clear, front-on match photo of him in his playing years (he later played for Juventus, so a Juventus shirt is the fallback, painted with its real Nike maker mark and New Holland sponsor exactly as the photo shows them).",
+      "queries": [
+        "Trezeguet",
+        "David Trezeguet France",
+        "Trezeguet Juventus",
+        "Trézéguet (rate-limited, not returned)",
+        "Trezeguet France 2006 (rate-limited, not returned)",
+        "Trezeguet Bleus (no results)",
+        "Category:David_Trezeguet (HTML page)",
+        "Category:1998_FIFA_World_Cup_celebrations (HTML page)"
+      ],
+      "candidates": [
+        {
+          "file": "File:France 98 4 (32552760140).jpg",
+          "licence": "CC BY-SA 2.0",
+          "author": "Philippe Roos from Strasbourg (Flickr), FlickreviewR passed",
+          "date": "1998 (Commons gives 1998-07-01; it is the 1998 World Cup celebration)",
+          "size": "1089 x 936, black and white",
+          "shows": "Four France players in white celebration T-shirts leaning over the roof edge of an open-top bus. Commons categories name Marcel Desailly, Bixente Lizarazu and David Trezeguet; by position, Trezeguet is most likely the man on the right, but the file description does not say who is where. Needs face verification against a known photo before painting.",
+          "fit": "Best France-era match for the story; weak point is that the identification is from categories only."
+        },
+        {
+          "file": "File:David Trezeguet.jpg",
+          "licence": "CC BY-SA 3.0",
+          "author": "Roberto Vicario",
+          "date": "2007-10-07",
+          "size": "409 x 675",
+          "shows": "Trezeguet, front-on, in Juventus's black-and-white striped shirt (Nike, New Holland Fiat Group sponsor), on the pitch.",
+          "fit": "Clear and certain identification, but club shirt, seven years after the story, and low resolution."
+        },
+        {
+          "file": "File:Juventus v Chievo, 5 April 2009 - Ranieri and Trezeguet.jpg",
+          "licence": "CC BY-SA 2.0",
+          "author": "Carlo \"Granchius\" Bonini",
+          "date": "2009-04-05",
+          "size": "535 x 800",
+          "shows": "Trezeguet talking with coach Claudio Ranieri at the Olympic Stadium, Turin (named in the file description).",
+          "fit": "Identified in the description; club context, two people."
+        },
+        {
+          "file": "File:Italy - France, 2 July 2000.jpg",
+          "licence": "Presidenza della Repubblica licence template (Quirinale.it; valid for files published before 10 Sep 2024); check the template's terms before use",
+          "author": "Unknown, Presidency of the Italian Republic",
+          "date": "2000-07-02",
+          "size": "504 x 195",
+          "shows": "France and Italy lined up before the Euro 2000 final in Rotterdam. Team scene, no player identifiable at this size.",
+          "fit": "The actual match, but far too small for a painting and no named player can be painted from it; context reference only."
+        }
+      ]
+    }
+  ]
+}

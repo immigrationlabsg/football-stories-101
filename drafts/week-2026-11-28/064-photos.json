@@ -1,0 +1,94 @@
+{
+  "story": 64,
+  "note": "Every file name below comes from the Commons search API or the HTML category pages (Category:Donato_(footballer), Category:Roy_Makaay, Category:Mauro_Silva, Category:Djalminha, Category:Miroslav_Đukić, Category:Players_of_Deportivo_de_La_Coruña), fetched 28 Nov 2026. Licence, author and date are from each file's raw wikitext (action=raw); sizes from imageinfo. The search API rate-limited part-way, so the later lookups used category pages and file wikitext. No Commons file shows Donato, Makaay, Fran, Djalminha or Mauro Silva playing for Deportivo; the Deportivo links available are a blue-and-white scarf (Donato, 2014) and a held Deportivo shirt (Mauro Silva). Paint only the named player, never anyone else in the frame, and copy any maker or sponsor logo exactly as the photo shows it, or leave it out; never add a Deportivo kit or crest the photo does not show.",
+  "players": [
+    {
+      "player": "Donato",
+      "want": "The story's featured player (first in players): Donato, who had been substituted before the 1994 penalty and headed the first goal of the 2000 title night. Ideal: him in Deportivo's blue-and-white stripes around 2000. Not on Commons, so the painting uses his retirement-era photo with a blue-and-white scarf, painted as an older man, as he is in the photo.",
+      "queries": [
+        "Donato Deportivo",
+        "Donato Gama",
+        "Category:Donato_(footballer) (HTML page)",
+        "Category:Players_of_Deportivo_de_La_Coruña (HTML page)"
+      ],
+      "candidates": [
+        {
+          "file": "File:Donatogamadasilva.jpg",
+          "licence": "CC BY-SA 4.0",
+          "author": "Devcsxjlitj (own work)",
+          "date": "2014-07-04",
+          "size": "743 x 1168 (the 500 px thumbnail renders landscape, 500 x 375; check the orientation)",
+          "what_it_shows": "Donato smiling, head and shoulders, dark jacket, open white shirt, a light-blue and white scarf around his neck, indoor event. Clear, front-on face. Best choice."
+        },
+        {
+          "file": "File:DonatoGamadaSilva.jpg",
+          "licence": "CC0 (self, as tagged)",
+          "author": "Kefren2002 (own work, as tagged)",
+          "date": "2025-05-06 (upload date)",
+          "what_it_shows": "The same picture as File:Donatogamadasilva.jpg, uploaded again in 2025 by a different user claiming own work. Treat as a duplicate and use the 2014 original with its CC BY-SA 4.0 credit."
+        },
+        {
+          "file": "File:Donato.png",
+          "licence": "CC BY-SA 4.0",
+          "author": "Devcsxjlitj (own work)",
+          "date": "2022-04-20",
+          "size": "324 x 457 (as fetched)",
+          "what_it_shows": "Donato in a yellow T-shirt in a bar, slightly blurred and small. Not recommended."
+        }
+      ]
+    },
+    {
+      "player": "Roy Makaay",
+      "want": "Second choice if the painting should show a player in his playing years: Makaay, who scored the second goal on the title night. No Deportivo photo exists on Commons; these are from 2006 and 2007, after he left Deportivo (Bayern Munich, then Feyenoord). Paint him in the shirt the photo shows, never in an invented Deportivo kit.",
+      "queries": [
+        "Roy Makaay Deportivo (no results)",
+        "Category:Roy_Makaay (HTML page)"
+      ],
+      "candidates": [
+        {
+          "file": "File:RoyMakaay.jpg",
+          "licence": "CC BY-2.0 (Flickr, FlickreviewR passed 2007-04-13)",
+          "author": "dustpuppy (Björn Láczay) on Flickr",
+          "date": "2006-05-13",
+          "size": "1024 x 1426",
+          "what_it_shows": "Makaay laughing, face in three-quarter profile, white collar. Clear face, no club shirt visible."
+        },
+        {
+          "file": "File:Roy_Makaay_001.jpg",
+          "licence": "Public domain (PD-self)",
+          "author": "Knurftendans",
+          "date": "2007-07-07",
+          "size": "876 x 1109",
+          "what_it_shows": "Makaay front-on in Feyenoord's black training top with the Kappa mark and a partial 'FORTIS' sponsor. Clear face; any logo must be copied exactly or left out."
+        },
+        {
+          "file": "File:Roy_Makaay.jpg",
+          "licence": "GFDL / CC BY-SA 3.0 (migrated) / CC BY-SA 2.5, 2.0, 1.0",
+          "author": "Michael Hofmann",
+          "date": "2007-04-29",
+          "what_it_shows": "Makaay in a red Bayern Adidas top, head down signing autographs. Face partly hidden. Not recommended."
+        }
+      ]
+    },
+    {
+      "player": "Mauro Silva (alternative only, he is in the lineup, not the text)",
+      "want": "The only Commons photo that puts a Deportivo shirt in a Super Depor player's hands, if the producer prefers a Deportivo-coloured picture. He is not named in the body, so use only with the Legendary XI card or not at all.",
+      "queries": ["Mauro Silva Deportivo (rate-limited)", "Category:Mauro_Silva (HTML page)"],
+      "candidates": [
+        {
+          "file": "File:Maurosilva.png",
+          "licence": "CC BY-SA 4.0",
+          "author": "Refivagert (own work)",
+          "date": "2022-03-17",
+          "size": "535 x 715",
+          "what_it_shows": "Mauro Silva smiling, suit and tie, holding up a later Deportivo blue-and-white striped shirt with the Joma mark, the crest and the 'FADESA' sponsor. Clear face. Logos must be copied exactly as shown."
+        }
+      ]
+    }
+  ],
+  "rejected": [
+    "File:Djalminha.jpg (CC BY-SA 4.0, Romean2, 2016): profile, face turned away, in a blue-and-white top at an event.",
+    "File:Djalminha2.jpg (CC0, Cláudio Ptolomeu, 2026): Djalminha in glasses holding a yellow Kappa / Estrella Galicia Deportivo shirt; clear face, but Djalminha is not named in the body (lineup only).",
+    "File:Miroslav_Djukic.jpg (CC BY-SA 3.0, Balcaza): Djukić as Real Valladolid coach in a purple Kappa top; a story about his miss should not put his face on the cover."
+  ]
+}

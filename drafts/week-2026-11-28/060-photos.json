@@ -1,0 +1,74 @@
+{
+  "story": 60,
+  "slug": "parma-parmalat-1990s",
+  "hero": "/images/stories/060-parma-parmalat-1990s.jpg",
+  "note": "Licences and file details read from each Commons file page on 28 Nov 2026 (the Commons search API was rate-limited for part of the session, so the category pages were browsed instead). No 1990s photo of any Parma player in a Parma shirt was found on Commons; the first candidate is the closest: two Parma players of the time, photographed at Parma's own ground, the Stadio Ennio Tardini, in April 1998, in Italy kit. Paint it as the photo shows it: Italy shirt, real maker marks only if visible, no club crest added.",
+  "players": [
+    {
+      "player": "Gianluigi Buffon",
+      "want": "Painting after the 22 April 1998 photo at the Stadio Ennio Tardini, Parma: a 20-year-old Buffon (a Parma player then) in a grey Italy goalkeeper kit, number 12, black shorts, yellow gloves, both arms raised under floodlights. Keep Cannavaro beside him (see below); leave out the referee and the Paraguay player in the background.",
+      "queries": [
+        "Commons API search: \"Buffon Parma\" (rate-limited, retried later)",
+        "Commons category browse: Category:Gianluigi_Buffon, Category:Gianluigi_Buffon_by_year (earliest year subcategory is 2006)",
+        "Commons category browse: Category:Parma_Calcio_1913, Category:History_of_Parma_Calcio_1913, Category:Teams_of_Parma_Calcio_1913, Category:Matches_of_Parma_Calcio_1913 (no 1990s player photos)"
+      ],
+      "candidates": [
+        {
+          "file": "File:Cannavaro, Buffon, Italia-Paraguay 1998.jpg",
+          "licence": "Public domain (PD-Italy: simple photograph, Italian law 633/1941, term expired)",
+          "date": "22 April 1998",
+          "place": "Stadio Ennio Tardini, Parma (Italy 3-1 Paraguay, friendly), per the file description",
+          "source": "https://www.gazzetta.it/Calcio/13-09-2013/cannavaro-suoi-primi-40-anni-io-capitano-75-volte-azzurro-201151932274.shtml",
+          "author": "Unknown author",
+          "size": "592 x 458",
+          "shows": "Cannavaro (left, blue Italy shirt number 5, white shorts) and Buffon (right, grey goalkeeper kit number 12) both with arms raised; a referee and a Paraguay player blurred behind them. Viewed at full size by the writer.",
+          "caveat": "Low resolution; Italy kit, not Parma's."
+        },
+        {
+          "file": "File:Cannavaro, Buffon, Italia-Paraguay 1998 (cropped).jpg",
+          "licence": "Public domain (crop of the file above)",
+          "size": "310 x 458",
+          "shows": "Crop of the same photo (Buffon only, per the file name); not opened at full size."
+        }
+      ]
+    },
+    {
+      "player": "Fabio Cannavaro",
+      "want": "From the same 1998 photo: a 24-year-old Cannavaro (a Parma player then) in Italy's blue number 5 shirt and white shorts, hands raised, clapping the crowd.",
+      "queries": [
+        "Commons category browse: Category:Fabio_Cannavaro (found the 1998 file above, plus File:Cannavaro-italy-1998.jpg and File:Fabio Cannavaro Napoli 1990.jpg, not checked further)"
+      ],
+      "candidates": [
+        {
+          "file": "File:Cannavaro, Buffon, Italia-Paraguay 1998.jpg",
+          "licence": "Public domain (PD-Italy)",
+          "note": "Same photo as for Buffon; both players in one painting."
+        }
+      ]
+    }
+  ],
+  "fallback": {
+    "player": "Hernán Crespo",
+    "why": "The story's goalscorer in the 1999 final. Only if the 1998 photo is rejected as too small.",
+    "queries": [
+      "Commons API search: \"Crespo Parma\" (one result set returned before the rate limit: File:Hernán Crespo.png)",
+      "Commons category browse: Category:Hernán_Crespo"
+    ],
+    "candidates": [
+      {
+        "file": "File:Hernán Crespo.png",
+        "licence": "CC0 1.0 (own work by Omgosh30)",
+        "date": "7 November 2011",
+        "shows": "Crespo at Parma's training ground in Collecchio, in a denim jacket over a white top, head and shoulders; second Parma spell, not the 1990s, not in kit. Viewed at full size by the writer.",
+        "size": "224 x 401"
+      },
+      {
+        "file": "File:CrespoInter.jpg",
+        "licence": "CC BY 2.0 (Luigi Inter, via Flickr)",
+        "date": "26 September 2007",
+        "shows": "Crespo in Inter colours; not Parma. Not opened at full size.",
+        "size": "948 x 1,432"
+      }
+    ]
+  }
+}
