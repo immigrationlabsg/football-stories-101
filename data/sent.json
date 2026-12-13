@@ -1539,6 +1539,31 @@
       "at": "2026-12-12T02:02:38.462Z",
       "detail": "thread 18361612942171558 (cards, Reel in reply, topic Football)",
       "story": "beckham-greece-free-kick-2001"
+    },
+    {
+      "number": 78,
+      "network": "facebook",
+      "status": "posted",
+      "at": "2026-12-13T02:02:55.516Z",
+      "detail": "posted reel 1149313811217197 (music: sports-documentary)",
+      "story": "rome-derby-1999-totti-shirt-lazio-title",
+      "reel": "c030fefe354650ab535f87a8dabadbdde375bc12"
+    },
+    {
+      "number": 78,
+      "network": "instagram",
+      "status": "posted",
+      "at": "2026-12-13T02:02:55.516Z",
+      "detail": "reel media 18139056601738726",
+      "story": "rome-derby-1999-totti-shirt-lazio-title"
+    },
+    {
+      "number": 78,
+      "network": "threads",
+      "status": "posted",
+      "at": "2026-12-13T02:02:55.516Z",
+      "detail": "thread 18138510454593856 (cards, Reel in reply, topic Football)",
+      "story": "rome-derby-1999-totti-shirt-lazio-title"
     }
   ]
 }
