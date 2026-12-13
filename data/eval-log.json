@@ -1820,5 +1820,447 @@
   "logged_note": "Transcribed at the 7 Dec 2026 review from an independent reel-evaluator report that was not logged at the time (~/Developer/football-stories-samples/batch-2dec/eval-B.md section 08); scores are that evaluator's, on the draft as written on 1 Dec, BEFORE its fixes. The words actually posted were edited per the fixes and never re-scored by an evaluator (the evaluator's post-fix total is a projection only).",
   "projected_after_fixes": "14/14",
   "outcome": "not posted yet (scheduled 8 Dec 2026)."
+ },
+ {
+  "story": "913 (extra-913-kane, Harry Kane, Tue 15 Dec 2026)",
+  "gate": "1 pitch",
+  "date": "2026-12-13",
+  "scores": {
+   "P1": {
+    "score": 1,
+    "evidence": "Hook rests on Arsenal releasing Kane at eight for being 'a bit chubby': a Feb 2018 headline (Sky 13 Feb 2018, FourFourTwo 12 Feb 2018, NBC, SI). The pitch's own honest limit: 'Arsenal fans already know the released fact, so line 0 fails the owner's could-a-fan-answer-it test' (drafts/extras-2026-12-15/pitch.md, candidate 4). The 'how' (Spurs goals, Bayern, 73 goals) is the Ballon d'Or coverage itself (PA/Irish News 26 Oct 2026). Mildly new, not 'no way'."
+   },
+   "P2": {
+    "score": 2,
+    "evidence": "Harry Kane, 2026 Ballon d'Or winner (PA/Irish News 26 Oct 2026; ESPN 20 Nov 2026)."
+   },
+   "P3": {
+    "score": 2,
+    "evidence": "Released at eight -> four loans -> record scorer with no trophy -> Ballon d'Or at 33."
+   },
+   "P4": {
+    "score": 1,
+    "evidence": "'Arsenal's biggest mistake, or the making of Harry Kane?' is an opinion question; both halves can be true at once, so fans don't split. Share-test rule B ended (growth log 7 Dec): main rubric gives an opinion question 1."
+   },
+   "P5": {
+    "score": 2,
+    "evidence": "'a bit chubby' verbatim in Sky 13 Feb 2018 (evaluator re-opened the page 13 Dec: title and standfirst 'a bit chubby and not very athletic, according to Liam Brady'; 'Brady, who was Arsenal's academy director') and NBC; FourFourTwo 'chubby'. Ballon d'Or: PA/Irish News, ESPN, Wikipedia."
+   }
+  },
+  "total": 8,
+  "bar": "8 of 10, with P1 at 2",
+  "pass": false,
+  "fixes": [
+   "P1 (must be 2): no hook built only from facts in docs/fact-checks/913.md reliably reaches 'no way'; the angle is a 2018 headline. Best available: hide the reason and keep the famous trophy, line 0 -> \"Arsenal let this year's Ballon d'Or winner go at eight. Their academy boss later said why.\" (Sky 5 Feb 2018 + RTE: released at eight; Sky 13 Feb 2018 + NBC: Brady, academy director, gave the reason; PA/Irish News + ESPN: Ballon d'Or 26 Oct 2026). Projected P1 1, possibly 2 if the owner judges the 'chubby' reason unknown to most fans. 16 words, 4 rows at 930 px with accents, 5 if all bold.",
+   "P4: use the pitch's own name-your-case question, \"Arsenal's biggest academy mistake: Kane, or someone else?\" -> P4 2 (main rubric). No new fact.",
+   "Alternative for the slot: the pitch's recommended Tue 15 pick was Nayim (candidate 3); it has no fact-check log yet, so it would need a full check before scripting."
+  ],
+  "owner_verdict": null,
+  "share_prediction": "Lowest of the three. Shares in the first ~120 views: 0 most likely; P(at least 1 share on any network) about 15% as written, about 20% with the fixes. No fixture settles anything; the news peg (Ballon d'Or 26 Oct) is seven weeks old and the week's actual Kane news (Mourinho credit, SPOTY) is not in the script.",
+  "note": "Scored script.md v3 (sha256 3a20ad2f19d91b22...). Owner-taste check: FAIL on hook rule 2 (an English fan can answer both halves) and weak on rule 4 (off this week's news). Independent reel-evaluator; did not write or rewrite the script.",
+  "projected_after_fixes": "9/10 but P1 likely stays 1: still fails unless the owner accepts the hook",
+  "outcome": "not posted yet (planned Tue 15 Dec 2026 12:00 UTC)."
+ },
+ {
+  "story": "913 (extra-913-kane, Harry Kane, Tue 15 Dec 2026)",
+  "gate": "2 script",
+  "date": "2026-12-13",
+  "scores": {
+   "S1": {
+    "score": 1,
+    "evidence": "Line 0 \"Arsenal's academy called him “a bit chubby”. How did he win the Ballon d'Or?\" One fact, no figure, but the question is one fans answer from the Ballon d'Or coverage (73 goals, Bayern), so it fails the owner-taste rule 2 and can't take the question-hook 2. 'Arsenal's academy called him' also blurs a 2018 remark by the former academy director into a verdict at the time."
+   },
+   "S2": {
+    "score": 2,
+    "evidence": "Line 1 is the release at eight. It repeats 'Arsenal's academy' from line 0."
+   },
+   "S3": {
+    "score": 2,
+    "evidence": "Every line is on the rejected-boy-to-Ballon-d'Or thread; no side names."
+   },
+   "S4": {
+    "score": 1,
+    "evidence": "New to most fans: Brady's 'we made a mistake' (Sky 13 Feb 2018), Millwall 9 in 27 at 18 (Spurs official + Wikipedia; flagged as one family of source). The rest (four loans, 21 goals, record scorer, no trophy at Spurs, Bayern, 73 goals) is Kane's well-known career, i.e. retelling."
+   },
+   "S5": {
+    "score": 2,
+    "evidence": "Line 8 'the boy Arsenal let go won the Ballon d'Or' ties back to line 0."
+   },
+   "S6": {
+    "score": 2,
+    "evidence": "The 'how' is told: loans, Spurs, Bayern, 73 goals. The 'chubby' source is named in line 2."
+   },
+   "S7": {
+    "score": 2,
+    "evidence": "140 spoken words (counted); 912 at 137 words ran 50.9 s, so about 52 s against sample 4 end_src 65."
+   }
+  },
+  "total": 12,
+  "bar": "12 of 14, with S1 and S3 at 2",
+  "pass": false,
+  "hard_rules": "Pass with notes: every line has two sources in 913.md (line 4's '27' flagged as club page + Wikipedia); quoted words are verbatim to Sky's translation; no ask for likes or shares; hook and question fields match lines 0 and 9. Frame-0 length (Helvetica Neue 84 px, PIL, engine wrap 930 px and 1000 px): line 0 = 4 rows at 930 and 1000 px, regular and all-bold: PASS.",
+  "fixes": [
+   "Line 0 -> \"Arsenal let this year's Ballon d'Or winner go at eight. Their academy boss later said why.\" (sources as in the gate 1 row). Opens a loop whose answer ('a bit chubby') is held back to line 2. S1 -> 2 if the owner-taste check passes; fixes the attribution blur. Update the hook field.",
+   "Line 1 -> \"Harry Kane is eight years old when Arsenal's academy let him go.\" (Sky 5 Feb 2018; RTE 5 Feb 2018: 'I was only eight when they let me go'). Removes the repeat.",
+   "Line 2 -> \"Liam Brady later said he was “a bit chubby”, he “wasn't very athletic”, then admitted: “we made a mistake.”\" (Sky 13 Feb 2018 + NBC, verbatim: 'He was a bit chubby, he wasn't very athletic but we made a mistake').",
+   "Line 8 -> \"This year, the boy Arsenal let go won the Ballon d'Or. Kane has called that rejection the best thing that ever happened.\" (Ballon d'Or: PA/Irish News + ESPN; Kane's words: Sky 5 Feb 2018, opened by the fact-checker, and Sky 13 Feb 2018, re-opened by the evaluator: the decision was the \"best thing that ever happened\"; attributed speech, settled as acceptable). Gives S4 a third lesser-known fact -> S4 2, and makes the closing question a real two-sided split (Brady: mistake; Kane: best thing). About 150 words in all.",
+   "Relabel line 4 (Millwall 9 in 27 is a success, not 'Conflict'); the conflict beat is line 6 (record scorer, no trophy)."
+  ],
+  "owner_verdict": null,
+  "share_prediction": "See the gate 1 row: about 15% chance of at least 1 share in the first ~120 views.",
+  "note": "Scored script.md v3 (sha256 3a20ad2f19d91b22...). Owner-taste check: FAIL (hook rule 2; rule 4 weak). Body follows the looped arc, but the conflict beat is mislabelled.",
+  "projected_after_fixes": "14/14 if the new hook passes the owner-taste check; gate 1 P1 still likely 1",
+  "outcome": "not posted yet (planned Tue 15 Dec 2026 12:00 UTC)."
+ },
+ {
+  "story": "914 (extra-914-alcorconazo, the Alcorconazo, Thu 17 Dec 2026)",
+  "gate": "1 pitch",
+  "date": "2026-12-13",
+  "scores": {
+   "P1": {
+    "score": 2,
+    "evidence": "'Monday: new Audis. Tuesday: beaten four-nil by a third-tier club.' Most English-speaking fans have never heard of the Alcorconazo, and even Madrid fans rarely know the Audi handover the day before (Auto10 27 Oct 2009, re-opened by the evaluator via the Wayback Machine because the live page returned nothing: 'En el día de ayer los jugadores del Real Madrid recibieron los coches de la marca Audi'; FourFourTwo 28 Oct 2009, re-opened: 'a promotional event for Audi the day before'). A quotable shock line of the same shape as 074's approved hook."
+   },
+   "P2": {
+    "score": 2,
+    "evidence": "Real Madrid of Ronaldo, Kaká and Benzema; global club."
+   },
+   "P3": {
+    "score": 2,
+    "evidence": "A contradiction (over EUR 250m spent, a budget over EUR 400m, against about EUR 1m) and an underdog arc (Alcorcón reach the second tier for the first time)."
+   },
+   "P4": {
+    "score": 1,
+    "evidence": "'Spain's biggest cup shock, or no excuse for Madrid?' is an opinion question (main rubric 1)."
+   },
+   "P5": {
+    "score": 2,
+    "evidence": "Audi Monday: Auto10 + FourFourTwo (+ Wikipedia; one dissenting same-morning blog, Motorpasión). Third tier: BBC 11 Nov 2009, AP. 4-0: El País, ESPN 284598."
+   }
+  },
+  "total": 9,
+  "bar": "8 of 10, with P1 at 2",
+  "pass": true,
+  "fixes": [
+   "Optional P4 -> 2: question -> \"Which cup shock beats the Alcorconazo?\" (invites fans to name their own case; no new fact). Live-loop alternative (proposal 12, a test only, scores 1 under the rubric): \"Real Ávila are fourth-tier. Can they do an Alcorconazo?\" (fourth tier: Real Madrid ES page + ESPN + ANI)."
+  ],
+  "owner_verdict": null,
+  "share_prediction": "Middle of the three. Shares in the first ~120 views: 0 to 1; P(at least 1) about 30%. A cup tie against a fourth-tier side follows 8 hours after posting (live loop, like 070); if Ávila trouble Madrid, it gets a second life.",
+  "note": "Scored script.md v3 (sha256 5ca37f308487803f...). Owner-taste check: PASS with a note (hook rule 4: the hook is 2009 and the news peg only arrives in line 8; acceptable for a history extra, as on 912).",
+  "projected_after_fixes": "10/10 with the name-your-case question",
+  "outcome": "not posted yet (planned Thu 17 Dec 2026 12:00 UTC)."
+ },
+ {
+  "story": "914 (extra-914-alcorconazo, the Alcorconazo, Thu 17 Dec 2026)",
+  "gate": "2 script",
+  "date": "2026-12-13",
+  "scores": {
+   "S1": {
+    "score": 2,
+    "evidence": "Line 0, 14 words, one figure (four-nil), a clean Monday/Tuesday contrast with the club left unnamed (the loop is 'who, and how?')."
+   },
+   "S2": {
+    "score": 2,
+    "evidence": "Line 1 is Alcorcón, Oct 2009, 3-0 at half-time, 4-0 at 52' (El País, ESPN)."
+   },
+   "S3": {
+    "score": 2,
+    "evidence": "Every line serves 'galácticos humbled by a tiny club'. Line 6 (Alcorcón's promotion) is the most loosely tied, but it is the underdog's rise, not a detour."
+   },
+   "S4": {
+    "score": 2,
+    "evidence": "Audis the day before; budget about EUR 1m against over EUR 400m (AFP, Reuters); Raúl, Benzema, Van der Vaart started; second-tier promotion; two scorers from Madrid's youth system."
+   },
+   "S5": {
+    "score": 1,
+    "evidence": "Line 7 (scorers once in Madrid's youth system) is a neat irony but does not tie back to the hook's Audis or money; line 8 is the news. No line returns to the hook."
+   },
+   "S6": {
+    "score": 2,
+    "evidence": "The hook's two facts are told (Audis in line 0, the 4-0 in line 1) and the how is told (lines 2-4)."
+   },
+   "S7": {
+    "score": 2,
+    "evidence": "140 spoken words; about 52 s against sample 3 end_src 62.5 (even story)."
+   }
+  },
+  "total": 13,
+  "bar": "12 of 14, with S1 and S3 at 2",
+  "pass": true,
+  "hard_rules": "Pass: two sources per line in 914.md (line 3's 'over four hundred million' rests on Reuters + Wikipedia, AFP implies about 360m; Ernesto's youth spell on Goal ES + Wikipedia only: both flagged, both two). No quotes, no asks; hook and question fields match. Frame-0 length (Helvetica Neue 84 px, PIL, engine wrap 930 px and 1000 px): line 0 = 4 rows at 930 px regular and with typical accents (row 4 'club beat them four-nil.' 899-910 px of 930), 4 rows at 1000 px bold; 5 rows only if every word is bold at 930. PASS, tight margin: don't bold more than about three words.",
+  "fixes": [
+   "Line 7 (S5 1 -> 2) -> \"Madrid's players got the Audis. Three of the four goals came from two men who had once been in Madrid's own youth system.\" Sources: Audis, Auto10 + FourFourTwo; Borja 16' and 52', Ernesto 40', Arbeloa own goal 22', El País match sheet + ESPN 284598; youth system, Goal.com ES + Wikipedia (Borja Pérez, Ernesto Gómez). Adds 6 words (146 in all). Projected 14/14.",
+   "Re-check the Real Ávila fixture on the morning of 17 Dec, as 914.md says."
+  ],
+  "owner_verdict": null,
+  "share_prediction": "See the gate 1 row: about 30%.",
+  "note": "Scored script.md v3 (sha256 5ca37f308487803f...). Owner-taste check: PASS with the rule 4 note. Looped arc present (moment, rising money gap, conflict, Madrid's failed comeback, Alcorcón's rise, payoff, news, question).",
+  "projected_after_fixes": "14/14",
+  "outcome": "not posted yet (planned Thu 17 Dec 2026 12:00 UTC)."
+ },
+ {
+  "story": "915 (extra-915-denis-law, Denis Law's backheel, Sun 20 Dec 2026)",
+  "gate": "1 pitch",
+  "date": "2026-12-13",
+  "scores": {
+   "P1": {
+    "score": 2,
+    "evidence": "Cuts against a famous myth with stakes: 'blamed for sending United down. It didn't.' The myth is still told as fact (TeamTalk 'condemned his former club to relegation'; ESPN obituary Jan 2025 'helped ensure relegation'); the correction (Birmingham's win and West Ham's point: Wikipedia 1973-74 season, re-opened by the evaluator via the API, and Planet Football) is new to most fans. Some well-read United fans know the correction (Goal 2020, Talking Devils 2025): a 2 that I'd defend, not a certain one."
+   },
+   "P2": {
+    "score": 1,
+    "evidence": "Manchester United's relegation is a global subject, but Denis Law and the 1974 backheel are mainly a British memory; fans under 40 outside the UK may not know him (the Trautmann lesson)."
+   },
+   "P3": {
+    "score": 2,
+    "evidence": "Contradiction (the scapegoat who changed nothing) plus United straight back up."
+   },
+   "P4": {
+    "score": 2,
+    "evidence": "The Reel settles an argument fans still have (did Law relegate United?), which the main rubric scores 2. The closing question itself is an opinion."
+   },
+   "P5": {
+    "score": 2,
+    "evidence": "Wikipedia (1973-74 United season), Planet Football, Goal.com, Talking Devils."
+   }
+  },
+  "total": 9,
+  "bar": "8 of 10, with P1 at 2",
+  "pass": true,
+  "fixes": [],
+  "owner_verdict": null,
+  "share_prediction": "Highest of the three. Shares in the first ~120 views: 1 to 2; P(at least 1) about 45%. United's relegation fear is the week's biggest football story (pitch: 210,662 views in 5 days for the top YouTube video), the myth is something fans argue about, and Arsenal v Man Utd kicks off 4.5 hours after posting (live loop).",
+  "note": "Scored script.md v2 (sha256 1f90d39ab7b515bd...). Owner-taste check: PASS (plants 'then what did?'; ties to this week's relegation fight).",
+  "projected_after_fixes": null,
+  "outcome": "not posted yet (planned Sun 20 Dec 2026 12:00 UTC)."
+ },
+ {
+  "story": "915 (extra-915-denis-law, Denis Law's backheel, Sun 20 Dec 2026)",
+  "gate": "2 script",
+  "date": "2026-12-13",
+  "scores": {
+   "S1": {
+    "score": 2,
+    "evidence": "Line 0, 12 words, one contradiction, no figure; plants an open loop most fans can't close."
+   },
+   "S2": {
+    "score": 2,
+    "evidence": "Line 1 is Old Trafford, April 1974, the backheel."
+   },
+   "S3": {
+    "score": 2,
+    "evidence": "Every line is the backheel and its blame. Line 6 (substituted; last kick in league football) jumps back into the match after the reveal in line 5. It is on the thread but breaks the order (see the optional fix)."
+   },
+   "S4": {
+    "score": 2,
+    "evidence": "No celebration, arms by his sides (Goldblatt via TeamTalk; ESPN); a free transfer after eleven seasons; abandoned but the result stood; Birmingham and West Ham results; last kick in league football."
+   },
+   "S5": {
+    "score": 2,
+    "evidence": "Line 7 'The backheel still gets the blame' ties back to line 0's 'is blamed'."
+   },
+   "S6": {
+    "score": 2,
+    "evidence": "'It didn't' is fully explained in line 5, with both results."
+   },
+   "S7": {
+    "score": 2,
+    "evidence": "137 spoken words; about 51 s against sample 4 end_src 65."
+   }
+  },
+  "total": 14,
+  "bar": "12 of 14, with S1 and S3 at 2",
+  "pass": true,
+  "hard_rules": "Pass: every line has two or more sources in 915.md; no quote marks; no asks; hook and question fields match. Frame-0 length (Helvetica Neue 84 px, PIL, engine wrap 930 px and 1000 px): line 0 = 4 rows at 930 and 1000 px, regular and all-bold: PASS.",
+  "fixes": [
+   "Optional (order, no new fact): move line 6 to just after line 2 and use the v1 wording, which is right once it comes before the invasion: \"Minutes later, he's substituted. That goal was his last kick in league football.\" (ESPN obituary + Talking Devils: substituted before the invasion; TeamTalk + Planet Football, Law's own words: 'my last kick of a ball ever in league football'). Keeps the story in order and lets line 5 lead straight into line 7.",
+   "Re-check the BBC table and the Arsenal fixture on Sun 20 Dec before 12:00 UTC (line 8), as 915.md says."
+  ],
+  "owner_verdict": null,
+  "share_prediction": "See the gate 1 row: about 45%.",
+  "note": "Scored script.md v2 (sha256 1f90d39ab7b515bd...). Owner-taste check: PASS. Looped arc labelled and present.",
+  "projected_after_fixes": null,
+  "outcome": "not posted yet (planned Sun 20 Dec 2026 12:00 UTC)."
+ },
+ {
+  "story": "913 (extra-913-kane v5, Harry Kane credits Mourinho, Tue 15 Dec 2026)",
+  "gate": "1 pitch",
+  "date": "2026-12-13",
+  "scores": {
+   "P1": {
+    "score": 1,
+    "evidence": "'Harry Kane credits the manager Spurs sacked six days before a cup final.' Both halves are known: the credit is the 12 Dec ESPN/Telegraph headline, first reported 31 Oct (913.md v5 note), and Spurs sacking Mourinho six days before the 2021 final is one of the best-known sackings in Premier League history. A Spurs fan names Mourinho at once. Mildly new, not 'no way'."
+   },
+   "P2": {
+    "score": 2,
+    "evidence": "Kane (2026 Ballon d'Or winner) and Mourinho."
+   },
+   "P3": {
+    "score": 2,
+    "evidence": "Contradiction (the sacked manager is the one he credits) and arc (no trophy at Spurs -> Bayern trophies -> Ballon d'Or)."
+   },
+   "P4": {
+    "score": 1,
+    "evidence": "'Brave call, or Tottenham's biggest mistake?' is an opinion question (main rubric 1)."
+   },
+   "P5": {
+    "score": 2,
+    "evidence": "Credit: ESPN 12 Dec (evaluator re-opened: 'Harry Kane has credited José Mourinho'; 'which he did' verbatim) + Telegraph via Yahoo. Six days: Al Jazeera + PA, 19 Apr 2021; final 25 Apr 2021 (Wikipedia)."
+   }
+  },
+  "total": 8,
+  "bar": "8 of 10, with P1 at 2",
+  "pass": false,
+  "fixes": [
+   "P1: line 0 -> \"Mourinho's last Spurs season: Kane did what only two Premier League players had done.\" Sources: Premier League news 2154211 (evaluator re-opened: 'the first player for 22 seasons, and only the third ever, to finish top of both rankings'; Cole 1993-94, Hasselbaink 1998-99) + Tottenham official ('Only two players had previously achieved the double'); Mourinho sacked 19 Apr 2021, so 2020-21 was his last Spurs season (Al Jazeera, PA). Do NOT write 'Under Mourinho': PL.com says the double was secured on the final day (4-2 at Leicester, May 2021), after he was sacked. The loop ('did what?') has an answer most non-Spurs fans won't know. Projected P1 1, at best a borderline 2: it is a curiosity, not a shock.",
+   "P4 -> 2: question -> \"Has any club timed a sacking worse than Spurs with Mourinho?\" (invites fans to name their own case; no new fact)."
+  ],
+  "owner_verdict": null,
+  "share_prediction": "P(at least 1 share in the first ~120 views) about 20% as written, about 25% with the fixes. Mourinho and the Spurs sacking give fans something to argue about, but the news is a repeat of 31 Oct and no fixture settles anything. Ranked third of the three (915 > 914 > 913).",
+  "note": "Re-score of the rewritten 913 (script v5, sha256 4d6bf06618ff41e0...); replaces the v3 rows' Arsenal thread. Owner-taste check: FAIL on hook rule 2 (the answer to 'which manager?' is this week's headline); rule 4 PASS (on the news). Independent reel-evaluator; did not write or rewrite the script.",
+  "projected_after_fixes": "9/10 with P4 at 2; P1 likely still 1, so it fails unless the owner accepts the hook",
+  "outcome": "not posted yet (planned Tue 15 Dec 2026 12:00 UTC)."
+ },
+ {
+  "story": "913 (extra-913-kane v5, Harry Kane credits Mourinho, Tue 15 Dec 2026)",
+  "gate": "2 script",
+  "date": "2026-12-13",
+  "scores": {
+   "S1": {
+    "score": 1,
+    "evidence": "Line 0 is plainly worded (13 words, one figure), but it fuses two facts (the credit and the sacking timing); 'credits' has no object (for what?), and it fails owner-taste rule 2, so it can't take the taste exception for a 2."
+   },
+   "S2": {
+    "score": 2,
+    "evidence": "Line 1 goes straight into the news: Kane's words, \"which he did\"."
+   },
+   "S3": {
+    "score": 2,
+    "evidence": "Every line is Kane and Mourinho, or Kane's road from that sacking to the Ballon d'Or; no side names."
+   },
+   "S4": {
+    "score": 1,
+    "evidence": "Lesser-known: only the third player to top both PL goals and assists (PL.com, Spurs). The rest (Mourinho at Spurs, the Golden Boots, the six-day sacking, the 1-0 final, no trophy at Spurs, Bayern, 73) is well known, and the quote is this week's headline. 1 to 2 new facts."
+   },
+   "S5": {
+    "score": 2,
+    "evidence": "Line 8 ties back to the hook ('the man he credits is the one Spurs sacked before a final'), though it only restates it."
+   },
+   "S6": {
+    "score": 2,
+    "evidence": "Both promises told: the credit (line 1) and the sacking six days out (line 5)."
+   },
+   "S7": {
+    "score": 1,
+    "evidence": "162 spoken words (counted), above the 120-160 band. About 60 s on 912's ratio (137 words = 50.9 s), under sample 4 end_src 65 but tight."
+   }
+  },
+  "total": 11,
+  "bar": "12 of 14, with S1 and S3 at 2",
+  "pass": false,
+  "hard_rules": "Pass: every line has two sources in 913.md; 'which he did' is verbatim in ESPN (re-opened) and the Telegraph; no asks; hook and question fields match lines 0 and 9. Frame-0 length (Helvetica Neue 84 px, PIL): v5 line 0 = 4 rows at 930 px, regular and all-bold; 3 rows regular, 4 bold at 1000 px. PASS.",
+  "fixes": [
+   "Line 0 (S1) -> \"Mourinho's last Spurs season: Kane did what only two Premier League players had done.\" (sources in the gate 1 row). 14 words; 4 rows at 1000 px (regular and bold), but 5 rows at the engine's 930 px wrap: build line 0 with a 1000 px wrap or at 80 px. S1 -> 2 only if the owner-taste check passes it (borderline). Update the hook field.",
+   "Line 3 (S4) -> \"Kane says Mourinho “gave me a lot of freedom”. He drops deeper, and starts making goals as well as scoring them.\" ('gave me a lot of freedom' verbatim in ESPN 12 Dec, re-opened by the evaluator, and the Telegraph; drop-deep: FourFourTwo/PA 19 Nov 2020 + Sky Oct 2020).",
+   "Line 4 -> move it after line 6 (it closes the hook's loop and becomes the comeback, in true order): \"In May, Kane finishes top of the Premier League for goals and for assists. Only the third ever.\" (PL.com 2154211: final-day 4-2 at Leicester, 'only the third ever, to finish top of both rankings'; Sky 23 May 2021; Spurs official).",
+   "Line 8 -> \"This year, the Ballon d'Or. And he credits the manager Spurs sacked.\" (PA/Irish News + ESPN 20 Nov for the 26 Oct 2026 award; ESPN + Telegraph for 'credited').",
+   "Line 9 -> \"Has any club timed a sacking worse than Spurs with Mourinho?\" (no new fact). Update the question field and the ending card.",
+   "With all five: 160 words (S7 -> 2). Projected 14/14 if the hook passes the owner-taste check; gate 1 P1 likely stays 1."
+  ],
+  "owner_verdict": null,
+  "share_prediction": "See the gate 1 row: about 20% as written, about 25% with the fixes.",
+  "note": "Script v5 (sha256 4d6bf06618ff41e0...). Owner-taste check: FAIL (hook rule 2). Beat labels: no 'Comeback' label; line 7 (Bayern) is the comeback.",
+  "projected_after_fixes": "14/14 if the hook passes the owner-taste check",
+  "outcome": "not posted yet (planned Tue 15 Dec 2026 12:00 UTC)."
+ },
+ {
+  "story": "913 (extra-913-kane v6, Kane in goal for Spurs, Tue 15 Dec 2026)",
+  "gate": "1 pitch",
+  "date": "2026-12-13",
+  "scores": {
+   "P1": {
+    "score": 2,
+    "evidence": "'This year's Ballon d'Or winner once went in goal for Spurs.' Most fans outside Spurs don't know it, and it cuts against the legend (the best striker in the world fumbling as a keeper). Spurs fans may remember it (it is a well-worn clip), so this is a 2 I'd defend, not a certain one."
+   },
+   "P2": {
+    "score": 2,
+    "evidence": "Harry Kane, 2026 Ballon d'Or winner."
+   },
+   "P3": {
+    "score": 2,
+    "evidence": "Fumble, Arsenal release, four loans -> breakthrough -> records, no Spurs trophy -> Bayern -> Ballon d'Or."
+   },
+   "P4": {
+    "score": 1,
+    "evidence": "'Kane or Shearer: who is England's greatest striker?' is a binary opinion question, and Shearer appears nowhere in the Reel."
+   },
+   "P5": {
+    "score": 1,
+    "evidence": "Went in goal: 4 outlets (ESPN/PA, Tottenham, RTE, Fox/AP). 'He faced one shot' rests on Tottenham's report alone (913.md row 40: 'only one shot is Tottenham's statement'). ESPN's play-by-play for game 405866, opened by the evaluator 13 Dec, lists three more Asteras attempts after the 89' goal while Kane was in goal: 90+1' Tsokanis missed, 90+3' Usero blocked, 90+3' Usero missed. So it was one shot on target, not one shot."
+   }
+  },
+  "total": 8,
+  "bar": "8 of 10, with P1 at 2",
+  "pass": false,
+  "hard_rules": "FAIL: the hook fact must be true and checked in two outlets. 'He faced one shot' rests on Tottenham's report alone (913.md row 40: 'only one shot is Tottenham's statement'). ESPN's play-by-play for game 405866, opened by the evaluator 13 Dec, lists three more Asteras attempts after the 89' goal while Kane was in goal: 90+1' Tsokanis missed, 90+3' Usero blocked, 90+3' Usero missed. So it was one shot on target, not one shot.",
+  "fixes": [
+   "Line 0 -> \"This year's Ballon d'Or winner once went in goal for Spurs. Then came the first shot.\" Sources: Ballon d'Or, PA/Irish News + ESPN 20 Nov + Wikipedia; went in goal, ESPN/PA + Tottenham + RTE + Fox/AP; the first shot was the free kick from Lloris's foul (RTE: 'The resulting free-kick from Jeronimo Barrales squirmed through Kane's grasp'; Tottenham: 'went in goal for the resultant free-kick'). 16 words, 4 rows at 930 and 1000 px, regular and bold. Keeps the open loop and is true as worded. (If 'He faced one shot on target' is preferred, the ESPN play-by-play must first be logged in 913.md.) Update the hook field. P5 -> 2.",
+   "Line 9 -> \"Name another striker who ended up in goal.\" Invites fans to name their own case (P4 -> 2), and the question stays on the Reel's thread: Shearer is never mentioned in the Reel, which is the 'Mourinho as colour' miss (lessons.md). No new fact. Update the question field and the ending card."
+  ],
+  "owner_verdict": null,
+  "share_prediction": "P(at least 1 share in the first ~120 views) about 25% as written, about 30% with the fixes: a light, visual 'no way' about the Ballon d'Or winner, but no fixture settles anything. Ranks 915 (45%) > 914 (30%) >= 913.",
+  "note": "Script v6 (sha256 2fa9a37f47ac5218...); replaces the v3 and v5 threads. Owner-taste check: PASS with notes. Rule 2: Spurs fans may know the clip, most fans don't. Rule 4 is weak: the Ballon d'Or was on 26 Oct, and nothing in the script is this week's news. Independent reel-evaluator; did not write or rewrite the script.",
+  "projected_after_fixes": "10/10",
+  "outcome": "not posted yet (planned Tue 15 Dec 2026 12:00 UTC)."
+ },
+ {
+  "story": "913 (extra-913-kane v6, Kane in goal for Spurs, Tue 15 Dec 2026)",
+  "gate": "2 script",
+  "date": "2026-12-13",
+  "scores": {
+   "S1": {
+    "score": 2,
+    "evidence": "Line 0: one plain fact plus an open loop, one figure, 15 words. The form earns 2; the factual problem with 'one shot' is logged under hard rules."
+   },
+   "S2": {
+    "score": 2,
+    "evidence": "Line 1 is the Asteras night: hat-trick, Lloris off, Kane takes the gloves."
+   },
+   "S3": {
+    "score": 1,
+    "evidence": "Line 9 brings in Shearer, who is never mentioned in the Reel and has nothing to do with its thread (the 'Mourinho as colour' miss in lessons.md). Line 3's bridge 'He was used to setbacks' also oversells the fumble: Spurs won 5-1 and he scored a hat-trick that night."
+   },
+   "S4": {
+    "score": 2,
+    "evidence": "In goal because all three substitutes were used; his first Spurs hat-trick the same night; the fumble two minutes later; Brady's 'a bit chubby'; four loans named."
+   },
+   "S5": {
+    "score": 2,
+    "evidence": "Line 8 'the striker who once fumbled a free kick in goal won the Ballon d'Or' ties back to the hook."
+   },
+   "S6": {
+    "score": 2,
+    "evidence": "The 'one shot' is told (line 2) and so is the road to the Ballon d'Or."
+   },
+   "S7": {
+    "score": 2,
+    "evidence": "153 spoken words (counted); about 57 s on 912's ratio, under sample 4 end_src 65."
+   }
+  },
+  "total": 13,
+  "bar": "12 of 14, with S1 and S3 at 2",
+  "pass": false,
+  "hard_rules": "FAIL on line 0 ('He faced one shot': one source, and the ESPN play-by-play contradicts it; see the gate 1 row). Everything else passes: the other lines have two sources in 913.md; 'a bit chubby' is verbatim (Sky, NBC); no asks; hook and question fields match. Frame-0 length (Helvetica Neue 84 px, PIL): v6 line 0 = 4 rows at 930 and 1000 px, regular and all-bold: PASS.",
+  "fixes": [
+   "Line 0 -> \"This year's Ballon d'Or winner once went in goal for Spurs. Then came the first shot.\" Sources: Ballon d'Or, PA/Irish News + ESPN 20 Nov + Wikipedia; went in goal, ESPN/PA + Tottenham + RTE + Fox/AP; the first shot was the free kick from Lloris's foul (RTE: 'The resulting free-kick from Jeronimo Barrales squirmed through Kane's grasp'; Tottenham: 'went in goal for the resultant free-kick'). 16 words, 4 rows at 930 and 1000 px, regular and bold. Keeps the open loop and is true as worded. (If 'He faced one shot on target' is preferred, the ESPN play-by-play must first be logged in 913.md.) Update the hook field.",
+   "Line 9 -> \"Name another striker who ended up in goal.\" Invites fans to name their own case (P4 -> 2), and the question stays on the Reel's thread: Shearer is never mentioned in the Reel, which is the 'Mourinho as colour' miss (lessons.md). No new fact. Update the question field and the ending card. S3 -> 2.",
+   "Optional, line 3 -> \"Rewind. Arsenal let him go at eight. Their academy boss later said he was “a bit chubby”.\" (Sky 5 Feb 2018 + RTE: released at eight; Sky 13 Feb 2018 + NBC: Brady's words). Drops the 'used to setbacks' framing.",
+   "With the two required fixes: 154 words (149 with the optional one). Projected 14/14."
+  ],
+  "owner_verdict": null,
+  "share_prediction": "See the gate 1 row: about 25% as written, about 30% with the fixes.",
+  "note": "Script v6 (sha256 2fa9a37f47ac5218...). Owner-taste check: PASS with notes (rule 4 weak). Looped arc labelled and present: comic open, setback flashback, comeback, rise, payoff. Not in the log, so not proposed: RTE quotes Kane to ITV4, 'It was a great night until I went in goal' (seen by the evaluator, one source); it would need a log row first.",
+  "projected_after_fixes": "14/14",
+  "outcome": "not posted yet (planned Tue 15 Dec 2026 12:00 UTC)."
  }
 ]
