@@ -1564,6 +1564,31 @@
       "at": "2026-12-13T02:02:55.516Z",
       "detail": "thread 18138510454593856 (cards, Reel in reply, topic Football)",
       "story": "rome-derby-1999-totti-shirt-lazio-title"
+    },
+    {
+      "number": 56,
+      "network": "facebook",
+      "status": "posted",
+      "at": "2026-12-14T00:03:58.834Z",
+      "detail": "posted reel 1003621922412043 (music: sports-documentary)",
+      "story": "cameroon-argentina-italia-90",
+      "reel": "bafb0c4c9bcda752b4304ce2939236fab989b47a"
+    },
+    {
+      "number": 56,
+      "network": "instagram",
+      "status": "posted",
+      "at": "2026-12-14T00:03:58.834Z",
+      "detail": "reel media 18035457956879385",
+      "story": "cameroon-argentina-italia-90"
+    },
+    {
+      "number": 56,
+      "network": "threads",
+      "status": "posted",
+      "at": "2026-12-14T00:03:58.834Z",
+      "detail": "thread 18092443724288128 (cards, Reel in reply, topic Football)",
+      "story": "cameroon-argentina-italia-90"
     }
   ]
 }
