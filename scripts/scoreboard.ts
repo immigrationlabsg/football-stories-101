@@ -183,17 +183,26 @@ interface Group {
   notPosted: number[]; // expected stories with no post row in any snapshot (not posted yet, or missing from the snapshots)
   notScoredYet: number[]; // posted, but no snapshot at the scoring age holds them yet
 }
-const inRange = (s: number | null, r?: { from: number; to: number } | null) => s !== null && !!r && s >= r.from && s <= r.to;
+// A story set in the register is either a range { from, to } or an explicit list { list: [75, 76, 79, 52] }
+// (added 14 Dec 2026: since 2 Dec the daily numbers are no longer consecutive, e.g. test 4's comparison window).
+type StorySet = { from: number; to: number } | { list: number[] };
+const storyList = (r: StorySet): number[] => {
+  if ('list' in r) return [...r.list];
+  const out: number[] = [];
+  for (let s = r.from; s <= r.to; s++) out.push(s);
+  return out;
+};
+const inRange = (s: number | null, r?: StorySet | null) => s !== null && !!r && ('list' in r ? r.list.includes(s) : s >= r.from && s <= r.to);
 const excludedStory = (s: number | null, spec?: string) => {
   const m = /^(\d+)-(\d+)$/.exec(spec ?? '');
   return s !== null && !!m && s >= Number(m[1]) && s <= Number(m[2]);
 };
 
-function buildGroup(entry: any, stories: { from: number; to: number } | null | undefined, scoreAt: any, opts: { unmapped: boolean }): Group {
+function buildGroup(entry: any, stories: StorySet | null | undefined, scoreAt: any, opts: { unmapped: boolean }): Group {
   const nets: string[] = entry.networks ?? [...NETWORKS];
   const g: Group = { scored: [], unscored: [], storiesExpected: [], storiesMissing: [], notPosted: [], notScoredYet: [] };
   if (!stories) return g;
-  for (let s = stories.from; s <= stories.to; s++) g.storiesExpected.push(s);
+  g.storiesExpected.push(...storyList(stories));
   for (const p of posts.values()) {
     if (!nets.includes(p.network)) continue;
     const mapped = inRange(p.story, stories) && !excludedStory(p.story, entry.excludeStories);

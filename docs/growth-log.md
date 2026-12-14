@@ -1558,3 +1558,183 @@ cancellation, the register's stale verdict). The scoreboard fixture now has a te
 scoreboard and passes on the new one. Round 2 PASS. Not checked: the 7 Dec snapshot (not landed), 073-075 at 48 h,
 the read age of the trial's TikTok and YouTube medians, the evaluator's reach statistics, TikTok and YouTube Studio
 (owner's login: 071's 4 YouTube views and 042's 12 TikTok views unconfirmed).
+
+## Weekly review, 14 Dec 2026 (week 7-13 Dec)
+
+Sources: `npm run scoreboard` (read 14 Dec 04:45Z) over 34 snapshots (`data/metrics/2026-11-09` to `2026-12-14`);
+per-post figures from the snapshots by script (`drafts/review-2026-12-14/numbers.md`, scripts listed there); TikTok and
+YouTube from `git show origin/live-stats:live.json` (read 14 Dec 04:41Z); posting times and Reel sha1 from
+`data/sent.json` (field `reel`). No number was added by hand.
+
+**Snapshots.** Missing days: 30 Nov (known) and **7 Dec**. The 7 Dec 05:00Z cron fired at 16:39Z (00:39 SGT on 8 Dec)
+and was filed as `2026-12-08`; every run since has landed 11-17 h late (between midnight and 06:00 SGT, not 13:00) and
+all 20 listed runs succeeded. A snapshot is a point-in-time read, so 7 Dec can't be recreated; no catch-up was run
+(a run now files as 14 Dec, which exists). Effect: only 073 is scored later than it would have been (62.6 h from the
+8 Dec file); because the runs land late, this week's posts are scored at 66.7-69.7 h, which flatters them slightly.
+
+**What posted.** Dailies 075 Gattuso (7 Dec), 076 Platini, 079 Rossi, 052 Benzema v Salah ("on this day"), 077 Schick,
+054 Beckham v Greece, 078 Rome derby 1999 (13 Dec), all on time on all three networks; 056 posted 14 Dec. No extra
+(900-999) posted; 913-915 are drafts awaiting the owner.
+
+**Numbers (scored at 48 h).** This week = 075, 076, 079, 052, 077 (5 of 7; 054 at 41.7 h and 078 at 17.7 h too young).
+Last week now has all 7 (073 and 074 scored), so its figures replace the 5-post ones printed on 7 Dec.
+
+| | Week 7-13 Dec (5 of 7) | Week 30 Nov-6 Dec (all 7) | Week 23-29 Nov | Baseline (020-028) |
+|---|---|---|---|---|
+| Likes per post, mean / median | **1.6 / 2** | 3 / 2 | 9 / 3 | 7.78 / 1 |
+| Instagram shares per 1,000 reached | **0** (0 / 563) | 11.3 (12 / 1,062, all 070) | 0 | 11.54 (all 021) |
+| Instagram likes per 1,000 reached | 7.1 | 9.42 | 29.31 | 31.86 |
+| Facebook shares per 1,000 plays | 0 (0 / 1,257) | 0.65 | 0.60 | 0 |
+| Threads reposts + shares per 1,000 views | 0 (0 / 84) | 0 | 0 | 0 |
+| IG reach median / skip mean / watch mean | 113 / 43.7% / 13.25 s | 123 / 42.6% / 11.72 s | 122 / 48.3% / 12.66 s | 118 / 45.5% / 16.97 s |
+
+- Read honestly: the weakest week since the trial on likes and reach, and **no share on any network, TikTok included**.
+  Instagram reach sat at 107-123 on every Reel from 073 to 078: none got past Instagram's first test batch.
+  Watch time is up on last week and skip is flat, so the early signs did not turn into sends.
+- Followers (snapshots; YouTube/TikTok from 158 versions of live.json): Facebook 1, 3, 6, 9, 12, 12 (9, 16, 23, 30 Nov,
+  7, 14 Dec; **4-week +9, this week 0**); Instagram 0, 1, 1, 1, 1, 1 (4-week 0; live.json shows 2 since 14 Dec 00:54Z,
+  not yet in a snapshot); Threads 0; YouTube 3 (11 Nov), 6, 16, 23, 24, 29 (4-week +23, this week +5); TikTok 2 from
+  10 Dec (public count). YouTube is the only network still growing week on week.
+- By format: regular (075, 076, 079, 077) 1.5 likes; "on this day" 052 had 2; 054 (lineup) too young. Over 3 times the
+  median likes: none (top 077 with 3).
+
+| Story | IG reach / likes / shares / saves / skip / watch | FB plays / reactions / shares | Threads views / likes | TikTok views / likes / shares | YouTube views / likes |
+|---|---|---|---|---|---|
+| 073 Gignac (62.6 h) | 123 / 1 / 0 / 0 / 52% / 10.3 s | 221 / 0 / 0 | 1 / 0 | 286 / 11 / 0 | 1,167 / 14 |
+| 074 Morocco v Spain (62.2 h) | 123 / 0 / 0 / 0 / 42.9% / 11.9 s | 210 / 1 / 0 | 14 / 0 | 372 / 12 / 0 | 384 / 0 |
+| 075 Gattuso | 116 / 1 / 0 / 0 / 61.2% / 8.3 s | 287 / 0 / 0 | 25 / 0 | 148 / 1 / 0 | 704 / 5 |
+| 076 Platini Tokyo | 107 / 0 / 0 / 0 / 43.5% / 11.1 s | 212 / 0 / 0 | 42 / 0 | 936 / 24 / 0 | 608 / 5 |
+| 079 Rossi | 111 / 1 / 0 / 1 / 44% / 12.2 s | 348 / 1 / 0 | 1 / 0 | 129 / 6 / 0 | 1,339 / 24 |
+| 052 Benzema v Salah | 116 / 1 / 0 / 0 / 32.5% / 20.4 s | 209 / 1 / 0 | 13 / 0 | 398 / 7 / 0 | 695 / 6 |
+| 077 Schick | 113 / 1 / 0 / 0 / 37.5% / 14.3 s | 201 / 2 / 0 | 3 / 0 | 929 / 24 / 0 | 999 / 13 |
+| 054 Beckham (41.7 h, young) | 109 / 1 / 0 / 0 / 49.5% / 12.1 s | 242 / 0 / 0 | 19 / 0 | 419 / 8 / 0 | 997 / 5 |
+| 078 Rome derby (17.7 h, young) | 116 / 0 / 0 / 0 / 43.6% / 10.7 s | 194 / 0 / 0 | 3 / 0 | 556 / 7 / 0 | 1,109 / 9 |
+
+TikTok and YouTube are lifetime counts at the live.json read (ages 27-219 h), not 48 h scores.
+
+**Share test: the keep-or-drop is still not recorded.** Task 6b on 9 Dec left no commit, no log entry and no register
+change (the second missed Wednesday decision, after 2 Dec). `share-test` stays "ended", main measure missed (7 Dec
+figures above); the SHARE-TEST-2026-11 blocks are still in the skill, and the countdown scripts still close on split
+verdicts (060 "earned on the pitch, or tainted by the fraud?"). Because the blocks were in force through both the
+countdown and its comparison window, they are constant across test 4 and don't blur it; but the decision is the
+owner's to confirm, below.
+
+**Our own work.**
+- Best on the early signs: **052 Benzema v Salah** ("on this day"; 32.5% skip, 20.4 s watch: the lowest skip since 070, and no earlier post beats it on skip and watch together), yet 116 reached and 0 shares: holding viewers did not earn a wider push. **077 Schick** (a
+  current top scorer with a failed-medical twist) had the week's most likes (3), 37.5% skip and 929 TikTok views.
+- Weakest: **075 Gattuso** (61.2% skip, 8.3 s): a long two-question hook about a manager most viewers don't follow.
+  The news tie did not help here.
+- 078 posted on derby day, and the derby was played that evening (Lazio 2-1 Roma, ESPN; one source): 0 shares at
+  26.6 h. On the evaluator's tally of "live loop" hooks that is 1 for (070) and 2 against (032, settled three days after posting, and 078).
+- Captions still open on the hook; no caption change, so no caption effect can be read.
+- **Did the week change one thing only? No test ran (register said so on 7 Dec), and nothing new changed:** all seven
+  are the open-loop hook style in place since 070 (2 Dec), Reels 51-62 s (YouTube copies read with yt-dlp). An
+  observation week.
+- Process: all seven dailies installed with **no gate row before install and no final-cut (gate 3) score**; the final words of 052, 054, 077 and 079 were scored only by the checker who rewrote them (077 and 079 also had an independent 14/14 on an earlier draft on 9 Dec), 078 only by its writer; 079's hook and 078's lines 3
+  and 9 changed after their last score. `data/new-style.json` has no finished-Reel confirmation from the owner for 075,
+  079, 052, 077, 054, 078, 056, 080 or 059-065 (the owner may have answered in chat without it being recorded).
+
+**Reel-evaluator review (fifth).** Full report: `drafts/review-2026-12-14/eval-review.md`. `data/eval-log.json`: final
+48 h outcomes for 073-076 (8 outcome fields filled: 6 "pending" for 073-075 and 2 "not posted yet" for 076; no earlier score changed; 073 marked as scored from the 8 Dec
+file); 16 rows added, flagged "no gate score before install", for every Reel posted since 16 Nov that had none (029,
+030, 911, 035, 038-043, 079, 052, 077, 054, 078, 056). 054, 078 and 056 stay provisional until next week. Checksums of
+all 20 posted Reels match `sent.json`; installed 056, 059-065 and 080 match the reels release.
+- **Gate log gap: open for the third week.** 31 Reels posted or installed since 16 Nov without a gate row first. The
+  scheduled 080 and 059-065 carry only their writers' own scores (13-14 of 14); only 061 has an independent checker
+  score; 064 and 065 had no independent check; the owner picked a new hook for 080 after it was scored and it was not
+  re-scored. Where it worked (extras 913-915, scored 13 Dec by an independent evaluator with checksums and share
+  predictions), the brief asked for it: the daily batch briefs never mention eval-log.
+- **Gates against outcomes: no signal.** Gate 2 averaged 13.0 on posts with a share and 12.6 without (n=14); every
+  daily script since 6 Dec scored 13-14 of 14, so it can't rank. Earlier unlogged rankings (1 and 6 Dec reports): no
+  top pick earned an Instagram share, and 070, the one that did, was ranked 3rd of 4 (last of the three that posted). No new owner rejection of
+  evaluator-passed work (miss count stays 1).
+- Rubric proposals for the owner to confirm (evaluators.md not changed). **Strengthened:** (4) gate result in
+  eval-log before install; (6) a hook a fan can answer from this week's news can't score top marks (080: the owner
+  overruled the writer's top-scored hook); (7) re-score after any fix; (10) log the checksum scored; (13) the final
+  scorer did not write the words. **(8) length, upgraded:** five of nine scheduled scripts run 160-178 words for the
+  61 s target yet scored full marks on length: measure spoken time, not words. **Weakened:** (2) gut "would I send
+  it"; (9) famous name in line one (all five famous-name breakouts were 15-25 Nov; since 26 Nov famous-name posts went
+  0 for 3, and 1 of 16 posts broke out at all); (12) live loop (1 for, 2 against). (1), (11), (14) kept; (3) parked,
+  leaning drop; (5) withdrawn. **New:** (15) the final-cut check logs how each voice-check ("every word survives the
+  music") failure was resolved, and the check gets the story's names list (it fails on 17 of 17 logged Reels, mostly
+  name spellings, none with a recorded resolution); (16) while shares are near zero, also compare scores with
+  Instagram retention and TikTok/YouTube views.
+
+**Benchmark, 14 Dec 2026** (public YouTube pages read logged out with yt-dlp on 14 Dec; titles only, not watched;
+YouTube shows no share counts; nothing copied; their stories not checked). Full note: `drafts/review-2026-12-14/benchmark.md`.
+- **Ballpitch** (https://www.youtube.com/channel/UCyAIgQTtd0_uzq8PBJSJYEg), 24,500 subscribers, "why/how" quirk and
+  story Shorts. 45 Shorts (10 Oct-12 Dec), 17-45 s (median 26 s): median 58,620 views, best 2,737,731 ("He Stole the
+  Best Goal of His Teammate's Career!", 20 s), worst 17,291. Likes hidden; median 8 comments, the exception a ranked
+  list ("Top 4 Most Powerful Shots in Football History!", 943 comments on 393,374 views).
+- **FutyNoty** (https://www.youtube.com/channel/UCMzG6sSZKr7FQMrIo3HhTBQ), 8,620 subscribers (the nearest to our size
+  so far), narrated moment Shorts. 43 Shorts (21 Nov-14 Dec), 20-77 s (median ~40 s): median 5,047, best 39,451 ("He
+  SAVED a Goal... But His Own Teammates Got FURIOUS!", 20 s, no name), worst 1,082.
+- Used for single questions only: Goal Craft Edits (10,400 subscribers, match clips, length), Number 9 (120,000,
+  long-form, names), HITC Sevens (649,000, numbered lists).
+- Takeaways, by strength (correlation; their audiences are 340-980 times ours): (1) the top post on Ballpitch, FutyNoty
+  and Number 9 leads with a human reversal or odd act, not a star name; name-in-title lift is mixed (Ballpitch 1.6
+  times, FutyNoty 0.53 times, Number 9 1.04 times), consistent with the evaluator weakening (9); (2) a news tie does not
+  reliably lift views: FutyNoty's news-tied titles median 2,824 against 6,401 (marking by title, a judgement), against
+  Offsideman's 2.3 times on 7 Dec, so the outside tally is now 3 pages for, 2 against, all views and no shares;
+  (3) length: no consistent signal (rank correlation of length with views +0.21, -0.15, +0.09); the best story Shorts
+  run 20-45 s, none 61 s, so nothing says our 61 s Reels hurt, but nothing says they help; (4) numbered or ranked
+  Shorts beat their page's median 3 of 3 times (too few to call), a mild point for a numbered series like the countdown.
+- Routes tried: yt-dlp channel tabs and /watch?v= with the ios client and `--ignore-no-formats-error` worked; TikTok
+  profiles returned a bot-check page (not worked around) and oEmbed gave a title with no counts; Instagram a login
+  page; Facebook HTTP 302 to login; web search found no Ballpitch TikTok or Instagram; Social Blade and vling not
+  retried (403/404 on 7 Dec). So no non-YouTube page could be benchmarked this week.
+
+**The four asks.**
+1. A head of social would see a page stuck at Instagram's first batch (107-123 reached, nine Reels in a row) and stop
+   tuning hook wording; they would change what goes into the first batch: one test at a time, starting with the
+   registered countdown, and make sure every Reel is gated and its result logged so the next decision rests on data.
+2. Rawest material: the per-post table. Strong retention (052: lowest skip since 070, 20.4 s watch) still stayed at 116 reached with 0
+   sends, so retention alone isn't what's missing; the share is. On TikTok and YouTube the same Reels reach 129-1,339.
+3. Methods: gate every Reel in eval-log before install (third week open; the extras show the brief fixes it); record
+   the Wednesday decision (missed twice); measure script length in spoken seconds; score with a list of story numbers
+   now the numbering has gaps (scoreboard extended today, below).
+4. Outside evidence: two new pages say "twist beats star name" and "news tie is not reliable"; both match our own
+   weak famous-name and live-loop results since 26 Nov. All outside evidence is views from titles, not shares.
+
+**What works (kept by a test): none yet.** The share test is ended with its main measure missed; its keep-or-drop is
+still waiting.
+
+**Next week's set-up (checked 14 Dec).**
+- **14-16 Dec: no test** (the planned buffer). 056, 080 and 059 are observation posts and the last three of test 4's
+  comparison window.
+- **Test 4, countdown, 17-26 Dec (owner's OK in writing, 9 Nov).** `data/experiments.json` `test-4` checked and fixed:
+  the comparison window was the stale range 049-058 (mostly drafts); it is now the 10 dailies of 7-16 Dec as a list
+  (075, 076, 079, 052, 077, 054, 078, 056, 080, 059), read from the story dates. `scripts/scoreboard.ts` now accepts
+  `{ "list": [...] }` as well as `{ "from", "to" }` (the numbering has gaps since 2 Dec); `npm run scoreboard:test` has
+  a list case that fails on the old scoreboard and passes on the new one, and the live scoreboard now scores 5 of the
+  10 comparison posts (likes 1.60 / 2). The window completes about 19-20 Dec, when 059 turns 48 h. One change: the
+  "Day N/10 to Boxing Day" first frame and caption line, with comparisons paused. Reel length is not a second change
+  (the seven 7-13 Dec Reels 51-62 s on YouTube, 080 and 059 about 61 s, the countdown 61-65 s). Known confound: the comparison window holds three news-tied stories (075,
+  077, 080) and the countdown none so far. Counted 060-065 exist (17-22 Dec) and each has its feeling tag (060 paradox,
+  061 outrage, 062-064 awe, 065 paradox); no opening tag is needed (no opening test). **Open: 066-069 (23-26 Dec) are
+  not written** (verify: "stories run out on 2026-12-22"); they need the series, feeling tags and the full gate before
+  23 Dec, and the register's `storiesConfirmed` stays false until then. Bar unchanged.
+- `npm run verify`: 0 errors; warnings include 080 and 059-065 not scheduled ahead on Facebook (posted by the daily run
+  on the day, as since 2 Dec) and the "on this day" slot warnings for 062 and 065 (expected: comparisons pause during
+  the countdown). No schedule was changed here.
+- `docs/posting-format.md` "Test running now" still says "None (from 9 Nov)" and doesn't mention the share test or the
+  countdown; that file changes only with the owner, so it is flagged, not edited.
+- **For the owner (needs a yes):** (a) the share-test keep-or-drop, now two Wednesdays overdue; (b) the evaluator's
+  proposals, above all 4, 7, 10 and 13 (gate before install, re-score after fixes, checksum, independent final scorer),
+  and (8) spoken-time length; (c) new dates for tests 1-3 (proposal of 7 Dec stands: test 1 on 28 Dec-3 Jan, test 3 on
+  4-10 Jan once a text-take posting route is built, test 2 after); (d) confirmation of the finished 060-065 and 080
+  Reels in writing before they post (none is recorded in `data/new-style.json`).
+
+**Checked.** Growth-verifier, three rounds on 14 Dec. Round 1 reran `npm run scoreboard`, recomputed the week table,
+per-post table and followers with its own script from the snapshots and 159 versions of live.json (every cell
+reproduced), confirmed the 7 Dec gap with `gh run list`, checked what posted in `data/sent.json`, the story dates and
+tags, the eval-log diff (only 8 outcome fields and 16 new rows; no earlier score changed), all checksums (sent.json
+sha1 and the reels release sha256), the Reel lengths (yt-dlp, ffprobe), the derby result (ESPN API) and the
+benchmark counts (yt-dlp; Ballpitch and FutyNoty medians exact); ran the old and new scoreboard on real data
+(identical output with the old register) and the fixture against the old code (fails only on the new list case). It
+failed on 9 wording points: 052's "best retention on record" (070, 034 and 908 had lower skip, 023 and 021 longer
+watch), "32 Reels" (056 counted twice: 31), stale notes left in the test-4 entry, the "pending" count, the live-loop
+tally, 11-17 h, 070's rank (3rd of 4), "scored only by the checker" (final words only), and the length note. Round 2:
+the log and register correct; two lines in eval-review.md still old. Round 3 PASS. Not checked: TikTok and YouTube
+Studio (owner's login), the famous-name breakout tally, the independent-check status of 061-065 and 080 beyond the
+evaluator's report, Goal Craft, Number 9, HITC Sevens and FutyNoty's news split (a judgement), audio.

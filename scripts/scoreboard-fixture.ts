@@ -57,6 +57,13 @@ const experiments = {
       id: 'text-bar', kind: 'test', name: 'Text bar test', status: 'ended', start: '2026-11-23', end: '2026-11-29', change: 'text bar', counted: { stories: { from: 35, to: 41 }, rule: 'stories 35-41' }, excludeStories: '900-908',
       bar: { main: 'shares per 1,000 reached above the trial', guardrails: 'skip at or below the trial' },
     },
+    // Counted and compared stories given as explicit lists (since 2 Dec the daily numbers are not consecutive).
+    {
+      id: 'list-set', kind: 'test', name: 'List test', status: 'planned', start: '2026-11-23', end: '2026-11-29', change: 'list', counted: { stories: { list: [35, 37, 41] }, rule: 'stories 35, 37, 41' }, excludeStories: '900-908',
+      compare: { previous: { stories: { list: [28, 30, 32] }, label: 'three earlier' } },
+      // An out-of-reach bar, so this entry never prints KEEP and the other runs' KEEP counts stay as they were.
+      bar: { likesPerPost: { pctAbove: 1000, against: 'previous' } },
+    },
   ],
 };
 const expFile = path.join(root, 'experiments.json');
@@ -91,6 +98,8 @@ const keepText = run('keep', keep, '2026-12-02T05:00:00Z', ['Verdict', 'KEEP: th
 if (!keepText.includes('NO MACHINE VERDICT: this bar is written as text')) failures.push('text bar: expected NO MACHINE VERDICT for a bar written as text');
 if ((keepText.match(/KEEP: the bar is cleared/g) ?? []).length !== 1) failures.push('text bar: a bar written as text must never print KEEP (found 7 Dec 2026 on the share test)');
 if (!/Stories scored \| 7 \| 9 \| 7/.test(keepText)) failures.push('keep: expected 7 test stories, 9 baseline stories and 7 previous-week stories scored');
+if (!keepText.includes('Scored: 9 posts (3 of 3 counted stories)')) failures.push('story list: expected the list entry to count exactly stories 35, 37 and 41 (9 posts on 3 networks)');
+if (!/Stories scored \| 3 \| 9 \| 3/.test(keepText)) failures.push('story list: expected 3 test stories, 9 baseline and 3 listed previous stories scored');
 
 // 4. A test that misses on likes and shares: dropped.
 const drop = path.join(root, 'drop');
@@ -136,4 +145,4 @@ if (failures.length) {
   console.error(`Scoreboard fixture FAILED:\n- ${failures.join('\n- ')}`);
   process.exit(1);
 }
-console.log('Scoreboard fixture passed: no snapshots, one snapshot, keep, drop, extend, a single outlier post, shares from one story, a Facebook Reel without a timestamp, a bar written as text and a missing day all behave as the plan says.');
+console.log('Scoreboard fixture passed: no snapshots, one snapshot, keep, drop, extend, a single outlier post, shares from one story, a Facebook Reel without a timestamp, a bar written as text, story lists and a missing day all behave as the plan says.');
