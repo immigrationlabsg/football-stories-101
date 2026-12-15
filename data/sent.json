@@ -1589,6 +1589,31 @@
       "at": "2026-12-14T00:03:58.834Z",
       "detail": "thread 18092443724288128 (cards, Reel in reply, topic Football)",
       "story": "cameroon-argentina-italia-90"
+    },
+    {
+      "number": 80,
+      "network": "facebook",
+      "status": "posted",
+      "at": "2026-12-15T00:03:40.198Z",
+      "detail": "posted reel 1538144618133294 (music: sports-documentary)",
+      "story": "christian-eriksen-no-doctor-told-him-to-stop",
+      "reel": "44881db293e3cbb60ef9c5ebeccecf471f4e695a"
+    },
+    {
+      "number": 80,
+      "network": "instagram",
+      "status": "posted",
+      "at": "2026-12-15T00:03:40.198Z",
+      "detail": "reel media 18034277066692976",
+      "story": "christian-eriksen-no-doctor-told-him-to-stop"
+    },
+    {
+      "number": 80,
+      "network": "threads",
+      "status": "posted",
+      "at": "2026-12-15T00:03:40.198Z",
+      "detail": "thread 17920541847517349 (cards, Reel in reply, topic Football)",
+      "story": "christian-eriksen-no-doctor-told-him-to-stop"
     }
   ]
 }
