@@ -1,9 +1,9 @@
 {
   "schema": 1,
-  "read_at": "2026-12-16T00:56:05.357Z",
+  "read_at": "2026-12-16T15:48:33.481Z",
   "facebook": {
-    "followers": 12,
-    "page_likes": 12,
+    "followers": 13,
+    "page_likes": 13,
     "reels": [
       {
         "id": "1164094582746802",
@@ -270,9 +270,9 @@
         "saves": null,
         "reposts": null,
         "reach": null,
-        "views": 4,
-        "views_incl_replays": 5,
-        "avg_watch_s": 1.781,
+        "views": 5,
+        "views_incl_replays": 6,
+        "avg_watch_s": 1.635,
         "skip_rate": null
       },
       {
@@ -407,7 +407,7 @@
         "reach": null,
         "views": 795,
         "views_incl_replays": 828,
-        "avg_watch_s": 4.406,
+        "avg_watch_s": 4.415,
         "skip_rate": null
       },
       {
@@ -525,9 +525,9 @@
         "saves": null,
         "reposts": null,
         "reach": null,
-        "views": 253,
-        "views_incl_replays": 270,
-        "avg_watch_s": 2.327,
+        "views": 254,
+        "views_incl_replays": 271,
+        "avg_watch_s": 2.323,
         "skip_rate": null
       },
       {
@@ -630,24 +630,24 @@
         "saves": null,
         "reposts": null,
         "reach": null,
-        "views": 199,
-        "views_incl_replays": 205,
-        "avg_watch_s": 5.994,
+        "views": 201,
+        "views_incl_replays": 207,
+        "avg_watch_s": 5.987,
         "skip_rate": null
       },
       {
         "id": "1327002056261320",
         "story": 59,
         "timestamp": null,
-        "likes": 0,
+        "likes": 1,
         "comments": 0,
         "shares": 0,
         "saves": null,
         "reposts": null,
         "reach": null,
-        "views": 3,
-        "views_incl_replays": 3,
-        "avg_watch_s": 0,
+        "views": 202,
+        "views_incl_replays": 211,
+        "avg_watch_s": 6.286,
         "skip_rate": null
       },
       {
@@ -810,9 +810,9 @@
         "saves": null,
         "reposts": null,
         "reach": null,
-        "views": 202,
-        "views_incl_replays": 211,
-        "avg_watch_s": 11.533,
+        "views": 204,
+        "views_incl_replays": 214,
+        "avg_watch_s": 11.743,
         "skip_rate": null
       },
       {
@@ -926,13 +926,13 @@
         "id": "1419297047928388_122116746345522790",
         "story": null,
         "timestamp": "2026-12-16T00:00:39+0000",
-        "likes": 0,
+        "likes": 1,
         "comments": 0,
         "shares": 0,
         "saves": null,
         "reposts": null,
         "reach": null,
-        "views": 3,
+        "views": 211,
         "avg_watch_s": null,
         "skip_rate": null
       },
@@ -946,7 +946,7 @@
         "saves": null,
         "reposts": null,
         "reach": null,
-        "views": 211,
+        "views": 214,
         "avg_watch_s": null,
         "skip_rate": null
       },
@@ -960,7 +960,7 @@
         "saves": null,
         "reposts": null,
         "reach": null,
-        "views": 205,
+        "views": 207,
         "avg_watch_s": null,
         "skip_rate": null
       },
@@ -1147,12 +1147,12 @@
         "shares": 0,
         "saves": 0,
         "reposts": null,
-        "reach": 70,
-        "views": 102,
+        "reach": 108,
+        "views": 116,
         "follows": null,
-        "avg_watch_ms": 12224,
-        "total_watch_ms": 843463,
-        "skip_rate": 34.7
+        "avg_watch_ms": 12669,
+        "total_watch_ms": 1368310,
+        "skip_rate": 45.8
       },
       {
         "id": "18034277066692976",
@@ -1407,7 +1407,7 @@
         "saves": null,
         "reposts": 0,
         "reach": null,
-        "views": 6,
+        "views": 12,
         "avg_watch_s": null,
         "skip_rate": null
       },
