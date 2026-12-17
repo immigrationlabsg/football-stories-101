@@ -123,6 +123,13 @@ Assigned numbers are reserved. Status: drafted, scheduled, sent. Add new angles 
 | 112 | Eras | Chelsea 2004–05: 15 goals conceded in 38 league games, a Premier League record that still stands | reserved |
 | 113 | Moments | Amsterdam, 29 June 2000: Italy with ten men, five Dutch penalties missed, and Totti's chip (same tournament as 061, the Euro 2000 final: keep a week apart) | reserved |
 | 114 | Players | Alexia Putellas: had to leave Barcelona's youth set-up when it had no team for her age, back in 2012, and the first Spaniard to win the Ballon d'Or since 1960 | reserved |
+| 115 | Clubs | Dynamo Kyiv 1975: the first Soviet club to win a European trophy, then Oleg Blokhin scored all three goals against Bayern Munich in the Super Cup (touches 084, Bayern 1974–76: keep a week apart) | reserved |
+| 116 | Eras | Bayern Munich 2012–13: second in the league and beaten in two finals in 2012, then the treble, with Heynckes already knowing Guardiola was coming (the 2012 Munich final is 074's subject: one line only, keep a week apart) | reserved |
+| 117 | Moments | Vancouver, 5 July 2015: Carli Lloyd's hat-trick in the first 16 minutes of the World Cup final, the third from the halfway line (the USA beat Japan 5-2; a different final from 090) | reserved |
+| 118 | Players | Bobby Moore: the England captain arrested in Bogotá over a bracelet days before the 1970 World Cup, and the case that was never proved (keep a week from 076, Brazil 1970; do not say Harold Wilson intervened) | reserved |
+| 119 | Clubs | Santos 1962: the Brazilian club that went to Lisbon and beat Benfica 5-2 with a Pelé hat-trick to win the Intercontinental Cup (Benfica's 1962 side touches 018: one line only) | reserved |
+| 120 | Eras | Argentina 2019–22: 36 matches unbeaten, one short of what was then the world record (Italy's 37), ended by Saudi Arabia on Argentina's first night at the World Cup | reserved |
+| 121 | Moments | Pretoria, 23 June 2010: Landon Donovan's goal in the first minute of stoppage time against Algeria, and the USA's group won on goals scored over England | reserved |
 
 ## Rules for new angles
 - **One legend per week (owner, 26 Oct 2026).** The same player is never featured in two pieces less than seven days
