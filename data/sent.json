@@ -1639,6 +1639,31 @@
       "at": "2026-12-16T00:03:35.902Z",
       "detail": "thread 18124352033055571 (cards, Reel in reply, topic Football)",
       "story": "greaves-v-kaka-16-december"
+    },
+    {
+      "number": 60,
+      "network": "facebook",
+      "status": "posted",
+      "at": "2026-12-17T00:03:21.590Z",
+      "detail": "posted reel 1888113878995408 (music: sports-documentary)",
+      "story": "parma-parmalat-1990s",
+      "reel": "adc9a03a3f66f4844f7fc802bb58f6be34c849d3"
+    },
+    {
+      "number": 60,
+      "network": "instagram",
+      "status": "posted",
+      "at": "2026-12-17T00:03:21.590Z",
+      "detail": "reel media 17915620716308645",
+      "story": "parma-parmalat-1990s"
+    },
+    {
+      "number": 60,
+      "network": "threads",
+      "status": "posted",
+      "at": "2026-12-17T00:03:21.590Z",
+      "detail": "thread 18081372104480008 (cards, Reel in reply, topic Football)",
+      "story": "parma-parmalat-1990s"
     }
   ]
 }
