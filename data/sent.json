@@ -1664,6 +1664,31 @@
       "at": "2026-12-17T00:03:21.590Z",
       "detail": "thread 18081372104480008 (cards, Reel in reply, topic Football)",
       "story": "parma-parmalat-1990s"
+    },
+    {
+      "number": 61,
+      "network": "facebook",
+      "status": "posted",
+      "at": "2026-12-18T00:03:17.878Z",
+      "detail": "posted reel 2171667960100829 (music: cinematic-trailer)",
+      "story": "france-1998-2000-back-to-back",
+      "reel": "90d9616ee3d9b15bd239af9c75c594f3c0bbd99f"
+    },
+    {
+      "number": 61,
+      "network": "instagram",
+      "status": "posted",
+      "at": "2026-12-18T00:03:17.878Z",
+      "detail": "reel media 18118277543149724",
+      "story": "france-1998-2000-back-to-back"
+    },
+    {
+      "number": 61,
+      "network": "threads",
+      "status": "posted",
+      "at": "2026-12-18T00:03:17.878Z",
+      "detail": "thread 17965096608268619 (cards, Reel in reply, topic Football)",
+      "story": "france-1998-2000-back-to-back"
     }
   ]
 }
