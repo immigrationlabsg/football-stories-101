@@ -1,0 +1,6 @@
+# Hero block for src/content/stories/083-*.mdx (art director, 19 Dec 2026). Painting: design/paintings/083.png (try 3), published as below.
+hero:
+  src: "/images/stories/083-di-canio-catch-everton-2000.jpg"
+  alt: "Watercolour painting of Paolo Di Canio smiling as he jogs across the pitch in West Ham's long-sleeved claret and sky-blue Dr. Martens shirt and white shorts"
+  creditUrl: "https://commons.wikimedia.org/wiki/File:Paolo_Di_Canio_playing_at_Tony_Carr%27s_testimonial,_May_2010.jpg"
+  credit: "Painting after a photo by Egghead06, CC BY-SA 3.0, via Wikimedia Commons. Image generated with AI."

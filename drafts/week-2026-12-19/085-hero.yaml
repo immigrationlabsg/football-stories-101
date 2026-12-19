@@ -1,0 +1,6 @@
+# Hero block for src/content/stories/085-*.mdx (art director, 19 Dec 2026). Painting: design/paintings/085.png (try 3), published as below.
+hero:
+  src: "/images/stories/085-suarez-liverpool-top-at-christmas-2013.jpg"
+  alt: "Watercolour painting of Luis Suárez roaring and clenching his fist in Liverpool's red Standard Chartered shirt, a blurred red crowd under floodlights behind him"
+  creditUrl: "https://commons.wikimedia.org/wiki/File:Luis_Su%C3%A1rez_vs._Netherlands_(cropped).jpg"
+  credit: "Painting after a photo by Jimmy Baikovicius, CC BY-SA 2.0, via Wikimedia Commons. Image generated with AI."

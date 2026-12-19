@@ -1,0 +1,7 @@
+# Hero block for src/content/stories/064-shearer-v-gerrard-28-december.mdx (art director, 19 Dec 2026). Painting: design/paintings/064.png (try 3 of 4), published as below.
+# Two photos: creditUrl links the second (Gerrard), as on 059; both authors and licences are in the credit.
+hero:
+  src: "/images/stories/064-shearer-v-gerrard-28-december.jpg"
+  alt: "Watercolour painting split in two: Alan Shearer in Newcastle United's black and white striped Newcastle Brown Ale shirt, and Steven Gerrard smiling in Liverpool's red Carlsberg shirt"
+  creditUrl: "https://commons.wikimedia.org/wiki/File:The_big_4-0.jpg"
+  credit: "Painting after photos by Kev North (CC BY-SA 2.0) and Nigel Wilson (CC BY 2.0), via Wikimedia Commons. Image generated with AI."

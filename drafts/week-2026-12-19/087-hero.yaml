@@ -1,0 +1,6 @@
+# Hero block for src/content/stories/087-*.mdx (art director, 19 Dec 2026). Painting: design/paintings/087.png (try 3), published as below.
+hero:
+  src: "/images/stories/087-keegan-newcastle-christmas-1995.jpg"
+  alt: "Watercolour painting of Kevin Keegan smiling and talking in a dark navy zip-up coat, a blurred black-and-white crowd behind him"
+  creditUrl: "https://commons.wikimedia.org/wiki/File:Azzopardi_keegan.jpg"
+  credit: "Painting after a photo by Titinu1985, CC BY-SA 3.0, via Wikimedia Commons. Image generated with AI."

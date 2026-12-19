@@ -376,16 +376,6 @@
       "Beckham 2002 World Cup"
     ]
   },
-  "055": {
-    "want": "Dick, Kerr Ladies in action or team photo, Lily Parr",
-    "queries": [
-      "Dick, Kerr Ladies",
-      "Dick Kerr Ladies",
-      "Lily Parr",
-      "women's football 1920",
-      "Dick Kerr Ladies 1921"
-    ]
-  },
   "056": {
     "want": "Cameroon v Argentina 1990: Omam-Biyik header, Cameroon players, Roger Milla dancing",
     "queries": [
@@ -395,6 +385,16 @@
       "Argentina Mundial 1990",
       "Coppa del Mondo 1990 San Siro",
       "François Omam-Biyik"
+    ]
+  },
+  "058": {
+    "want": "Dick, Kerr Ladies in action or team photo, Lily Parr",
+    "queries": [
+      "Dick, Kerr Ladies",
+      "Dick Kerr Ladies",
+      "Lily Parr",
+      "women's football 1920",
+      "Dick Kerr Ladies 1921"
     ]
   },
   "m01": {

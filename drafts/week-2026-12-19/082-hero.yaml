@@ -1,0 +1,6 @@
+# Hero block for src/content/stories/082-*.mdx (art director, 19 Dec 2026). Painting: design/paintings/082.png (try 1), published as below.
+hero:
+  src: "/images/stories/082-chelsea-all-foreign-xi-boxing-day-1999.jpg"
+  alt: "Watercolour painting of Gianluca Vialli in a dark navy coat, smiling and applauding on the Stamford Bridge pitch, a blurred blue crowd behind him"
+  creditUrl: "https://commons.wikimedia.org/wiki/File:Vialli_2018_(cropped).jpg"
+  credit: "Painting after a photo by @cfcunofficial (Chelsea Debs), CC BY-SA 2.0, via Wikimedia Commons. Image generated with AI."

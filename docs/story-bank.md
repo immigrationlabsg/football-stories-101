@@ -70,8 +70,8 @@ Assigned numbers are reserved. Status: drafted, scheduled, sent. Add new angles 
 | 061 | Eras | France 1998–2000: World Cup and European champions back to back | scheduled (18 Dec, countdown day 2) |
 | 062 | Moments | Rivaldo v Valencia, 17 June 2001: the overhead kick that put Barcelona in the Champions League | scheduled (19 Dec, countdown day 3) |
 | 063 | Players | Zlatan Ibrahimović: from Rosengård to the 30-yard bicycle kick against England | scheduled (20 Dec, countdown day 4) |
-| 064 | Clubs | Super Depor: Deportivo La Coruña, champions of Spain in 2000 | scheduled (21 Dec, countdown day 5) |
-| 065 | Eras | Manchester United's Class of 92: six youth-team players and a first team | scheduled (22 Dec, countdown day 6) |
+| 064 | Moments | On this day: Shearer v Gerrard / Two doubles at St James' Park on 28 December, 12 years apart | scheduled (28 Dec) |
+| 065 | Eras | Manchester United's Class of 92: six youth-team players and a first team | scheduled (29 Dec; moved out of the countdown, owner 18 Dec) |
 | — | Moments | Berlin, 9 July 2006: Zidane's last match and the headbutt | used by extra 908 (15 Nov); do not draft |
 | — | Moments | Cristiano Ronaldo, Solna, 19 November 2013: the hat-trick after the Ballon d'Or deadline (the Ronaldo half of 057, redone without Pelé) | used by extra 911 (19 Nov); do not draft |
 | 066 | Players | Ronaldo (R9), the second career: Real Madrid, the Old Trafford hat-trick and Corinthians (follow-up of 001) | reserved |
@@ -89,47 +89,55 @@ Assigned numbers are reserved. Status: drafted, scheduled, sent. Add new angles 
 | 078 | Players | Andriy Shevchenko: from the Chernobyl evacuation to the 2004 Ballon d'Or | reserved |
 | 079 | Clubs | Corinthians Democracy: Sócrates and the club that let its players vote, 1982–84 | reserved |
 | 080 | Eras | Spain 2008–12: three major tournaments in a row, ending 4–0 against Italy | reserved |
-| 081 | Moments | Belgrade, 20 June 1976: Panenka's chip, practised for chocolate and beer | reserved |
-| 082 | Players | Johan Cruyff and the 1978 World Cup: the reason he gave 30 years later (follow-up of 004) | reserved |
-| 083 | Clubs | Lyon's women: five European titles in a row and eight in all (follow-up of 024) | reserved |
-| 084 | Eras | Bayern Munich 1974–76: three European Cups and the square posts of Hampden | reserved |
-| 085 | Moments | Daejeon, 18 June 2002: Ahn Jung-hwan's golden goal and the row with Perugia | reserved |
-| 086 | Players | Stanley Matthews: the first Ballon d'Or, won at 41 | reserved |
-| 087 | Clubs | Steaua Bucharest, Seville 1986: Duckadam saved all four Barcelona penalties, and his top-level career ended that summer | reserved |
-| 088 | Eras | Liverpool under Bob Paisley, 1974–83: the reluctant number two who won three European Cups | reserved |
-| 089 | Moments | Munich, 25 June 1988: Van Basten began Euro 88 on the bench and ended it with the volley | reserved |
-| 090 | Players | Homare Sawa: Japan had never beaten the USA in 25 games, then the 2011 World Cup final | reserved |
-| 091 | Clubs | Kaiserslautern 1997–98: promoted, then champions of Germany at the first attempt | reserved |
-| 092 | Eras | Mourinho's Porto 2002–04: the UEFA Cup, the Champions League, and a team broken up within weeks | reserved |
-| 093 | Moments | Hamburg, 22 June 1974: East Germany beat West Germany, and the losers won the World Cup | reserved |
-| 094 | Players | Ada Hegerberg: the first women's Ballon d'Or, won while she refused to play for Norway | reserved |
-| 095 | Clubs | Blackburn Rovers 1994–95: champions after losing on the final day at Anfield | reserved |
-| 096 | Eras | Brazil 1982: Zico, Sócrates, Falcão, and the draw they could not get against Italy | reserved |
-| 097 | Moments | Lyon, 3 June 1997: Roberto Carlos's free kick against France, and the physics paper that explained it | reserved |
-| 098 | Players | Gianluigi Buffon: the midfielder who became a goalkeeper because of Cameroon's Thomas N'Kono | reserved |
-| 099 | Clubs | Marseille 1993: European champions, then barred from defending the title | reserved |
-| 100 | Eras | Cruyff's Barcelona Dream Team, 1991–94: the first European Cup, then a 4–0 final defeat | reserved |
-| 101 | Moments | Gijón, 25 June 1982: West Germany 1–0 Austria, both went through and Algeria went home (never "fixed": collusion was never proven; same tournament as 094, keep a week apart) | reserved |
-| 102 | Players | Luís Figo at Camp Nou, 23 November 2002: the pig's head, the long stoppage and his old coach's blame (follow-up of 050; 7+ days from 050) | reserved |
-| 103 | Clubs | Inter, Madrid, 22 May 2010: the Italian treble winners started the final with no Italian | reserved |
-| 104 | Eras | Estudiantes de La Plata 1967–70: Zubeldía's team of doctors and the world title won at Old Trafford | reserved |
-| 105 | Moments | Munich, 7 July 1974: the missing corner flags and Neeskens's penalty before a German touched the ball | reserved |
-| 106 | Players | Sarina Wiegman: a PE teacher who never played at a Euros, then won three as a coach | reserved |
-| 107 | Clubs | Bayer Leverkusen: "Neverkusen" lost three trophies in 11 days in 2002, then the unbeaten title of 2024 and the one final they lost | reserved |
-| 108 | Eras | Hungary's Golden Team, 1950–56: 31 matches unbeaten over four years, and the one defeat was the World Cup final (follow-up of 002: Wembley, the 7–1 and the 1956 break-up are told there; one-line recap only) | reserved |
-| 109 | Moments | Córdoba, 21 June 1978: Archie Gemmill's goal against the Netherlands was still not enough, and the 1,000th World Cup goal came in the same match | reserved |
-| 110 | Players | Just Fontaine: 13 goals at the 1958 World Cup in borrowed boots, and the broken leg in 1960 he never came back from (he retired in 1962) | reserved |
-| 111 | Clubs | Red Star Belgrade, Bari 1991: European champions after a goalless final, then a team broken up within a year and "home" ties played in Hungary and Bulgaria | reserved |
-| 112 | Eras | Chelsea 2004–05: 15 goals conceded in 38 league games, a Premier League record that still stands | reserved |
-| 113 | Moments | Amsterdam, 29 June 2000: Italy with ten men, five Dutch penalties missed, and Totti's chip (same tournament as 061, the Euro 2000 final: keep a week apart) | reserved |
-| 114 | Players | Alexia Putellas: had to leave Barcelona's youth set-up when it had no team for her age, back in 2012, and the first Spaniard to win the Ballon d'Or since 1960 | reserved |
-| 115 | Clubs | Dynamo Kyiv 1975: the first Soviet club to win a European trophy, then Oleg Blokhin scored all three goals against Bayern Munich in the Super Cup (touches 084, Bayern 1974–76: keep a week apart) | reserved |
-| 116 | Eras | Bayern Munich 2012–13: second in the league and beaten in two finals in 2012, then the treble, with Heynckes already knowing Guardiola was coming (the 2012 Munich final is 074's subject: one line only, keep a week apart) | reserved |
-| 117 | Moments | Vancouver, 5 July 2015: Carli Lloyd's hat-trick in the first 16 minutes of the World Cup final, the third from the halfway line (the USA beat Japan 5-2; a different final from 090) | reserved |
-| 118 | Players | Bobby Moore: the England captain arrested in Bogotá over a bracelet days before the 1970 World Cup, and the case that was never proved (keep a week from 076, Brazil 1970; do not say Harold Wilson intervened) | reserved |
-| 119 | Clubs | Santos 1962: the Brazilian club that went to Lisbon and beat Benfica 5-2 with a Pelé hat-trick to win the Intercontinental Cup (Benfica's 1962 side touches 018: one line only) | reserved |
-| 120 | Eras | Argentina 2019–22: 36 matches unbeaten, one short of what was then the world record (Italy's 37), ended by Saudi Arabia on Argentina's first night at the World Cup | reserved |
-| 121 | Moments | Pretoria, 23 June 2010: Landon Donovan's goal in the first minute of stoppage time against Algeria, and the USA's group won on goals scored over England | reserved |
+| 081 | Moments | Eric Cantona / The chip that followed a handshake he says was refused (festive Premier League legends, owner 18 Dec) | scheduled (21 Dec, countdown day 5) |
+| 082 | Clubs | Gianluca Vialli's Chelsea / The first league XI without a British player (festive Premier League legends, owner 18 Dec) | scheduled (22 Dec, countdown day 6) |
+| 083 | Moments | Paolo Di Canio / The late winner he caught instead of scoring (festive Premier League legends, owner 18 Dec) | scheduled (23 Dec, countdown day 7) |
+| 084 | Players | Frank Lampard / 164 league games in a row, until Christmas week 2005 (festive Premier League legends, owner 18 Dec) | scheduled (24 Dec, countdown day 8) |
+| 085 | Eras | Luis Suárez / Ten goals in December, top at Christmas, fifth four days later (festive Premier League legends, owner 18 Dec) | scheduled (25 Dec, countdown day 9) |
+| 086 | Players | Harry Kane / The Boxing Day header that took Alan Shearer's record (festive Premier League legends, owner 18 Dec) | scheduled (26 Dec, countdown day 10) |
+| 087 | Clubs | Kevin Keegan / 10 points clear at Christmas, then the striker he sold (festive Premier League legends, owner 18 Dec) | scheduled (27 Dec) |
+| 088 | Clubs | Super Depor: Deportivo La Coruña, champions of Spain in 2000 (moved from 064) | scheduled (30 Dec) |
+| 089 | Moments | Belgrade, 20 June 1976: Panenka's chip, practised for chocolate and beer | reserved |
+| 090 | Players | Johan Cruyff and the 1978 World Cup: the reason he gave 30 years later (follow-up of 004) | reserved |
+| 091 | Clubs | Lyon's women: five European titles in a row and eight in all (follow-up of 024) | reserved |
+| 092 | Eras | Bayern Munich 1974–76: three European Cups and the square posts of Hampden | reserved |
+| 093 | Moments | Daejeon, 18 June 2002: Ahn Jung-hwan's golden goal and the row with Perugia | reserved |
+| 094 | Players | Stanley Matthews: the first Ballon d'Or, won at 41 | reserved |
+| 095 | Clubs | Steaua Bucharest, Seville 1986: Duckadam saved all four Barcelona penalties, and his top-level career ended that summer | reserved |
+| 096 | Eras | Liverpool under Bob Paisley, 1974–83: the reluctant number two who won three European Cups | reserved |
+| 097 | Moments | Munich, 25 June 1988: Van Basten began Euro 88 on the bench and ended it with the volley | reserved |
+| 098 | Players | Homare Sawa: Japan had never beaten the USA in 25 games, then the 2011 World Cup final | reserved |
+| 099 | Clubs | Kaiserslautern 1997–98: promoted, then champions of Germany at the first attempt | reserved |
+| 100 | Eras | Mourinho's Porto 2002–04: the UEFA Cup, the Champions League, and a team broken up within weeks | reserved |
+| 101 | Moments | Hamburg, 22 June 1974: East Germany beat West Germany, and the losers won the World Cup | reserved |
+| 102 | Players | Ada Hegerberg: the first women's Ballon d'Or, won while she refused to play for Norway | reserved |
+| 103 | Clubs | Blackburn Rovers 1994–95: champions after losing on the final day at Anfield | reserved |
+| 104 | Eras | Brazil 1982: Zico, Sócrates, Falcão, and the draw they could not get against Italy | reserved |
+| 105 | Moments | Lyon, 3 June 1997: Roberto Carlos's free kick against France, and the physics paper that explained it | reserved |
+| 106 | Players | Gianluigi Buffon: the midfielder who became a goalkeeper because of Cameroon's Thomas N'Kono | reserved |
+| 107 | Clubs | Marseille 1993: European champions, then barred from defending the title | reserved |
+| 108 | Eras | Cruyff's Barcelona Dream Team, 1991–94: the first European Cup, then a 4–0 final defeat | reserved |
+| 109 | Moments | Gijón, 25 June 1982: West Germany 1–0 Austria, both went through and Algeria went home (never "fixed": collusion was never proven; same tournament as 104, keep a week apart) | reserved |
+| 110 | Players | Luís Figo at Camp Nou, 23 November 2002: the pig's head, the long stoppage and his old coach's blame (follow-up of 050; 7+ days from 050) | reserved |
+| 111 | Clubs | Inter, Madrid, 22 May 2010: the Italian treble winners started the final with no Italian | reserved |
+| 112 | Eras | Estudiantes de La Plata 1967–70: Zubeldía's team of doctors and the world title won at Old Trafford | reserved |
+| 113 | Moments | Munich, 7 July 1974: the missing corner flags and Neeskens's penalty before a German touched the ball | reserved |
+| 114 | Players | Sarina Wiegman: a PE teacher who never played at a Euros, then won three as a coach | reserved |
+| 115 | Clubs | Bayer Leverkusen: "Neverkusen" lost three trophies in 11 days in 2002, then the unbeaten title of 2024 and the one final they lost | reserved |
+| 116 | Eras | Hungary's Golden Team, 1950–56: 31 matches unbeaten over four years, and the one defeat was the World Cup final (follow-up of 002: Wembley, the 7–1 and the 1956 break-up are told there; one-line recap only) | reserved |
+| 117 | Moments | Córdoba, 21 June 1978: Archie Gemmill's goal against the Netherlands was still not enough, and the 1,000th World Cup goal came in the same match | reserved |
+| 118 | Players | Just Fontaine: 13 goals at the 1958 World Cup in borrowed boots, and the broken leg in 1960 he never came back from (he retired in 1962) | reserved |
+| 119 | Clubs | Red Star Belgrade, Bari 1991: European champions after a goalless final, then a team broken up within a year and "home" ties played in Hungary and Bulgaria | reserved |
+| 120 | Eras | Chelsea 2004–05: 15 goals conceded in 38 league games, a Premier League record that still stands | reserved |
+| 121 | Moments | Amsterdam, 29 June 2000: Italy with ten men, five Dutch penalties missed, and Totti's chip (same tournament as 061, the Euro 2000 final: keep a week apart) | reserved |
+| 122 | Players | Alexia Putellas: had to leave Barcelona's youth set-up when it had no team for her age, back in 2012, and the first Spaniard to win the Ballon d'Or since 1960 | reserved |
+| 123 | Clubs | Dynamo Kyiv 1975: the first Soviet club to win a European trophy, then Oleg Blokhin scored all three goals against Bayern Munich in the Super Cup (touches 092, Bayern 1974–76: keep a week apart) | reserved |
+| 124 | Eras | Bayern Munich 2012–13: second in the league and beaten in two finals in 2012, then the treble, with Heynckes already knowing Guardiola was coming (the 2012 Munich final is 074's subject: one line only, keep a week apart) | reserved |
+| 125 | Moments | Vancouver, 5 July 2015: Carli Lloyd's hat-trick in the first 16 minutes of the World Cup final, the third from the halfway line (the USA beat Japan 5-2; a different final from 098) | reserved |
+| 126 | Players | Bobby Moore: the England captain arrested in Bogotá over a bracelet days before the 1970 World Cup, and the case that was never proved (keep a week from 076, Brazil 1970; do not say Harold Wilson intervened) | reserved |
+| 127 | Clubs | Santos 1962: the Brazilian club that went to Lisbon and beat Benfica 5-2 with a Pelé hat-trick to win the Intercontinental Cup (Benfica's 1962 side touches 018: one line only) | reserved |
+| 128 | Eras | Argentina 2019–22: 36 matches unbeaten, one short of what was then the world record (Italy's 37), ended by Saudi Arabia on Argentina's first night at the World Cup | reserved |
+| 129 | Moments | Pretoria, 23 June 2010: Landon Donovan's goal in the first minute of stoppage time against Algeria, and the USA's group won on goals scored over England | reserved |
 
 ## Rules for new angles
 - **One legend per week (owner, 26 Oct 2026).** The same player is never featured in two pieces less than seven days

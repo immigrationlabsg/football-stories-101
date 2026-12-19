@@ -1,0 +1,6 @@
+# Hero block for src/content/stories/086-*.mdx (art director, 19 Dec 2026). Painting: design/paintings/086.png (try 2), published as below.
+hero:
+  src: "/images/stories/086-kane-boxing-day-hat-trick-2017.jpg"
+  alt: "Watercolour painting of Harry Kane looking back over his shoulder in Tottenham's white shirt with KANE and the number 10 on his back, a blurred crowd behind him"
+  creditUrl: "https://commons.wikimedia.org/wiki/File:Harry_Kane_(24685589756)_(cropped).jpg"
+  credit: "Painting after a photo by enviro warrior, CC BY-SA 2.0, via Wikimedia Commons. Image generated with AI."

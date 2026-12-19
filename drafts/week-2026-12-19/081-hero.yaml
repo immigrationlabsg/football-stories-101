@@ -1,0 +1,6 @@
+# Hero block for src/content/stories/081-*.mdx (art director, 19 Dec 2026). Painting: design/paintings/081.png (try 3), published as below.
+hero:
+  src: "/images/stories/081-cantona-chip-sunderland-1996.jpg"
+  alt: "Watercolour painting of Eric Cantona, bearded, in Manchester United's red Umbro Sharp shirt with the white collar turned up, a blurred red crowd under a grey sky behind him"
+  creditUrl: "https://commons.wikimedia.org/wiki/File:Eric_Cantona_Cannes_2009.jpg"
+  credit: "Painting after a photo by Georges Biard, CC BY-SA 3.0, via Wikimedia Commons. Image generated with AI."

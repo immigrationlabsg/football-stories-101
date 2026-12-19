@@ -1,0 +1,6 @@
+# Hero block for src/content/stories/084-*.mdx (art director, 19 Dec 2026). Painting: design/paintings/084.png (try 2), published as below.
+hero:
+  src: "/images/stories/084-lampard-164-games-in-a-row.jpg"
+  alt: "Watercolour painting of Frank Lampard walking with his head down in Chelsea's royal blue Samsung Mobile shirt and blue shorts on a sunlit pitch"
+  creditUrl: "https://commons.wikimedia.org/wiki/File:Just_Frank_Lampard.jpg"
+  credit: "Painting after a photo by Wonker, CC BY 2.0, via Wikimedia Commons. Image generated with AI."
