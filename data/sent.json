@@ -1714,6 +1714,31 @@
       "at": "2026-12-19T02:03:49.355Z",
       "detail": "thread 18118500563611066 (cards, Reel in reply, topic Football)",
       "story": "rivaldo-overhead-kick-valencia-2001"
+    },
+    {
+      "number": 63,
+      "network": "facebook",
+      "status": "posted",
+      "at": "2026-12-20T02:03:14.595Z",
+      "detail": "posted reel 1758446899345724 (music: cinematic-trailer)",
+      "story": "zlatan-rosengard-bicycle-kick",
+      "reel": "e9c984b25bafed82c1fbe5e12bc2252ddde6cccc"
+    },
+    {
+      "number": 63,
+      "network": "instagram",
+      "status": "posted",
+      "at": "2026-12-20T02:03:14.595Z",
+      "detail": "reel media 18366804607247707",
+      "story": "zlatan-rosengard-bicycle-kick"
+    },
+    {
+      "number": 63,
+      "network": "threads",
+      "status": "posted",
+      "at": "2026-12-20T02:03:14.595Z",
+      "detail": "thread 18063822620805196 (cards, Reel in reply, topic Football)",
+      "story": "zlatan-rosengard-bicycle-kick"
     }
   ]
 }
