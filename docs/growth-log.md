@@ -1738,3 +1738,209 @@ tally, 11-17 h, 070's rank (3rd of 4), "scored only by the checker" (final words
 the log and register correct; two lines in eval-review.md still old. Round 3 PASS. Not checked: TikTok and YouTube
 Studio (owner's login), the famous-name breakout tally, the independent-check status of 061-065 and 080 beyond the
 evaluator's report, Goal Craft, Number 9, HITC Sevens and FutyNoty's news split (a judgement), audio.
+
+## Weekly review, 21 Dec 2026 (week 14-20 Dec)
+
+Sources: `npm run scoreboard` (read 21 Dec ~04:45Z) over the snapshots to `data/metrics/2026-12-20.json` (read 20 Dec
+10:35Z); per-post figures by script from the snapshots, `data/sent.json` and 183 versions of `live.json` from the
+`origin/live-stats` reflog (newest read 21 Dec 04:40Z): `drafts/review-2026-12-21/numbers.md` and the scripts beside it.
+Reel lengths and checksums: the `reels` release and `public/images/derived` (ffprobe, sha1). No number was added by hand.
+
+**Snapshots.** No new gap: every day 14-20 Dec exists (missing overall: 30 Nov and 7 Dec, known). The 15 Dec file is
+a read of 14 Dec 21:58Z (05:58 SGT), and 16 Dec was read twice (00:56Z and 15:48Z; the second overwrote the first in the
+same file), so nothing was filed under a wrong date. The 21 Dec run had not landed at 04:45Z (runs land ~10:30Z).
+Effect: posts are scored at 58-64 h; 078 had reads at 43.9 h, 70.9 h (16 Dec 00:56Z, overwritten, in git b1607e6)
+and 85.8 h, and is scored from the file at 85.8 h. No catch-up was needed.
+
+**What posted.** Dailies 056 Cameroon v Argentina (14 Dec), 080 Eriksen (15), 059 Greaves v Kaká ("on this day", 16),
+then the countdown: 060 Parma (Day 1/10, 17 Dec), 061 France 98-00 (Day 2), 062 Rivaldo (Day 3), 063 Zlatan (Day 4,
+20 Dec); 089 Shearer (Day 5) posted 21 Dec. All on time on Facebook, Instagram and Threads, plus TikTok and YouTube.
+Every posted Reel's sha1 matches `sent.json`; all run 60.7-61.5 s. No extra posted: 913-915 passed their slots as
+drafts; 916-918 are drafts (all three failed their independent gate on 20 Dec).
+
+**Owner decisions recorded here, 18 and 19 Dec 2026.** No message from the owner in their own words is in the repo; these
+come from the week's brief and the commit messages. *18 Dec, the theme* (`drafts/week-2026-12-19/brief.md` line 7, "owner,
+18 Dec 2026: '21-27 Dec open for festive Premier League legends'"; commit c70e37e): 064 and 065 left the countdown (now 28
+and 29 Dec, no series) and 21-27 Dec opened for festive Premier League legends. *18-19 Dec, the stories* (commit 44733b6:
+"Owner's approved festive stories take 21-27 and 30 Dec as 089-096"; the story files' notes say "the owner had chosen
+eight other festive stories (18-19 Dec)"): days 5-10 (21-26 Dec) are 089 Shearer, 090 Van Nistelrooy, 091 Lampard, 092
+Owen, 093 Speed, 094 Kewell; then 095 Gerrard (27 Dec) and 096 Bale (30 Dec). 064 Super Depor is back on 28 Dec (its
+files were swapped with 088 Shearer v Gerrard in 44733b6). The weekly run's 081-088 were parked as drafts on 20 Dec.
+
+**Numbers (scored at 48 h).** This week = 056, 080, 059, 060, 061 (5 of 7; 062 at 32.6 h and 063 at 8.6 h too young).
+Last week now has all 7 scored, so its figures replace the 5-post ones printed on 14 Dec.
+
+| | Week 14-20 Dec (5 of 7) | Week 7-13 Dec (all 7) | Baseline (020-028) |
+|---|---|---|---|
+| Likes per post, mean / median | **2 / 1** | 1.29 / 1 | 7.78 / 1 |
+| Instagram shares per 1,000 reached | **0** | 0 | 11.54 (all 021) |
+| Instagram likes per 1,000 reached | 12.57 | 6.35 | 31.86 |
+| Facebook shares per 1,000 plays | 0 | 0 | 0 |
+| Threads reposts + shares per 1,000 views | 0 | 0 | 0 |
+| IG reach median / skip mean / watch mean | 109 / 52.1% / 10.6 s | 113 / 44.5% / 12.7 s | 118 / 45.5% / 16.9 s |
+| same, without 061 (broken row, below) | 108.5 / 40.2% / 13.0 s | | |
+
+- **061's Instagram row is broken**: reach 109 but views 2, skip 100%, watch 1.1 s, unchanged in three snapshots and in
+  live.json. Its skip and watch are left out of every reading below; its likes count. **056 and 059 got 6 and 8 views on
+  YouTube** (the other Reels since 5 Dec: 335-1,286 at 48 h); both are public, not age-limited, 61-62 s (yt-dlp, 21 Dec).
+  This is the third YouTube near-zero in three weeks (071, 3 Dec: 4 views at 48 h). One lead, not a cause: all three
+  near-zeros (and 043, 76 views) have " #shorts" appended to the title by `scripts/tiktok.ts`, but so do 070, 079 and 078
+  (1,181-1,342 views); 0 of the 10 Shorts since 30 Nov without it collapsed, 3 of the 10 with it did (too few to call).
+  Routes tried: yt-dlp (web and ios clients: public, embeddable, not age-limited, category Sports, 61-62 s); YouTube
+  oEmbed (titles read for all 20 Shorts since 30 Nov); `scripts/tiktok.ts` (every upload requests madeForKids false,
+  containsSyntheticMedia true and category 17 through Zernio, so none of these settings, being the same on every Short,
+  explains only three; the setting YouTube actually applied was not read: the Data API and Zernio keys are in GitHub
+  secrets only); the YouTube Data API `videos.list` needs a key that lives only in GitHub secrets (not run);
+  YouTube Studio and Meta Business Suite need the owner's login, and no Chrome tool is connected in this session. 061's
+  Instagram row: the same in three snapshots and live.json; its cause shows only in Meta Business Suite.
+- Read honestly: likes and IG likes per 1,000 reached are up on last week, from tiny numbers (0-5 likes a post; one like
+  moves the mean ~20%). **Shares: one in the week's 7 Reels on any network** (062 on TikTok); the last share before
+  it was 072 on Facebook (4 Dec); none on Meta this week. Instagram reach sat at 107-124 on every Reel again: none passed the first test batch.
+- Followers (Facebook, Instagram, Threads from the snapshots, the last point the 20 Dec 10:35Z read; YouTube and TikTok
+  from live.json, the last point 21 Dec 04:40Z): Facebook 3, 6, 9, 11, 12, 14 (16 Nov to 20 Dec; **4-week +10** on the
+  scoreboard's 22 Nov-20 Dec, +8 from 23 Nov; this week +2); Instagram 1, 1, 1, 1, 1, 4 (this week +3 against the 14 Dec
+  file, read 13 Dec 19:43Z; +2 against live.json's 2 on 14 Dec; the first Instagram growth since November); Threads 0;
+  YouTube 6, 16, 23, 24, 29, 31 (4-week +15, this week +2); TikTok 2 (0 this week). Growth slowed on YouTube.
+- By format (1-2 posts each, noise): regular 056, 080: 3 likes, 37.1% skip, 13.5 s; "on this day" 059: 1, 45.8%,
+  12.7 s; countdown 060 (061 left out): 2 likes, 40.6%, 12.1 s. Over 3 times the median likes: **056** (5 likes).
+
+| Story | IG reach / likes / shares / saves / skip / watch | FB plays / reactions / shares | Threads views / likes | TikTok views / likes / shares | YouTube views / likes |
+|---|---|---|---|---|---|
+| 056 Cameroon (63.8 h) | 124 / 4 / 0 / 0 / 36.6% / 13.8 s | 201 / 1 / 0 | 1 / 0 | 255 / 12 / 0 | 6 / 0 |
+| 080 Eriksen (59.4 h) | 109 / 0 / 0 / 0 / 37.6% / 13.2 s | 205 / 1 / 0 | 10 / 0 | 645 / 12 / 0 | 445 / 7 |
+| 059 Greaves v Kaká (58.9 h) | 108 / 0 / 0 / 0 / 45.8% / 12.7 s | 203 / 1 / 0 | 12 / 0 | 269 / 6 / 0 | 8 / 0 |
+| 060 Parma, Day 1 (58.4 h) | 107 / 2 / 0 / 0 / 40.6% / 12.1 s | 197 / 0 / 0 | 26 / 0 | 442 / 16 / 0 | 859 / 14 |
+| 061 France, Day 2 (58.6 h) | 109 / 1 / 0 / 0 / broken / broken | 118 / 0 / 0 | 36 / 0 | 157 / 11 / 0 | 666 / 9 |
+| 062 Rivaldo, Day 3 (32.6 h, young) | 115 / 1 / 0 / 1 / 47.8% / 13.7 s | 213 / 1 / 0 | 3 / 0 | 304 / 7 / **1** | 395 / 6 |
+| 063 Zlatan, Day 4 (8.6 h, young) | 116 / 1 / 0 / 0 / 36.2% / 10.1 s | 191 / 1 / 0 | 0 / 0 | 687 / 20 / 0 | 91 / 0 |
+
+TikTok and YouTube are lifetime counts at the 21 Dec 04:40Z read (ages 1-7 days), not 48 h scores.
+
+**Test 4 (countdown) so far: NOT ENOUGH DATA**, 2 of 10 scored. Likes per post 1.50 against the compare window's 1.60
+(-6%; the bar is +30%, i.e. above 2.08); shares 0 (bar: 3 from 2 posts). The compare window (075-059, 10 posts) is now
+complete. 062 scores from the 21 Dec file, 063 from 22 Dec, 089 from 23 Dec, 094 from 28 Dec: the decision is
+Wednesday 30 Dec. The scoreboard's countdown skip/watch (70.3% / 6.6 s) is 061's broken row; 060 alone: 40.6% / 12.1 s.
+
+**Our own work.**
+- Best: **056 Cameroon** (the Buffon-named-his-son hook; 5 likes, 124 reached, 36.6% skip): a surprising human link
+  between a famous name and an unknown one. **080 Eriksen** (news-tied retirement) held well (37.6% skip) and had the
+  most TikTok views of the scored week (645), but 0 likes on Instagram. **063 Zlatan** opened with the lowest early skip
+  (36.2%) and 687 TikTok views in 26 h; it is young.
+- Weakest: **059 Greaves v Kaká** (45.8% skip, 0 Instagram likes, 8 YouTube views): a two-name comparison whose hook is
+  one man's sale. 061 can't be judged on Instagram.
+- **Did the week change one thing only?** 14-16 Dec: no test (planned buffer). From 17 Dec: **yes**: the "Day N/10"
+  badge on the first frame (checked on the frames of 059, 060, 063 and 089) and the caption line, with comparisons
+  paused. Everything else held: ~61 s, the same open-loop, star-named hooks and split-verdict questions as since 2 Dec,
+  the same captions. Days 5-10 add a **topic confound** by the owner's choice (all Premier League at Christmas), so they
+  are read separately from days 1-4 (noted in the register).
+- Process: **test 4's counted list was registered late.** The owner's change of 18 Dec made the register's 060-069
+  wrong, and it stayed wrong until this review set the list on 21 Dec, four days into the test and after five of the ten
+  had posted (089 at 00:03Z). Days 5-10 still count: the one change (the Day N badge and caption line) was written before
+  the test began (9 Nov OK, 12 Dec register), the bar and dates are unchanged, and the stories were the owner's choice,
+  not picked by us after seeing results; but they were not pre-registered by number, and the result is read with that
+  caveat.
+- Process: **the Wednesday decision of 16 Dec was not recorded either** (no commit, log entry or register change): the
+  third missed Wednesday after 2 and 9 Dec. The share test's keep-or-drop is still open and the SHARE-TEST-2026-11
+  blocks are still in the skill (constant across test 4, so they don't blur it).
+
+**Reel-evaluator review (sixth).** Full report: `drafts/review-2026-12-21/eval-review.md`. `data/eval-log.json`: 3
+outcome fields made final (054, 078, 056); 7 rows added, flagged "no gate score before install" (080, 059, 060, 061
+final; 062, 063 provisional; 089 pending); the 10 stale 913-915 outcome fields now say the slots passed with the Reels
+still drafts. No earlier score changed; the 916-918 rows written by another session on 20 Dec are untouched.
+- **Gate log gap: open for the fourth week**, 39 Reels since 16 Nov installed with no gate row first, including all
+  eight festive Reels (089-096, installed 20 Dec on the owner's script approval of 19 Dec, with independent fact checks
+  but no gate 2 row and no gate 3). Where a brief asked for gating (916-918), it worked: all three failed and none went out.
+- **Gates against outcomes: still no signal.** Scores 12-14 against shares rho -0.01, IG reach -0.18, skip -0.17, TikTok
+  +0.12, YouTube +0.26 (n=18); watch +0.46 but it follows the calendar.
+- The voice check ("every word survives the music") fails on 24 of 24 Reels, so it can't separate name noise from a real
+  misread: 089's "Muley" for "Newly" was caught by ear and fixed (the posted file is fixed: faster-whisper, 21 Dec).
+- **Rubric proposals for the owner to confirm** (evaluators.md not changed): (a) confirm 4 with a new `verify` warning
+  for an installed Reel with no gate row, plus 7, 10, 13 and **new 17: the owner's script approval does not replace the
+  independent gate 2 row or the gate 3 score**; (b) confirm 8 (spoken-time length) and strengthen 15 (word check gets a
+  names list and re-runs on the exact installed file, sha1 logged); (c) confirm 16 with an outlier rule (leave out a
+  network figure whose insights are broken or more than 20 times below that network's weekly median); (d) drop 3 and 9
+  (every Reel of 7-20 Dec opened on a star name; 0 of 14 reached 200 on Instagram).
+
+**Benchmark, 21 Dec 2026** (public pages read logged out with yt-dlp on 21 Dec; titles and captions only, nothing
+watched or copied; their stories not checked). Full note: `drafts/review-2026-12-21/benchmark.md`.
+- **Sport Is History** (YouTube, https://www.youtube.com/channel/UCfXyU_CYwj9hRcwhBeKG9OA), 425 subscribers, history
+  Shorts of our length (median 59 s). 60 Shorts, 9 Jul-17 Dec: median 988.5 views, best 20,337 (an audience-pick
+  question, "Which strikers are you going for?", 21 comments; the next best 3,262).
+- **The Old Football Ground** (YouTube, https://www.youtube.com/channel/UCHT1zdMpM3B9KaDwff_v_pQ), 1,620 subscribers,
+  1970s nostalgia. 60 videos, 16 Oct-18 Dec: median 5,544.5, best 105,005; numbered titles median 6,878 against 3,702;
+  one Christmas nostalgia post 14 times its median, both Boxing Day posts below it.
+- **@footballnostalgia_92** (TikTok, https://www.tiktok.com/@footballnostalgia_92), ~1,521 followers (search summary),
+  share counts public. 40 posts, Jul 2025-Sep 2026: median 10,070 views and 25.5 shares, best 883,500 and 2,776; overall
+  0.29% of views shared. Re-read **@thefootballhistorian** (TikTok, 23 Nov benchmark): 40 posts, 7-20 Dec, median 2,367
+  views and 2 shares, 1,698 shares on 421,992 views; its Christmas post 17 times its median views but 22 shares (0.06%).
+- Also: LukePingu (YouTube, 109,000, a daily "Christmas Quiz", 17 of 20 above the earlier median, 1.54 times; a quiz
+  page), Fergie Time (336, median 511), Generation Football (49,900).
+- Takeaways, by strength (correlation; most of these audiences are far larger than ours): (1) **shares follow views**
+  (rank correlation +0.78 and +0.93) and bunch in a few posts (top three hold 87% and 58% of all shares); at 400-900
+  views per share, **zero shares at ~120 reached is what these pages' own rates predict**: our share problem is first a
+  reach problem; (2) the big share posts open on a named person plus one absurd or human slip; (3) festive series are
+  mixed (a quiz series up, history pages' Boxing Day posts down, one Christmas post far up on views but not shares); no
+  2026 "Day N" history countdown found to compare with; (4) audience-pick and "you remember" frames gave the two
+  biggest single-post jumps on the small YouTube pages (one post each).
+- Routes tried: yt-dlp on YouTube channel and video pages (worked); yt-dlp on TikTok profiles (worked after retries for
+  two pages, failed for one; no bot check worked around); TikTok oEmbed (no counts); one curl to read follower counts
+  (refused by a permission prompt, not retried; the count is from a search summary); web search for a 2026 history
+  countdown (nothing found); Instagram and Facebook not tried (login pages every earlier week).
+
+**The four asks.**
+1. A head of social would see that every Reel since 4 Dec stalls at ~105-125 reached on Instagram and that the outside
+   pages' rates predict zero shares at that reach; they'd stop treating shares as a hook problem and work on what gets
+   past the first batch (the countdown is that kind of test; let it finish cleanly), and fix the broken process first:
+   gate every Reel, record every Wednesday.
+2. Rawest material: the per-post rows. Retention is fine (056, 080: 37-38% skip, 13-14 s; 063 at
+   8.6 h: 36.2%, 10.1 s), yet reach does not move,
+   and TikTok/YouTube give the same Reels 150-860 views. Instagram's first batch is the bottleneck, not the story.
+3. Methods: score at a fixed age; leave broken rows out (061 IG, 056/059 YouTube) by a written rule (evaluator
+   proposal 16); split a test by confound (days 1-4 against 5-10); keep the gate in eval-log before install (proposals
+   4 and 17).
+4. Outside evidence: two TikTok pages with public shares show shares scale with views (rho +0.78, +0.93); the small
+   YouTube page's one breakout was an audience-pick question. Nothing outside shows a "Day N" countdown lifting history
+   posts; the evidence for test 4 stays one page's World Cup countdown.
+
+**What works (kept by a test): none yet.** Test 4 decides on 30 Dec; the share test's keep-or-drop is still waiting.
+
+**Next week's set-up (checked 21 Dec).**
+- **21-26 Dec: test 4 days 5-10.** `data/experiments.json` `test-4` checked and fixed: counted stories were the stale
+  range 060-069 (064/065 left the countdown on 18 Dec; 066-069 never existed); now the list 060, 061, 062, 063, 089, 090,
+  091, 092, 093, 094, read from the story files (series "Countdown to Boxing Day", seriesOrder 1-10, dated 17-26 Dec) and
+  `sent.json`; `storiesConfirmed` true; the correction and the days 5-10 topic confound are written in the entry. One
+  change, dates and bar unchanged. Every counted story now carries a feeling tag: 060 paradox, 061 outrage, 062-063 awe
+  (earlier), and today **089 paradox, 090 awe, 091 awe, 092 paradox, 093 paradox, 094 paradox** (added by the writer
+  agent, 093 changed from outrage to paradox by the master after the verifier noted 092 and 093 share the same "said A,
+  then the opposite" shape; metadata only, read by the scoreboard, never by the posting code). No opening tag is needed. Owner's OK: 9 Nov (countdown, in
+  this log); the 18 Dec theme (brief line 7, commit c70e37e); the 18-19 Dec story choice is recorded only in commit
+  44733b6 and the story-file notes. No owner message in their own words is in the repo.
+- **27 Dec: no test** (095 Gerrard, outside the window). **28 Dec-3 Jan: no registered test.** Tests 1-3 are postponed
+  with their dates waiting on the owner (proposal of 7 Dec: test 1 on 28 Dec-3 Jan); that register entry still carries
+  its old dates and stories, so it is not runnable until the owner gives dates and it is rewritten before the week starts.
+- `npm run verify`: 0 errors, 43 warnings. Those touching the review: 090-094 (counted days 6-10) "not scheduled on
+  Facebook yet" (expected: since 2 Dec the daily run posts Facebook on the day, as `sent.json` shows for 060-063 and
+  089); 090 and 093 sit on "on this day" days (expected: comparisons pause during the countdown); "stories run out on
+  2026-12-30" (drafting, not this review). No post, caption or schedule was changed by this review.
+- `docs/posting-format.md` "Test running now" still says "None (from 9 Nov)"; it changes only with the owner, so it is
+  flagged, not edited.
+
+**For the owner (needs a yes):** (a) the share-test keep-or-drop, three Wednesdays overdue (main measure missed: 0.41
+shares per 1,000 reached against 11.54); (b) the evaluator's proposals, above all 4 with the `verify` warning and the
+new 17 (owner approval doesn't replace the gate), plus 7, 8, 10, 13, 15 and 16, and dropping 3 and 9; (c) dates for
+tests 1-3 (test 1 could start 28 Dec if confirmed before then); (d) a look in Meta Business Suite at 061's Instagram
+insights and in YouTube Studio at 056 and 059 (6 and 8 views; a claim or restriction would show there).
+
+**Checked.** Growth-verifier, three rounds on 21 Dec. Round 1 reran `npm run scoreboard` and `npm run verify`, recomputed
+the week, last week, the baseline, every per-post row and the followers from the snapshots, `sent.json` and 184 versions
+of live.json (all matched), checked the snapshot runs (`gh run list`), downloaded the eight Reels from the `reels`
+release (sha1 = `sent.json`, 60.7-61.5 s; 090-094 61.0-61.4 s), looked at the first frames (Day 1/10 to Day 10/10 on
+060-063 and 089-094, none on 059), transcribed 089's fix, checked the counted list against the story files, the feeling
+lines, the eval-log diff against the evaluator's pre-edit copy, and spot-checked the benchmark with yt-dlp. It failed
+on 12 points: the register's stale rule text and status, the late registration not called a process miss, 078's read
+ages, "first share since 2 Dec" (072 had a Facebook share on 4 Dec), "since 3 Dec" (071 reached 161), 063's watch time,
+the follower dates and the scoreboard's +10, unlisted verify warnings, the YouTube near-zeros reported without
+"Routes tried" (and without 071), the 092/093 feeling tags, the 18 Dec record mixing theme and stories, and 31.84.
+Round 2: ten fixed, two wording points left (the owner's OK line; madeForKids). Round 3 PASS. Not checked: the
+YouTube settings actually applied, the 061 and 056/059 causes (owner's login), the owner's own 18-19 Dec words (none in
+the repo), the evaluator's rho values and gate-gap count, audio beyond 089, three secondary benchmark pages.

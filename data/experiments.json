@@ -133,15 +133,16 @@
       "id": "test-4",
       "kind": "test",
       "name": "Test 4: Countdown to Boxing Day",
-      "status": "planned",
+      "status": "running",
       "start": "2026-12-17",
       "end": "2026-12-26",
       "change": "'Day 1/10' to 'Day 10/10' countdown to Boxing Day on the 10 daily stories. Comparisons and the quiz pause for those 10 days. The one 10-day test (an exception to Monday-Sunday).",
       "counted": {
-        "stories": { "from": 60, "to": 69 },
-        "storiesConfirmed": false,
-        "storiesNote": "Corrected 12 Dec 2026 (weekly drafting run): 060-065 are dated 17-22 Dec with series \"Countdown to Boxing Day\", seriesOrder 1-6; 066-069 (23-26 Dec) are still to be written, so storiesConfirmed stays false until they exist. The caption line \"Day N/10 to Boxing Day.\" is added by scripts/lib/social.ts from the series; the Reel shows it on the first frame. [Superseded 14 Dec: the compare window is now the list in compare.previous; see setUpCheck.]",
-        "rule": "All 10 daily posts of 17-26 Dec: 060-065 (17-22 Dec, written) and 066-069 (23-26 Dec, to be written; confirm numbers and dates against the story files when built). Extras (900-999, the 20:00 series) do not count. History: the first numbers (059-068) and the compare window (049-058) assumed one story a day from 020 with no gaps; corrected on 12 Dec (counted) and 14 Dec (compare window)."
+        "stories": { "list": [60, 61, 62, 63, 89, 90, 91, 92, 93, 94] },
+        "storiesConfirmed": true,
+        "correction21Dec": "Corrected at the 21 Dec 2026 review (task 6a), from the story files and data/sent.json, after days 1-4 had posted: the owner moved 064 and 065 out of the countdown on 18 Dec (commit c70e37e; now 28 and 29 Dec, no series) and chose eight festive Premier League legend stories for 21-30 Dec (089-096; commits 44733b6, 6db4a1d, 15ec7bf, 8dbc047); the weekly run's 081-088 were parked as drafts on 20 Dec. The 10 counted daily posts of 17-26 Dec are therefore 060, 061, 062, 063 (posted 17-20 Dec, data/sent.json) and 089 (posted 21 Dec), 090, 091, 092, 093, 094 (dated 22-26 Dec), all series 'Countdown to Boxing Day', seriesOrder 1-10. 095 (27 Dec) and 096 (30 Dec) are outside the window. The bar, the dates and the one change (the 'Day N/10' series, comparisons paused) are unchanged. Confound, an owner choice of topic and not a second change by us: days 5-10 are all Premier League festive-period stories, days 1-4 European stories, so the review reports days 1-4 and 5-10 separately as well as together. The 060-069 range above this note's history assumed one story a day.",
+        "storiesNote": "[Superseded 21 Dec: see correction21Dec and rule.] Corrected 12 Dec 2026 (weekly drafting run): 060-065 are dated 17-22 Dec with series \"Countdown to Boxing Day\", seriesOrder 1-6; 066-069 (23-26 Dec) are still to be written, so storiesConfirmed stays false until they exist. The caption line \"Day N/10 to Boxing Day.\" is added by scripts/lib/social.ts from the series; the Reel shows it on the first frame. [Superseded 14 Dec: the compare window is now the list in compare.previous; see setUpCheck.]",
+        "rule": "All 10 daily posts of 17-26 Dec, series 'Countdown to Boxing Day', seriesOrder 1-10: 060 (17 Dec), 061 (18), 062 (19), 063 (20), 089 (21), 090 (22), 091 (23), 092 (24), 093 (25), 094 (26). Set at the 21 Dec review, four days into the test and after five of the ten had posted (see correction21Dec). Extras (900-999, the 20:00 series) do not count. History: the first numbers (059-068, then 060-069) and the compare window (049-058) assumed one story a day from 020 with no gaps; corrected on 12 Dec (counted), 14 Dec (compare window) and 21 Dec (counted, after the owner's 18-19 Dec festive change)."
       },
       "excludeStories": "900-999",
       "compare": { "previous": { "stories": { "list": [75, 76, 79, 52, 77, 54, 78, 56, 80, 59] }, "label": "the 10 days before (7-16 Dec: 075, 076, 079, 052, 077, 054, 078, 056, 080, 059)" } },

@@ -1,0 +1,2 @@
+Deprecated Feature: Support for Python version 3.9 has been deprecated. Please update to Python 3.10 or above
+WARNING: [tiktok:user] The extractor is attempting impersonation, but no impersonate target is available. If you encounter errors, then see  https://github.com/yt-dlp/yt-dlp#impersonation  for information on installing the required dependencies
