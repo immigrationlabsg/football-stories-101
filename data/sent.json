@@ -1739,6 +1739,31 @@
       "at": "2026-12-20T02:03:14.595Z",
       "detail": "thread 18063822620805196 (cards, Reel in reply, topic Football)",
       "story": "zlatan-rosengard-bicycle-kick"
+    },
+    {
+      "number": 89,
+      "network": "facebook",
+      "status": "posted",
+      "at": "2026-12-21T00:03:04.951Z",
+      "detail": "posted reel 1227643709935738 (music: cinematic-trailer)",
+      "story": "alan-shearer-the-boxing-day-knee",
+      "reel": "c124e1227ba70b7ed3c4070b35b3b43880ef0fe3"
+    },
+    {
+      "number": 89,
+      "network": "instagram",
+      "status": "posted",
+      "at": "2026-12-21T00:03:04.951Z",
+      "detail": "reel media 17999955252099913",
+      "story": "alan-shearer-the-boxing-day-knee"
+    },
+    {
+      "number": 89,
+      "network": "threads",
+      "status": "posted",
+      "at": "2026-12-21T00:03:04.951Z",
+      "detail": "thread 18120134267590144 (cards, Reel in reply, topic Football)",
+      "story": "alan-shearer-the-boxing-day-knee"
     }
   ]
 }
