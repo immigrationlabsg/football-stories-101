@@ -146,6 +146,13 @@ Assigned numbers are reserved. Status: drafted, scheduled, sent. Add new angles 
 | 135 | Clubs | Santos 1962: the Brazilian club that went to Lisbon and beat Benfica 5-2 with a Pelé hat-trick to win the Intercontinental Cup (Benfica's 1962 side touches 018: one line only) | reserved |
 | 136 | Eras | Argentina 2019–22: 36 matches unbeaten, one short of what was then the world record (Italy's 37), ended by Saudi Arabia on Argentina's first night at the World Cup | reserved |
 | 137 | Moments | Pretoria, 23 June 2010: Landon Donovan's goal in the first minute of stoppage time against Algeria, and the USA's group won on goals scored over England | reserved |
+| 138 | Players | Samuel Eto'o: sent to Inter in 2009 as part of Barcelona's deal for Zlatan Ibrahimović (Eto'o plus a fee), then a second treble in a row, one with each club (Barcelona 2009 and Guardiola not wanting him are told in 020: one line only; 2010 final one line only: 119; Zlatan only as the swap, 063) | reserved |
+| 139 | Clubs | Aston Villa 1982: the manager resigned in February after a boardroom row, the goalkeeper went off after about nine minutes of the final, and Villa were champions of Europe | reserved |
+| 140 | Eras | Capello's Milan 1991–94: 58 Serie A games unbeaten until Parma won at San Siro, then the 1993-94 title with 15 goals conceded in 34 games (after Sacchi, 008; Parma is 060; keep a week from 116, the 4-0 final) | reserved |
+| 141 | Moments | Munich, 28 May 1997: Lars Ricken, 20, came off the bench and chipped Peruzzi from long range within a minute to make it 3-1 in the Champions League final (timing varies by source: say "within a minute") | reserved |
+| 142 | Players | Sam Kerr: Australian rules until she was 12, then the Golden Boot in three leagues on three continents and Australia's scoring record, passing Tim Cahill (career only: no 2023-26 news or court case) | reserved |
+| 143 | Clubs | PSV 1988: through the quarter- and semi-finals on away goals after draws, then European champions on penalties when Van Breukelen saved the last kick | reserved |
+| 144 | Eras | Real Madrid 2016–18: Zidane, in his first job as a first-team head coach (after two seasons with Castilla, the reserves), won the Champions League three years running, then quit five days after the third (keep a week from 908, 096 Bale, 050, and the 9 Jan Zidane v Messi comparison) | reserved |
 
 ## Rules for new angles
 - **One legend per week (owner, 26 Oct 2026).** The same player is never featured in two pieces less than seven days
