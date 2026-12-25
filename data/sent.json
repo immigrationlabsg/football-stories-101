@@ -1839,6 +1839,31 @@
       "at": "2026-12-24T00:02:47.249Z",
       "detail": "thread 18084948698735787 (cards, Reel in reply, topic Football)",
       "story": "michael-owen-newcastle-five-goals-record-signing"
+    },
+    {
+      "number": 93,
+      "network": "facebook",
+      "status": "posted",
+      "at": "2026-12-25T00:02:34.593Z",
+      "detail": "posted reel 2260686251491133 (music: cinematic-trailer)",
+      "story": "gary-speed-the-man-newcastle-couldnt-replace",
+      "reel": "7c8a5529dee3e74bb28dbc24f114103520761ed2"
+    },
+    {
+      "number": 93,
+      "network": "instagram",
+      "status": "posted",
+      "at": "2026-12-25T00:02:34.593Z",
+      "detail": "reel media 18079905362751145",
+      "story": "gary-speed-the-man-newcastle-couldnt-replace"
+    },
+    {
+      "number": 93,
+      "network": "threads",
+      "status": "posted",
+      "at": "2026-12-25T00:02:34.593Z",
+      "detail": "thread 18125086912994259 (cards, Reel in reply, topic Football)",
+      "story": "gary-speed-the-man-newcastle-couldnt-replace"
     }
   ]
 }
