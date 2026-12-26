@@ -74,10 +74,10 @@ Assigned numbers are reserved. Status: drafted, scheduled, sent. Add new angles 
 | 065 | Eras | Manchester United's Class of 92: six youth-team players and a first team | scheduled (29 Dec; moved out of the countdown, owner 18 Dec) |
 | — | Moments | Berlin, 9 July 2006: Zidane's last match and the headbutt | used by extra 908 (15 Nov); do not draft |
 | — | Moments | Cristiano Ronaldo, Solna, 19 November 2013: the hat-trick after the Ballon d'Or deadline (the Ronaldo half of 057, redone without Pelé) | used by extra 911 (19 Nov); do not draft |
-| 066 | Players | Ronaldo (R9), the second career: Real Madrid, the Old Trafford hat-trick and Corinthians (follow-up of 001) | reserved |
-| 067 | Clubs | Galatasaray 2000: Hagi and the first European trophy for a Turkish club | reserved |
-| 068 | Eras | Van Gaal's Ajax 1994–95: an unbeaten league season and the Champions League, built on the club's own academy (follow-up of 004) | reserved |
-| 069 | Moments | Pasadena, 17 July 1994: Roberto Baggio's penalty | reserved |
+| 066 | Players | Ronaldo (R9), the second career: Real Madrid, the Old Trafford hat-trick and Corinthians (follow-up of 001) | scheduled (as 102, 5 Jan 2027) |
+| 067 | Clubs | Galatasaray 2000: Hagi and the first European trophy for a Turkish club | scheduled (as 098, 1 Jan 2027) |
+| 068 | Eras | Van Gaal's Ajax 1994–95: an unbeaten league season and the Champions League, built on the club's own academy (follow-up of 004) | scheduled (as 099, 2 Jan 2027) |
+| 069 | Moments | Pasadena, 17 July 1994: Roberto Baggio's penalty | scheduled (as 101, 4 Jan 2027) |
 | 070 | Players | Romário at Barcelona: the hat-trick in the 5–0 against Real Madrid, January 1994 | reserved |
 | 071 | Clubs | Monaco 2004: a Champions League final from a club in a city of 38,000 | reserved |
 | 072 | Eras | The USA women's team, 1991–99: two World Cups and 90,185 at the Rose Bowl | reserved |
@@ -105,6 +105,9 @@ Assigned numbers are reserved. Status: drafted, scheduled, sent. Add new angles 
 | 094 | Players | Harry Kewell / Leeds top of the league as 2000 began (owner, 18-19 Dec) | scheduled (26 Dec, countdown day 10) |
 | 095 | Players | Steven Gerrard / Two penalties, then goodbye (owner, 18-19 Dec) | scheduled (27 Dec) |
 | 096 | Players | Gareth Bale / Then came Christmas (owner, 18-19 Dec) | scheduled (30 Dec) |
+| — | Moments | On this day: Cruyff v Cristiano Ronaldo / A Ballon d'Or and a double on 31 December (weekly run 26 Dec) | scheduled (as 097, 31 Dec) |
+| — | Moments | On this day: Iniesta v Torres / Two comebacks on 3 January 2009, and the World Cup goal they shared (weekly run 26 Dec) | scheduled (as 100, 3 Jan 2027) |
+| — | Moments | On this day: Beckham v Henry / Two January loans, one date, and only one fairytale (weekly run 26 Dec) | scheduled (as 103, 6 Jan 2027) |
 | 097 | Moments | Belgrade, 20 June 1976: Panenka's chip, practised for chocolate and beer | reserved |
 | 098 | Players | Johan Cruyff and the 1978 World Cup: the reason he gave 30 years later (follow-up of 004) | reserved |
 | 099 | Clubs | Lyon's women: five European titles in a row and eight in all (follow-up of 024) | reserved |
@@ -124,7 +127,7 @@ Assigned numbers are reserved. Status: drafted, scheduled, sent. Add new angles 
 | 113 | Moments | Lyon, 3 June 1997: Roberto Carlos's free kick against France, and the physics paper that explained it | reserved |
 | 114 | Players | Gianluigi Buffon: the midfielder who became a goalkeeper because of Cameroon's Thomas N'Kono | reserved |
 | 115 | Clubs | Marseille 1993: European champions, then barred from defending the title | reserved |
-| 116 | Eras | Cruyff's Barcelona Dream Team, 1991–94: the first European Cup, then a 4–0 final defeat | reserved |
+| 116 | Eras | Cruyff's Barcelona Dream Team, 1991–94: the first European Cup, then a 4–0 final defeat (follow-up of 097: 097 tells only his 1974 Ballon d'Or as a player; keep a week from it) | reserved |
 | 117 | Moments | Gijón, 25 June 1982: West Germany 1–0 Austria, both went through and Algeria went home (never "fixed": collusion was never proven; same tournament as 112, keep a week apart) | reserved |
 | 118 | Players | Luís Figo at Camp Nou, 23 November 2002: the pig's head, the long stoppage and his old coach's blame (follow-up of 050; 7+ days from 050) | reserved |
 | 119 | Clubs | Inter, Madrid, 22 May 2010: the Italian treble winners started the final with no Italian | reserved |
