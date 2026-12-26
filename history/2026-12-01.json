@@ -1,0 +1,1000 @@
+{
+ "schema": 1,
+ "day": "2026-12-01",
+ "read_at": "2026-12-01T10:13:02.696Z",
+ "counts": {
+  "bbc": 79,
+  "guardian": 57,
+  "google-trends": 30,
+  "onthisday": 1,
+  "wikipedia": 127
+ },
+ "errors": [
+  "espn: answered but sent 0 items"
+ ],
+ "hooks": [
+  {
+   "type": "anniversary",
+   "score": 5.43,
+   "anniversary": {
+    "date": "12-01",
+    "year": 2009,
+    "title": "Lionel Messi wins his first Ballon d'Or",
+    "people": [
+     "Lionel Messi",
+     "Cristiano Ronaldo",
+     "Xavi"
+    ],
+    "clubs": [
+     "FC Barcelona"
+    ],
+    "countries": [
+     "Argentina"
+    ],
+    "angle": "Messi took 473 points to Ronaldo's 233, a record 240-point margin at the time.",
+    "round": false,
+    "sources": [
+     "https://en.wikipedia.org/wiki/2009_Ballon_d%27Or",
+     "https://www.uefa.com/uefachampionsleague/news/newsid=927070.html"
+    ],
+    "yearsAgo": 17,
+    "inDays": 0
+   },
+   "names": [
+    "Lionel Messi",
+    "Cristiano Ronaldo"
+   ],
+   "headline": "Today (12-01): 17 years since Lionel Messi wins his first Ballon d'Or. Angle: Messi took 473 points to Ronaldo's 233, a record 240-point margin at the time.",
+   "why": [
+    "GUARDIAN: Inter Miami failed to build effectively around Messi. Now their 2026 is over",
+    "GUARDIAN: Ange Postecoglou calls up Cristiano Ronaldo Jr to train with father’s Al-Nassr team",
+    "Wikipedia en: 16,467 reads of \"Cristiano Ronaldo\""
+   ],
+   "coveredIn": [
+    10,
+    13,
+    19,
+    20,
+    28,
+    29,
+    43,
+    900,
+    911
+   ]
+  },
+  {
+   "type": "anniversary",
+   "score": 5.3,
+   "anniversary": {
+    "date": "12-03",
+    "year": 2018,
+    "title": "Luka Modrić wins the Ballon d'Or, ending the Messi-Ronaldo run",
+    "people": [
+     "Luka Modrić",
+     "Lionel Messi",
+     "Cristiano Ronaldo"
+    ],
+    "clubs": [
+     "Real Madrid"
+    ],
+    "countries": [
+     "Croatia"
+    ],
+    "angle": "Messi finished only fifth, his first finish outside the top three since 2006, and Kaká in 2007 was the last winner before Modrić who was not Messi or Ronaldo.",
+    "round": false,
+    "sources": [
+     "https://en.wikipedia.org/wiki/2018_Ballon_d%27Or",
+     "https://www.theweek.in/news/sports/2018/12/04/luka-modric-wins-2018-ballon-d-or-ends-messi-ronaldo-reign.html"
+    ],
+    "yearsAgo": 8,
+    "inDays": 2
+   },
+   "names": [
+    "Luka Modrić",
+    "Lionel Messi",
+    "Cristiano Ronaldo",
+    "Real Madrid"
+   ],
+   "headline": "In 2 days (12-03): 8 years since Luka Modrić wins the Ballon d'Or, ending the Messi-Ronaldo run. Angle: Messi finished only fifth, his first finish outside the top three since 2006, and Kaká in 2007 was the last winner before Modrić who was not Messi or Ronaldo.",
+   "why": [
+    "GUARDIAN: Danny Kelly loved football and never forgot the absurdity of earning a living talking about it | Max Rushden",
+    "GUARDIAN: Inter Miami failed to build effectively around Messi. Now their 2026 is over",
+    "GUARDIAN: Ange Postecoglou calls up Cristiano Ronaldo Jr to train with father’s Al-Nassr team"
+   ],
+   "coveredIn": [
+    10,
+    13,
+    19,
+    20,
+    28,
+    29,
+    43,
+    900,
+    911
+   ]
+  },
+  {
+   "type": "new",
+   "score": 5.13,
+   "names": [
+    "Mauricio Pochettino"
+   ],
+   "why": [
+    "BBC: Pochettino's Man Utd in crisis after Brentford battering",
+    "GUARDIAN: Mauricio Pochettino warns Manchester United must halt ‘snowball’ of bad form",
+    "GUARDIAN: Manchester United need it to be their darkest hour on the pitch to avoid unthinkable | Jonathan Wilson",
+    "GUARDIAN: Timothy Weah: ‘I don’t want to beg to be back in the national team’"
+   ],
+   "headline": "Mauricio Pochettino is trending: pitch a lesser-known story about them, opened with today's news.",
+   "coveredIn": [
+    32
+   ]
+  },
+  {
+   "type": "anniversary",
+   "score": 4.05,
+   "anniversary": {
+    "date": "12-02",
+    "year": 2019,
+    "title": "Messi wins a record sixth Ballon d'Or",
+    "people": [
+     "Lionel Messi",
+     "Virgil van Dijk",
+     "Cristiano Ronaldo"
+    ],
+    "clubs": [
+     "FC Barcelona",
+     "Liverpool F.C."
+    ],
+    "countries": [
+     "Argentina",
+     "Netherlands"
+    ],
+    "angle": "Messi beat Virgil van Dijk by just 7 points (686 to 679), with Ronaldo third on 476.",
+    "round": false,
+    "sources": [
+     "https://en.wikipedia.org/wiki/2019_Ballon_d%27Or",
+     "https://www.thescore.com/uefa/news/1895668"
+    ],
+    "yearsAgo": 7,
+    "inDays": 1
+   },
+   "names": [
+    "Lionel Messi",
+    "Cristiano Ronaldo"
+   ],
+   "headline": "In 1 day (12-02): 7 years since Messi wins a record sixth Ballon d'Or. Angle: Messi beat Virgil van Dijk by just 7 points (686 to 679), with Ronaldo third on 476.",
+   "why": [
+    "GUARDIAN: Inter Miami failed to build effectively around Messi. Now their 2026 is over",
+    "GUARDIAN: Ange Postecoglou calls up Cristiano Ronaldo Jr to train with father’s Al-Nassr team",
+    "Wikipedia en: 16,467 reads of \"Cristiano Ronaldo\""
+   ],
+   "coveredIn": [
+    10,
+    13,
+    19,
+    20,
+    28,
+    29,
+    43,
+    900,
+    911
+   ]
+  },
+  {
+   "type": "bank",
+   "score": 3.25,
+   "story": {
+    "number": 51,
+    "title": "Ronaldinho / The night Real Madrid's fans stood up for a Barcelona player",
+    "date": "2026-12-09"
+   },
+   "names": [
+    "Ronaldinho",
+    "Diego Maradona",
+    "Lionel Messi",
+    "Manchester United",
+    "Real Madrid",
+    "Barcelona",
+    "Spain",
+    "Brazil"
+   ],
+   "headline": "Story 051 \"Ronaldinho / The night Real Madrid's fans stood up for a Barcelona player\" (due 2026-12-09) features Ronaldinho, Diego Maradona, Lionel Messi, trending now: move it up or open with today's news.",
+   "why": [
+    "GUARDIAN: Has a footballer had a longer career hiatus than Ronaldinho’s 11 year-gap? | The Knowledge",
+    "GUARDIAN: The story of how Pelé and Maradona went from friends to bitter rivals",
+    "GUARDIAN: Inter Miami failed to build effectively around Messi. Now their 2026 is over"
+   ]
+  },
+  {
+   "type": "anniversary",
+   "score": 2.44,
+   "anniversary": {
+    "date": "12-14",
+    "year": 1986,
+    "title": "River Plate beat Steaua Bucharest 1-0 to win the Intercontinental Cup",
+    "people": [
+     "Antonio Alzamendi",
+     "Norberto Alonso",
+     "Anghel Iordănescu"
+    ],
+    "clubs": [
+     "Club Atlético River Plate",
+     "FC Steaua București"
+    ],
+    "countries": [
+     "Argentina",
+     "Romania",
+     "Japan"
+    ],
+    "angle": "The Tokyo final kicked off at 4 a.m. Romanian time so it was not shown live in Romania, and Norberto Alonso retired after it, his last match as a player.",
+    "round": true,
+    "sources": [
+     "https://en.wikipedia.org/wiki/1986_Intercontinental_Cup",
+     "https://rsssf.org/tablest/toyota86.html"
+    ],
+    "yearsAgo": 40,
+    "inDays": 13
+   },
+   "names": [
+    "Japan"
+   ],
+   "headline": "In 13 days (12-14): 40 years since River Plate beat Steaua Bucharest 1-0 to win the Intercontinental Cup (round anniversary). Angle: The Tokyo final kicked off at 4 a.m. Romanian time so it was not shown live in Romania, and Norberto Alonso retired after it, his last match as a player.",
+   "why": []
+  },
+  {
+   "type": "new",
+   "score": 2.09,
+   "names": [
+    "Pierre-Emerick Aubameyang"
+   ],
+   "why": [
+    "Wikipedia en: 23,393 reads of \"Pierre-Emerick Aubameyang\"",
+    "Wikipedia es: 9,002 reads of \"Pierre-Emerick Aubameyang\""
+   ],
+   "headline": "Pierre-Emerick Aubameyang is trending: pitch a lesser-known story about them, opened with today's news."
+  },
+  {
+   "type": "new",
+   "score": 2.04,
+   "names": [
+    "Cristiano Ronaldo"
+   ],
+   "why": [
+    "GUARDIAN: Ange Postecoglou calls up Cristiano Ronaldo Jr to train with father’s Al-Nassr team",
+    "Wikipedia en: 16,467 reads of \"Cristiano Ronaldo\"",
+    "Wikipedia pt: 1,109 reads of \"Cristiano Ronaldo\""
+   ],
+   "headline": "Cristiano Ronaldo is trending: pitch a lesser-known story about them, opened with today's news.",
+   "coveredIn": [
+    10,
+    13,
+    29,
+    43,
+    900,
+    911
+   ]
+  },
+  {
+   "type": "new",
+   "score": 2,
+   "names": [
+    "Auburn Tigers football"
+   ],
+   "why": [
+    "BBC: Morocco and Senegal face off again at African football awards",
+    "Wikipedia en: 16,504 reads of \"Auburn Tigers football\""
+   ],
+   "headline": "Auburn Tigers football is trending: pitch a lesser-known story about them, opened with today's news."
+  },
+  {
+   "type": "anniversary",
+   "score": 1.68,
+   "anniversary": {
+    "date": "12-06",
+    "year": 2022,
+    "title": "Morocco beat Spain on penalties in the World Cup round of 16",
+    "people": [
+     "Yassine Bounou",
+     "Achraf Hakimi",
+     "Hakim Ziyech"
+    ],
+    "clubs": [],
+    "countries": [
+     "Morocco",
+     "Spain"
+    ],
+    "angle": "Spain scored none of their three shootout penalties (Morocco won 3-0), and Morocco's goalkeeper Yassine Bounou had made just one save in open play over 120 minutes.",
+    "round": false,
+    "sources": [
+     "https://en.wikipedia.org/wiki/2022_FIFA_World_Cup_knockout_stage",
+     "https://www.nbcsports.com/soccer/news/morocco-vs-spain-score-recap-analysis-video-highlights-yassine-bounou"
+    ],
+    "yearsAgo": 4,
+    "inDays": 5
+   },
+   "names": [
+    "Morocco",
+    "Spain"
+   ],
+   "headline": "In 5 days (12-06): 4 years since Morocco beat Spain on penalties in the World Cup round of 16. Angle: Spain scored none of their three shootout penalties (Morocco won 3-0), and Morocco's goalkeeper Yassine Bounou had made just one save in open play over 120 minutes.",
+   "why": []
+  },
+  {
+   "type": "bank",
+   "score": 1.61,
+   "story": {
+    "number": 49,
+    "title": "Son Heung-min v Scholes / Two runs on 7 December: one ended a record, one won the Puskás",
+    "date": "2026-12-07"
+   },
+   "names": [
+    "José Mourinho",
+    "Manchester United",
+    "Arsenal",
+    "Southampton",
+    "Barcelona",
+    "England"
+   ],
+   "headline": "Story 049 \"Son Heung-min v Scholes / Two runs on 7 December: one ended a record, one won the Puskás\" (due 2026-12-07) features José Mourinho, trending now: move it up or open with today's news.",
+   "why": [
+    "BBC: 'Best midfielder in the world' - where does Bellingham rank?"
+   ]
+  },
+  {
+   "type": "anniversary",
+   "score": 1.56,
+   "anniversary": {
+    "date": "12-08",
+    "year": 1985,
+    "title": "Juventus win the Intercontinental Cup on penalties vs Argentinos Juniors",
+    "people": [
+     "Michel Platini",
+     "Gaetano Scirea",
+     "Antonio Cabrini",
+     "Giovanni Trapattoni"
+    ],
+    "clubs": [
+     "Juventus F.C.",
+     "Argentinos Juniors"
+    ],
+    "countries": [
+     "Italy",
+     "Argentina"
+    ],
+    "angle": "The win made Juventus the first club to win every official continental competition plus the world title, and Platini scored the decisive penalty.",
+    "round": false,
+    "sources": [
+     "https://en.wikipedia.org/wiki/1985_Intercontinental_Cup",
+     "https://www.juventus.com/en/news/articles/8-december-1985-juve-s-first-intercontinental-cup-crown"
+    ],
+    "yearsAgo": 41,
+    "inDays": 7
+   },
+   "names": [
+    "Italy"
+   ],
+   "headline": "In 7 days (12-08): 41 years since Juventus win the Intercontinental Cup on penalties vs Argentinos Juniors. Angle: The win made Juventus the first club to win every official continental competition plus the world title, and Platini scored the decisive penalty.",
+   "why": []
+  },
+  {
+   "type": "new",
+   "score": 1.51,
+   "names": [
+    "Raphinha"
+   ],
+   "why": [
+    "BBC: Raphinha scores hat-trick in five-star Barcelona win",
+    "Wikipedia es: 4,788 reads of \"Raphinha\""
+   ],
+   "headline": "Raphinha is trending: pitch a lesser-known story about them, opened with today's news.",
+   "coveredIn": [
+    30
+   ]
+  },
+  {
+   "type": "new",
+   "score": 1.5,
+   "names": [
+    "Abel Ferreira"
+   ],
+   "why": [
+    "Wikipedia es: 9,113 reads of \"Abel Ferreira\"",
+    "Wikipedia pt: 5,157 reads of \"Abel Ferreira\""
+   ],
+   "headline": "Abel Ferreira is trending: pitch a lesser-known story about them, opened with today's news."
+  },
+  {
+   "type": "new",
+   "score": 1.49,
+   "names": [
+    "Neymar"
+   ],
+   "why": [
+    "BBC: Brazil legend Neymar passes 500 career goals",
+    "Wikipedia pt: 4,486 reads of \"Neymar\""
+   ],
+   "headline": "Neymar is trending: pitch a lesser-known story about them, opened with today's news."
+  },
+  {
+   "type": "new",
+   "score": 1.46,
+   "names": [
+    "Lamine Yamal"
+   ],
+   "why": [
+    "GUARDIAN: The 100 best male footballers in the world 2025",
+    "Wikipedia es: 4,187 reads of \"Lamine Yamal\""
+   ],
+   "headline": "Lamine Yamal is trending: pitch a lesser-known story about them, opened with today's news."
+  },
+  {
+   "type": "anniversary",
+   "score": 1.43,
+   "anniversary": {
+    "date": "12-13",
+    "year": 1981,
+    "title": "Flamengo beat Liverpool 3-0 in the Intercontinental Cup in Tokyo",
+    "people": [
+     "Zico",
+     "Bob Paisley",
+     "Bruce Grobbelaar"
+    ],
+    "clubs": [
+     "CR Flamengo",
+     "Liverpool F.C."
+    ],
+    "countries": [
+     "Brazil",
+     "England",
+     "Japan"
+    ],
+    "angle": "It was Liverpool's first Intercontinental Cup appearance: they had declined to play in 1977 and 1978.",
+    "round": false,
+    "sources": [
+     "https://en.wikipedia.org/wiki/1981_Intercontinental_Cup",
+     "https://rsssf.org/tablest/toyota81.html"
+    ],
+    "yearsAgo": 45,
+    "inDays": 12
+   },
+   "names": [
+    "Bob Paisley",
+    "Brazil",
+    "England",
+    "Japan"
+   ],
+   "headline": "In 12 days (12-13): 45 years since Flamengo beat Liverpool 3-0 in the Intercontinental Cup in Tokyo. Angle: It was Liverpool's first Intercontinental Cup appearance: they had declined to play in 1977 and 1978.",
+   "why": [
+    "Google Trends GB: \"kilmarnock\" (100+ searches) - St Mirren 1-4 Kilmarnock: Tyreece John-Jules scores twice as away side ease relegation fears with big win in Paisley"
+   ]
+  },
+  {
+   "type": "anniversary",
+   "score": 1.39,
+   "anniversary": {
+    "date": "12-09",
+    "year": 2012,
+    "title": "Messi scores his 86th goal of 2012, breaking Gerd Muller's calendar-year record",
+    "people": [
+     "Lionel Messi",
+     "Gerd Müller"
+    ],
+    "clubs": [
+     "FC Barcelona",
+     "Real Betis"
+    ],
+    "countries": [
+     "Argentina",
+     "Spain",
+     "Germany"
+    ],
+    "angle": "Muller's record of 85 goals (set in 1972) had stood for about 40 years; Messi, 25, passed it with a double at Real Betis, 74 goals for Barcelona and 12 for Argentina.",
+    "round": false,
+    "sources": [
+     "https://www.fcbarcelona.cat/ca/noticies/1147115/messi-breaks-mullers-record-of-goals-scored-in-a-calendar-year",
+     "https://www.aljazeera.com/sports/2012/12/10/majestic-messi-rewrites-the-record-books"
+    ],
+    "yearsAgo": 14,
+    "inDays": 8
+   },
+   "names": [
+    "Lionel Messi",
+    "Spain",
+    "Germany"
+   ],
+   "headline": "In 8 days (12-09): 14 years since Messi scores his 86th goal of 2012, breaking Gerd Muller's calendar-year record. Angle: Muller's record of 85 goals (set in 1972) had stood for about 40 years; Messi, 25, passed it with a double at Real Betis, 74 goals for Barcelona and 12 for Argentina.",
+   "why": [
+    "GUARDIAN: Inter Miami failed to build effectively around Messi. Now their 2026 is over"
+   ],
+   "coveredIn": [
+    10,
+    13,
+    19,
+    20,
+    28,
+    43,
+    911
+   ]
+  },
+  {
+   "type": "new",
+   "score": 1.36,
+   "names": [
+    "Ramón Sosa"
+   ],
+   "why": [
+    "Wikipedia es: 13,730 reads of \"Ramón Sosa\"",
+    "Wikipedia pt: 2,338 reads of \"Ramón Sosa\""
+   ],
+   "headline": "Ramón Sosa is trending: pitch a lesser-known story about them, opened with today's news."
+  },
+  {
+   "type": "bank",
+   "score": 1.3,
+   "story": {
+    "number": 48,
+    "title": "Diego Maradona / Four minutes against England",
+    "date": "2026-12-06"
+   },
+   "names": [
+    "Diego Maradona",
+    "England"
+   ],
+   "headline": "Story 048 \"Diego Maradona / Four minutes against England\" (due 2026-12-06) features Diego Maradona, trending now: move it up or open with today's news.",
+   "why": [
+    "GUARDIAN: The story of how Pelé and Maradona went from friends to bitter rivals"
+   ]
+  },
+  {
+   "type": "anniversary",
+   "score": 1.2,
+   "anniversary": {
+    "date": "12-10",
+    "year": 2022,
+    "title": "Morocco beat Portugal to become the first African World Cup semi-finalist",
+    "people": [
+     "Youssef En-Nesyri",
+     "Walid Cheddira",
+     "Cristiano Ronaldo"
+    ],
+    "clubs": [],
+    "countries": [
+     "Morocco",
+     "Portugal"
+    ],
+    "angle": "Morocco became the first African and Arab nation to reach a World Cup semi-final, winning 1-0 on a header from Youssef En-Nesyri just before half-time.",
+    "round": false,
+    "sources": [
+     "https://en.wikipedia.org/wiki/2022_FIFA_World_Cup_knockout_stage",
+     "https://www.thedailystar.net/sports/sports-special/fifa-world-cup-2022/news/morocco-beat-portugal-go-through-world-cup-semi-final-3192831"
+    ],
+    "yearsAgo": 4,
+    "inDays": 9
+   },
+   "names": [
+    "Cristiano Ronaldo",
+    "Morocco"
+   ],
+   "headline": "In 9 days (12-10): 4 years since Morocco beat Portugal to become the first African World Cup semi-finalist. Angle: Morocco became the first African and Arab nation to reach a World Cup semi-final, winning 1-0 on a header from Youssef En-Nesyri just before half-time.",
+   "why": [
+    "GUARDIAN: Ange Postecoglou calls up Cristiano Ronaldo Jr to train with father’s Al-Nassr team",
+    "Wikipedia en: 16,467 reads of \"Cristiano Ronaldo\"",
+    "Wikipedia pt: 1,109 reads of \"Cristiano Ronaldo\""
+   ],
+   "coveredIn": [
+    10,
+    13,
+    29,
+    43,
+    900,
+    911
+   ]
+  },
+  {
+   "type": "anniversary",
+   "score": 0.9,
+   "anniversary": {
+    "date": "12-15",
+    "year": 1995,
+    "title": "The Bosman ruling at the European Court of Justice",
+    "people": [
+     "Jean-Marc Bosman"
+    ],
+    "clubs": [
+     "RFC Liège"
+    ],
+    "countries": [
+     "Belgium",
+     "European Union"
+    ],
+    "angle": "Bosman's wages at Liege were cut by roughly 70-75% when he was frozen out, and he received about 312,000 pounds in compensation in 1998.",
+    "round": false,
+    "sources": [
+     "https://en.wikipedia.org/wiki/Bosman_ruling",
+     "https://www.skysports.com/football/news/11095/10100134/how-the-bosman-rule-changed-football-20-years-on"
+    ],
+    "yearsAgo": 31,
+    "inDays": 14
+   },
+   "names": [],
+   "headline": "In 14 days (12-15): 31 years since The Bosman ruling at the European Court of Justice. Angle: Bosman's wages at Liege were cut by roughly 70-75% when he was frozen out, and he received about 312,000 pounds in compensation in 1998.",
+   "why": []
+  }
+ ],
+ "heat": [
+  {
+   "name": "Manchester United",
+   "kind": "club",
+   "heat": 7.29,
+   "why": [
+    "BBC: Tactics, January spending and financial fears as Man Utd face relegation fight",
+    "BBC: Pochettino's Man Utd in crisis after Brentford battering",
+    "BBC: How 'clever' Damsgaard picked apart Man Utd",
+    "GUARDIAN: Mauricio Pochettino warns Manchester United must halt ‘snowball’ of bad form"
+   ]
+  },
+  {
+   "name": "Arsenal",
+   "kind": "club",
+   "heat": 7,
+   "why": [
+    "BBC: Arsenal and Man City play out controversy-filled draw",
+    "BBC: Man City contact Pro Ref over five incidents in Arsenal draw",
+    "BBC: 'Clear as day!' - pundits baffled by Gyokeres handball call",
+    "GUARDIAN: Arsenal, Manchester City and the absurd pursuit of referee conspiracies"
+   ]
+  },
+  {
+   "name": "Manchester City",
+   "kind": "club",
+   "heat": 6,
+   "why": [
+    "BBC: Man City's 115 charges and the growing concerns of their players",
+    "BBC: Man City contact Pro Ref over five incidents in Arsenal draw",
+    "BBC: Blatant handball? Foul? Hair pull? - Man City fury in Arsenal draw",
+    "GUARDIAN: VAR is not going to go away and it may have just done Manchester City a favour | Barney Ronay"
+   ]
+  },
+  {
+   "name": "Mauricio Pochettino",
+   "kind": "person",
+   "heat": 5.71,
+   "why": [
+    "BBC: Pochettino's Man Utd in crisis after Brentford battering",
+    "GUARDIAN: Mauricio Pochettino warns Manchester United must halt ‘snowball’ of bad form",
+    "GUARDIAN: Manchester United need it to be their darkest hour on the pitch to avoid unthinkable | Jonathan Wilson",
+    "GUARDIAN: Timothy Weah: ‘I don’t want to beg to be back in the national team’"
+   ]
+  },
+  {
+   "name": "Sunderland",
+   "kind": "club",
+   "heat": 4,
+   "why": [
+    "BBC: Palace & Sunderland eye Richarlison - Tuesday's gossip",
+    "BBC: Maddison stars in Spurs victory over 10-man Sunderland",
+    "BBC: Did 'brilliant' Maddison mean to score direct from corner?",
+    "GUARDIAN: Maddison scores direct from a corner as Tottenham win at 10-man Sunderland"
+   ]
+  },
+  {
+   "name": "Wales",
+   "kind": "country",
+   "heat": 4,
+   "why": [
+    "BBC: Can Wales shock Grainger in World Cup play-off?",
+    "BBC: Returning Grainger aims to prolong Wales' World Cup wait",
+    "BBC: Underdogs Wales aim to take down 'top dogs' Norway",
+    "GUARDIAN: The 2035 Women’s World Cup has huge potential for women and girls in UK"
+   ]
+  },
+  {
+   "name": "Scotland",
+   "kind": "country",
+   "heat": 4,
+   "why": [
+    "BBC: Cuthbert seeks golf with Murray & relishing Scotland's underdog status",
+    "BBC: Police charge Hearts fan over alleged hate crime at Celtic match",
+    "BBC: Podcast: Celtic's civil war and Swede dreams for Scotland",
+    "GUARDIAN: The 2035 Women’s World Cup has huge potential for women and girls in UK"
+   ]
+  },
+  {
+   "name": "Norway",
+   "kind": "country",
+   "heat": 3,
+   "why": [
+    "BBC: Can Wales shock Grainger in World Cup play-off?",
+    "BBC: Returning Grainger aims to prolong Wales' World Cup wait",
+    "BBC: Underdogs Wales aim to take down 'top dogs' Norway"
+   ]
+  },
+  {
+   "name": "Liverpool",
+   "kind": "club",
+   "heat": 3,
+   "why": [
+    "BBC: Everton hold Liverpool in entertaining Merseyside derby",
+    "BBC: Point not good enough for Liverpool - Iraola",
+    "GUARDIAN: Iraola frustrated by Liverpool’s lack of ‘sharpness’ in derby draw with Everton"
+   ]
+  },
+  {
+   "name": "Crystal Palace F.C.",
+   "kind": "club",
+   "heat": 3,
+   "why": [
+    "BBC: Hull hold off late Palace push for back-to-back wins",
+    "BBC: Crystal Palace need to strengthen in January - Frank",
+    "GUARDIAN: No drums, no tifo … no point? The impact of Palace’s missing Holmesdale Fanatics"
+   ]
+  },
+  {
+   "name": "Celtic",
+   "kind": "club",
+   "heat": 3,
+   "why": [
+    "BBC: Nicholson denies Desmond has 'undue influence' at Celtic",
+    "BBC: Watch highlights as Hearts beat Celtic in Scottish Premiership",
+    "BBC: Police charge Hearts fan over alleged hate crime at Celtic match"
+   ]
+  },
+  {
+   "name": "Real Madrid",
+   "kind": "club",
+   "heat": 3,
+   "why": [
+    "BBC: Raphinha scores hat-trick in five-star Barcelona win",
+    "BBC: 'Best midfielder in the world' - where does Bellingham rank?",
+    "GUARDIAN: Brilliant Bournemouth make it 11 wins in a row after Kluivert strikes at Fulham"
+   ]
+  },
+  {
+   "name": "Rangers F.C.",
+   "kind": "club",
+   "heat": 3,
+   "why": [
+    "BBC: Watch highlights as Hearts beat Celtic in Scottish Premiership",
+    "BBC: Rangers set new asking price for Cortes - gossip",
+    "BBC: Has Scotland got another three-team title race on its hands?"
+   ]
+  },
+  {
+   "name": "England",
+   "kind": "country",
+   "heat": 3,
+   "why": [
+    "GUARDIAN: A World Cup walkover? Five big questions before England’s playoff against Ukraine",
+    "GUARDIAN: The 2035 Women’s World Cup has huge potential for women and girls in UK",
+    "GUARDIAN: Peter Storey obituary"
+   ]
+  },
+  {
+   "name": "Pierre-Emerick Aubameyang",
+   "kind": "person",
+   "heat": 2.32,
+   "why": [
+    "Wikipedia en: 23,393 reads of \"Pierre-Emerick Aubameyang\"",
+    "Wikipedia es: 9,002 reads of \"Pierre-Emerick Aubameyang\""
+   ]
+  },
+  {
+   "name": "Cristiano Ronaldo",
+   "kind": "person",
+   "heat": 2.26,
+   "why": [
+    "GUARDIAN: Ange Postecoglou calls up Cristiano Ronaldo Jr to train with father’s Al-Nassr team",
+    "Wikipedia en: 16,467 reads of \"Cristiano Ronaldo\"",
+    "Wikipedia pt: 1,109 reads of \"Cristiano Ronaldo\""
+   ]
+  },
+  {
+   "name": "Auburn Tigers football",
+   "kind": "person",
+   "heat": 2.22,
+   "why": [
+    "BBC: Morocco and Senegal face off again at African football awards",
+    "Wikipedia en: 16,504 reads of \"Auburn Tigers football\""
+   ]
+  },
+  {
+   "name": "Chelsea",
+   "kind": "club",
+   "heat": 2,
+   "why": [
+    "BBC: Why Chelsea are backing Alonso despite another difficult run",
+    "BBC: Will 2024 version of Palmer ever re-emerge for Chelsea?"
+   ]
+  },
+  {
+   "name": "Barcelona",
+   "kind": "club",
+   "heat": 2,
+   "why": [
+    "BBC: Palace & Sunderland eye Richarlison - Tuesday's gossip",
+    "BBC: Raphinha scores hat-trick in five-star Barcelona win"
+   ]
+  },
+  {
+   "name": "Everton",
+   "kind": "club",
+   "heat": 2,
+   "why": [
+    "BBC: Everton hold Liverpool in entertaining Merseyside derby",
+    "GUARDIAN: Iraola frustrated by Liverpool’s lack of ‘sharpness’ in derby draw with Everton"
+   ]
+  },
+  {
+   "name": "Alavés",
+   "kind": "club",
+   "heat": 2,
+   "why": [
+    "BBC: Raphinha scores hat-trick in five-star Barcelona win",
+    "GUARDIAN: Brilliant Bournemouth make it 11 wins in a row after Kluivert strikes at Fulham"
+   ]
+  },
+  {
+   "name": "Fulham F.C.",
+   "kind": "club",
+   "heat": 2,
+   "why": [
+    "BBC: Rose delights in 'remarkable' Bournemouth winning run",
+    "GUARDIAN: Brilliant Bournemouth make it 11 wins in a row after Kluivert strikes at Fulham"
+   ]
+  },
+  {
+   "name": "Germany",
+   "kind": "country",
+   "heat": 2,
+   "why": [
+    "BBC: The Unpromotables: Germany's league champions who can't go up",
+    "GUARDIAN: ‘We are on the edge’: how Swedish league declined from summit of women’s game"
+   ]
+  },
+  {
+   "name": "Spain",
+   "kind": "country",
+   "heat": 2,
+   "why": [
+    "GUARDIAN: The making of Yassir Zabiri: how Racing Santander found La Liga’s latest sensation",
+    "GUARDIAN: Madness erupts as Sevilla deny Betis in wild end to Spain’s ‘derby of derbies’"
+   ]
+  },
+  {
+   "name": "Southampton",
+   "kind": "club",
+   "heat": 2,
+   "why": [
+    "GUARDIAN: Southampton win Spygate showdown and Cambridge savage Posh | Football Weekly – video",
+    "GUARDIAN: Southampton win Spygate showdown and Cambridge savage Posh: Football Weekly – podcast"
+   ]
+  },
+  {
+   "name": "Bob Paisley",
+   "kind": "person",
+   "heat": 2,
+   "why": [
+    "Google Trends GB: \"kilmarnock\" (100+ searches) - St Mirren 1-4 Kilmarnock: Tyreece John-Jules scores twice as away side ease relegation fears with big win in Paisley"
+   ]
+  },
+  {
+   "name": "Raphinha",
+   "kind": "person",
+   "heat": 1.68,
+   "why": [
+    "BBC: Raphinha scores hat-trick in five-star Barcelona win",
+    "Wikipedia es: 4,788 reads of \"Raphinha\""
+   ]
+  },
+  {
+   "name": "Abel Ferreira",
+   "kind": "person",
+   "heat": 1.67,
+   "why": [
+    "Wikipedia es: 9,113 reads of \"Abel Ferreira\"",
+    "Wikipedia pt: 5,157 reads of \"Abel Ferreira\""
+   ]
+  },
+  {
+   "name": "Neymar",
+   "kind": "person",
+   "heat": 1.65,
+   "why": [
+    "BBC: Brazil legend Neymar passes 500 career goals",
+    "Wikipedia pt: 4,486 reads of \"Neymar\""
+   ]
+  },
+  {
+   "name": "Lamine Yamal",
+   "kind": "person",
+   "heat": 1.62,
+   "why": [
+    "GUARDIAN: The 100 best male footballers in the world 2025",
+    "Wikipedia es: 4,187 reads of \"Lamine Yamal\""
+   ]
+  },
+  {
+   "name": "Iron Bowl",
+   "kind": "person",
+   "heat": 1.52,
+   "why": [
+    "Wikipedia en: 33,334 reads of \"Iron Bowl\""
+   ]
+  },
+  {
+   "name": "Ramón Sosa",
+   "kind": "person",
+   "heat": 1.51,
+   "why": [
+    "Wikipedia es: 13,730 reads of \"Ramón Sosa\"",
+    "Wikipedia pt: 2,338 reads of \"Ramón Sosa\""
+   ]
+  },
+  {
+   "name": "Mosquito Bowl",
+   "kind": "person",
+   "heat": 1.49,
+   "why": [
+    "Wikipedia en: 30,667 reads of \"Mosquito Bowl\""
+   ]
+  },
+  {
+   "name": "Michigan–Ohio State football rivalry",
+   "kind": "person",
+   "heat": 1.31,
+   "why": [
+    "Wikipedia en: 20,298 reads of \"Michigan–Ohio State football rivalry\""
+   ]
+  },
+  {
+   "name": "Quique Sánchez Flores",
+   "kind": "person",
+   "heat": 1.02,
+   "why": [
+    "Wikipedia es: 10,527 reads of \"Quique Sánchez Flores\""
+   ]
+  },
+  {
+   "name": "Alexander Barboza",
+   "kind": "person",
+   "heat": 1.02,
+   "why": [
+    "Wikipedia es: 8,300 reads of \"Alexander Barboza\"",
+    "Wikipedia pt: 1,262 reads of \"Alexander Barboza\""
+   ]
+  },
+  {
+   "name": "Xabi Alonso",
+   "kind": "person",
+   "heat": 1,
+   "why": [
+    "BBC: Why Chelsea are backing Alonso despite another difficult run"
+   ]
+  },
+  {
+   "name": "Poland",
+   "kind": "country",
+   "heat": 1,
+   "why": [
+    "BBC: Play or play-off? Conflicting priorities in Ward household"
+   ]
+  },
+  {
+   "name": "Republic of Ireland",
+   "kind": "country",
+   "heat": 1,
+   "why": [
+    "BBC: Play or play-off? Conflicting priorities in Ward household"
+   ]
+  },
+  {
+   "name": "Brazil",
+   "kind": "country",
+   "heat": 1,
+   "why": [
+    "BBC: Brazil legend Neymar passes 500 career goals"
+   ]
+  }
+ ]
+}

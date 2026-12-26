@@ -1,0 +1,1004 @@
+{
+ "schema": 1,
+ "day": "2026-12-16",
+ "read_at": "2026-12-15T16:07:02.310Z",
+ "counts": {
+  "bbc": 83,
+  "guardian": 58,
+  "google-trends": 30,
+  "wikipedia": 166
+ },
+ "errors": [
+  "espn: answered but sent 0 items"
+ ],
+ "hooks": [
+  {
+   "type": "anniversary",
+   "score": 7.3,
+   "anniversary": {
+    "date": "12-18",
+    "year": 2011,
+    "title": "Barcelona beat Santos 4-0 in the Club World Cup final",
+    "people": [
+     "Lionel Messi",
+     "Xavi",
+     "Cesc Fàbregas",
+     "Neymar",
+     "David Villa"
+    ],
+    "clubs": [
+     "FC Barcelona",
+     "Santos FC"
+    ],
+    "countries": [
+     "Spain",
+     "Brazil",
+     "Japan"
+    ],
+    "angle": "Neymar, then 19, was largely held quiet in the final, and Barcelona had lost striker David Villa to a fractured shin in the semi-final.",
+    "round": true,
+    "sources": [
+     "https://en.wikipedia.org/wiki/2011_FIFA_Club_World_Cup",
+     "https://www.aljazeera.com/amp/sports/2011/12/18/barca-on-top-of-the-world"
+    ],
+    "yearsAgo": 15,
+    "inDays": 2
+   },
+   "names": [
+    "Lionel Messi",
+    "Neymar",
+    "David Villa",
+    "Spain",
+    "Brazil"
+   ],
+   "headline": "In 2 days (12-18): 15 years since Barcelona beat Santos 4-0 in the Club World Cup final (round anniversary). Angle: Neymar, then 19, was largely held quiet in the final, and Barcelona had lost striker David Villa to a fractured shin in the semi-final.",
+   "why": [
+    "GUARDIAN: Lionel Messi becomes MLS’s first-ever three-time MVP, winning his third straight",
+    "GUARDIAN: Ryan Gauld: ‘It would be terrible to imagine Vancouver without an MLS team’",
+    "Wikipedia es: 2,388 reads of \"Lionel Messi\""
+   ],
+   "coveredIn": [
+    10,
+    13,
+    19,
+    20,
+    28,
+    43,
+    71,
+    906,
+    911
+   ]
+  },
+  {
+   "type": "anniversary",
+   "score": 6.61,
+   "anniversary": {
+    "date": "12-18",
+    "year": 2016,
+    "title": "Cristiano Ronaldo hat-trick wins Real Madrid the Club World Cup vs Kashima Antlers",
+    "people": [
+     "Cristiano Ronaldo",
+     "Karim Benzema",
+     "Gaku Shibasaki"
+    ],
+    "clubs": [
+     "Real Madrid CF",
+     "Kashima Antlers"
+    ],
+    "countries": [
+     "Spain",
+     "Japan"
+    ],
+    "angle": "Ronaldo was the first player to score a hat-trick in a Club World Cup final, and Kashima's Gaku Shibasaki scored twice to force extra time at 2-2.",
+    "round": true,
+    "sources": [
+     "https://en.wikipedia.org/wiki/2016_FIFA_Club_World_Cup",
+     "https://www.tntsports.co.uk/football/club-world-cup/2016/cristiano-ronaldo-hat-trick-seals-extra-time-win-for-real-madrid-against-kashima-antlers-in-final_sto5985981/story.shtml"
+    ],
+    "yearsAgo": 10,
+    "inDays": 2
+   },
+   "names": [
+    "Cristiano Ronaldo",
+    "Spain"
+   ],
+   "headline": "In 2 days (12-18): 10 years since Cristiano Ronaldo hat-trick wins Real Madrid the Club World Cup vs Kashima Antlers (round anniversary). Angle: Ronaldo was the first player to score a hat-trick in a Club World Cup final, and Kashima's Gaku Shibasaki scored twice to force extra time at 2-2.",
+   "why": [
+    "GUARDIAN: Ange Postecoglou locked in media battle but rediscovering his touch at Al-Nassr",
+    "Wikipedia en: 16,994 reads of \"Cristiano Ronaldo\"",
+    "Wikipedia es: 2,880 reads of \"Cristiano Ronaldo\""
+   ],
+   "coveredIn": [
+    10,
+    13,
+    24,
+    29,
+    34,
+    43,
+    52,
+    71,
+    900,
+    911
+   ]
+  },
+  {
+   "type": "anniversary",
+   "score": 5.34,
+   "anniversary": {
+    "date": "12-18",
+    "year": 2022,
+    "title": "Argentina beat France on penalties in the World Cup final",
+    "people": [
+     "Lionel Messi",
+     "Kylian Mbappé",
+     "Emiliano Martínez",
+     "Geoff Hurst"
+    ],
+    "clubs": [],
+    "countries": [
+     "Argentina",
+     "France",
+     "Qatar"
+    ],
+    "angle": "Mbappe became only the second man to score a hat-trick in a World Cup final, after Geoff Hurst in 1966, yet ended on the losing side.",
+    "round": false,
+    "sources": [
+     "https://en.wikipedia.org/wiki/2022_FIFA_World_Cup_final",
+     "https://www.cnbc.com/2022/12/18/argentina-beats-france-4-2-on-penalties-to-win-the-world-cup.html"
+    ],
+    "yearsAgo": 4,
+    "inDays": 2
+   },
+   "names": [
+    "Lionel Messi",
+    "Kylian Mbappé"
+   ],
+   "headline": "In 2 days (12-18): 4 years since Argentina beat France on penalties in the World Cup final. Angle: Mbappe became only the second man to score a hat-trick in a World Cup final, after Geoff Hurst in 1966, yet ended on the losing side.",
+   "why": [
+    "GUARDIAN: Lionel Messi becomes MLS’s first-ever three-time MVP, winning his third straight",
+    "GUARDIAN: Ryan Gauld: ‘It would be terrible to imagine Vancouver without an MLS team’",
+    "Wikipedia es: 2,388 reads of \"Lionel Messi\""
+   ],
+   "coveredIn": [
+    10,
+    13,
+    19,
+    20,
+    28,
+    34,
+    43,
+    71,
+    911
+   ]
+  },
+  {
+   "type": "anniversary",
+   "score": 5.11,
+   "anniversary": {
+    "date": "12-19",
+    "year": 2009,
+    "title": "Barcelona win a record sixth trophy of the year at the Club World Cup",
+    "people": [
+     "Lionel Messi",
+     "Pedro (footballer, born 1987)",
+     "Pep Guardiola"
+    ],
+    "clubs": [
+     "FC Barcelona",
+     "Estudiantes de La Plata"
+    ],
+    "countries": [
+     "Spain",
+     "Argentina",
+     "United Arab Emirates"
+    ],
+    "angle": "Barcelona were still losing until Pedro equalised about a minute from the end of normal time; Messi's 110th-minute winner gave them six trophies in one calendar year, beating Liverpool's five in 2001.",
+    "round": false,
+    "sources": [
+     "https://en.wikipedia.org/wiki/2009_FIFA_Club_World_Cup",
+     "https://www.uefa.com/news-media/news/01e0-0e739798900a-e1e6996d2c7f-1000--dominant-barca-claim-world-crown"
+    ],
+    "yearsAgo": 17,
+    "inDays": 3
+   },
+   "names": [
+    "Lionel Messi",
+    "Pep Guardiola",
+    "Spain"
+   ],
+   "headline": "In 3 days (12-19): 17 years since Barcelona win a record sixth trophy of the year at the Club World Cup. Angle: Barcelona were still losing until Pedro equalised about a minute from the end of normal time; Messi's 110th-minute winner gave them six trophies in one calendar year, beating Liverpool's five in 2001.",
+   "why": [
+    "GUARDIAN: Lionel Messi becomes MLS’s first-ever three-time MVP, winning his third straight",
+    "GUARDIAN: Ryan Gauld: ‘It would be terrible to imagine Vancouver without an MLS team’",
+    "Wikipedia es: 2,388 reads of \"Lionel Messi\""
+   ],
+   "coveredIn": [
+    10,
+    13,
+    19,
+    20,
+    28,
+    43,
+    71,
+    911
+   ]
+  },
+  {
+   "type": "anniversary",
+   "score": 4.31,
+   "anniversary": {
+    "date": "12-17",
+    "year": 2006,
+    "title": "Internacional beat Barcelona 1-0 in the Club World Cup final",
+    "people": [
+     "Adriano Gabiru",
+     "Deco",
+     "Ronaldinho"
+    ],
+    "clubs": [
+     "Sport Club Internacional",
+     "FC Barcelona"
+    ],
+    "countries": [
+     "Brazil",
+     "Spain",
+     "Japan"
+    ],
+    "angle": "Substitute Adriano Gabiru scored the 82nd-minute winner, and Barcelona's Deco won the tournament's Golden Ball despite losing the final.",
+    "round": true,
+    "sources": [
+     "https://en.wikipedia.org/wiki/2006_FIFA_Club_World_Cup",
+     "https://espndeportes.espn.com/futbol/reporte/_/juegoId/211916"
+    ],
+    "yearsAgo": 20,
+    "inDays": 1
+   },
+   "names": [
+    "Brazil",
+    "Spain"
+   ],
+   "headline": "In 1 day (12-17): 20 years since Internacional beat Barcelona 1-0 in the Club World Cup final (round anniversary). Angle: Substitute Adriano Gabiru scored the 82nd-minute winner, and Barcelona's Deco won the tournament's Golden Ball despite losing the final.",
+   "why": [],
+   "coveredIn": [
+    31,
+    40
+   ]
+  },
+  {
+   "type": "new",
+   "score": 3.6,
+   "names": [
+    "Harry Kane"
+   ],
+   "why": [
+    "BBC: Kane is crowned BBC's Sports Personality of the Year",
+    "BBC: Kane wins inaugural Men's Footballer of the Year award",
+    "BBC: 73 goals from dropping deep - we ask Kane to break down how he did it",
+    "GUARDIAN: Harry Kane reveals twin 2027 targets to improve on memorable personal year"
+   ],
+   "headline": "Harry Kane is trending: pitch a lesser-known story about them, opened with today's news.",
+   "coveredIn": [
+    32,
+    59
+   ]
+  },
+  {
+   "type": "new",
+   "score": 3.12,
+   "names": [
+    "Willie Johnston"
+   ],
+   "why": [
+    "BBC: Rangers great Johnston, hero of Cup Winners' Cup final, dies aged 79",
+    "BBC: 'A force of nature' - Rangers & Scotland winger Johnston dies",
+    "Wikipedia en: 29,155 reads of \"Willie Johnston\""
+   ],
+   "headline": "Willie Johnston is trending: pitch a lesser-known story about them, opened with today's news."
+  },
+  {
+   "type": "anniversary",
+   "score": 3,
+   "anniversary": {
+    "date": "12-21",
+    "year": 2008,
+    "title": "Manchester United win the Club World Cup with ten men",
+    "people": [
+     "Wayne Rooney",
+     "Nemanja Vidić",
+     "Alex Ferguson"
+    ],
+    "clubs": [
+     "Manchester United F.C.",
+     "LDU Quito"
+    ],
+    "countries": [
+     "England",
+     "Ecuador",
+     "Japan"
+    ],
+    "angle": "Nemanja Vidic was sent off soon after half-time, and Wayne Rooney scored the 73rd-minute winner against LDU Quito.",
+    "round": false,
+    "sources": [
+     "https://en.wikipedia.org/wiki/2008_FIFA_Club_World_Cup",
+     "https://tntsports.co.uk/football/international/2007-2008/man-utd-win-world-cup_sto1790269/story.shtml"
+    ],
+    "yearsAgo": 18,
+    "inDays": 5
+   },
+   "names": [
+    "Wayne Rooney",
+    "England"
+   ],
+   "headline": "In 5 days (12-21): 18 years since Manchester United win the Club World Cup with ten men. Angle: Nemanja Vidic was sent off soon after half-time, and Wayne Rooney scored the 73rd-minute winner against LDU Quito.",
+   "why": [
+    "BBC: 'Liability' Fernandes among those who should not be at Man Utd - Rooney",
+    "BBC: 'They're in a relegation fight' - Rooney's warning to Man Utd"
+   ],
+   "coveredIn": [
+    22,
+    41,
+    52,
+    72
+   ]
+  },
+  {
+   "type": "new",
+   "score": 2.98,
+   "names": [
+    "Oli McBurnie"
+   ],
+   "why": [
+    "BBC: Hull punish Spurs' early errors to extend unbeaten run",
+    "BBC: Why McBurnie got yellow card for mask celebration - and Crooks didn't",
+    "Wikipedia en: 20,250 reads of \"Oli McBurnie\""
+   ],
+   "headline": "Oli McBurnie is trending: pitch a lesser-known story about them, opened with today's news.",
+   "coveredIn": [
+    70
+   ]
+  },
+  {
+   "type": "new",
+   "score": 2.7,
+   "names": [
+    "David Villa"
+   ],
+   "why": [
+    "BBC: 'Inconsistent but electric' - why future looks bright for Emery's new Villa",
+    "BBC: Jackson hits hat-trick as Aston Villa demolish Coventry",
+    "GUARDIAN: PSG ease to victory against Paris FC in a derby that does not yet really matter"
+   ],
+   "headline": "David Villa is trending: pitch a lesser-known story about them, opened with today's news."
+  },
+  {
+   "type": "new",
+   "score": 2.63,
+   "names": [
+    "Joel Huiqui"
+   ],
+   "why": [
+    "Wikipedia en: 14,325 reads of \"Joel Huiqui\"",
+    "Wikipedia es: 58,829 reads of \"Joel Huiqui\""
+   ],
+   "headline": "Joel Huiqui is trending: pitch a lesser-known story about them, opened with today's news."
+  },
+  {
+   "type": "new",
+   "score": 2.44,
+   "names": [
+    "Cristiano Ronaldo"
+   ],
+   "why": [
+    "GUARDIAN: Ange Postecoglou locked in media battle but rediscovering his touch at Al-Nassr",
+    "Wikipedia en: 16,994 reads of \"Cristiano Ronaldo\"",
+    "Wikipedia es: 2,880 reads of \"Cristiano Ronaldo\"",
+    "Wikipedia pt: 1,045 reads of \"Cristiano Ronaldo\""
+   ],
+   "headline": "Cristiano Ronaldo is trending: pitch a lesser-known story about them, opened with today's news.",
+   "coveredIn": [
+    10,
+    13,
+    29,
+    43,
+    71,
+    900,
+    911
+   ]
+  },
+  {
+   "type": "new",
+   "score": 2.17,
+   "names": [
+    "Harry McKirdy"
+   ],
+   "why": [
+    "GUARDIAN: David Squires on … a football journeyman serving up a Christmas classic",
+    "Wikipedia en: 25,859 reads of \"Harry McKirdy\""
+   ],
+   "headline": "Harry McKirdy is trending: pitch a lesser-known story about them, opened with today's news."
+  },
+  {
+   "type": "new",
+   "score": 2.14,
+   "names": [
+    "Lionel Messi"
+   ],
+   "why": [
+    "GUARDIAN: Lionel Messi becomes MLS’s first-ever three-time MVP, winning his third straight",
+    "GUARDIAN: Ryan Gauld: ‘It would be terrible to imagine Vancouver without an MLS team’",
+    "Wikipedia es: 2,388 reads of \"Lionel Messi\""
+   ],
+   "headline": "Lionel Messi is trending: pitch a lesser-known story about them, opened with today's news.",
+   "coveredIn": [
+    10,
+    13,
+    19,
+    20,
+    28,
+    43,
+    71,
+    911
+   ]
+  },
+  {
+   "type": "new",
+   "score": 2.13,
+   "names": [
+    "Jamie O'Hara (footballer)"
+   ],
+   "why": [
+    "BBC: Why McBurnie got yellow card for mask celebration - and Crooks didn't",
+    "Wikipedia en: 23,533 reads of \"Jamie O'Hara (footballer)\""
+   ],
+   "headline": "Jamie O'Hara (footballer) is trending: pitch a lesser-known story about them, opened with today's news."
+  },
+  {
+   "type": "new",
+   "score": 2.1,
+   "names": [
+    "Raphinha"
+   ],
+   "why": [
+    "GUARDIAN: European football: López and Jesus star as Barcelona hit Málaga for six",
+    "GUARDIAN: Champions League review: Mbappé magic, Turkish theatrics and Bayern’s catastrophe",
+    "Wikipedia es: 2,157 reads of \"Raphinha\""
+   ],
+   "headline": "Raphinha is trending: pitch a lesser-known story about them, opened with today's news.",
+   "coveredIn": [
+    30
+   ]
+  },
+  {
+   "type": "new",
+   "score": 1.8,
+   "names": [
+    "Wayne Rooney"
+   ],
+   "why": [
+    "BBC: 'Liability' Fernandes among those who should not be at Man Utd - Rooney",
+    "BBC: 'They're in a relegation fight' - Rooney's warning to Man Utd"
+   ],
+   "headline": "Wayne Rooney is trending: pitch a lesser-known story about them, opened with today's news.",
+   "coveredIn": [
+    22,
+    52
+   ]
+  },
+  {
+   "type": "new",
+   "score": 1.8,
+   "names": [
+    "Mauricio Pochettino"
+   ],
+   "why": [
+    "BBC: Pochettino 'not surprised' by Man Utd issues after defeat at Palace",
+    "GUARDIAN: Pochettino insists Manchester United ‘cannot give up’ and have quality to stay up"
+   ],
+   "headline": "Mauricio Pochettino is trending: pitch a lesser-known story about them, opened with today's news.",
+   "coveredIn": [
+    32
+   ]
+  },
+  {
+   "type": "anniversary",
+   "score": 1.22,
+   "anniversary": {
+    "date": "12-25",
+    "year": 1914,
+    "title": "The Christmas Truce football on the Western Front",
+    "people": [],
+    "clubs": [],
+    "countries": [
+     "England",
+     "Germany",
+     "Scotland",
+     "Belgium"
+    ],
+    "angle": "The photo most often shown as the 1914 truce match was actually taken near Thessaloniki, Greece, in 1915, and the most detailed match account (Germans beat Scots 3-2) comes from a German regiment's own history.",
+    "round": false,
+    "sources": [
+     "https://en.wikipedia.org/wiki/Christmas_truce",
+     "https://mikedashhistory.com/2011/12/24/the-christmas-truce/"
+    ],
+    "yearsAgo": 112,
+    "inDays": 9
+   },
+   "names": [
+    "England",
+    "Germany",
+    "Scotland"
+   ],
+   "headline": "In 9 days (12-25): 112 years since The Christmas Truce football on the Western Front. Angle: The photo most often shown as the 1914 truce match was actually taken near Thessaloniki, Greece, in 1915, and the most detailed match account (Germans beat Scots 3-2) comes from a German regiment's own history.",
+   "why": []
+  },
+  {
+   "type": "new",
+   "score": 1.19,
+   "names": [
+    "Kylian Mbappé"
+   ],
+   "why": [
+    "GUARDIAN: Champions League review: Mbappé magic, Turkish theatrics and Bayern’s catastrophe",
+    "Wikipedia es: 2,095 reads of \"Kylian Mbappé\""
+   ],
+   "headline": "Kylian Mbappé is trending: pitch a lesser-known story about them, opened with today's news.",
+   "coveredIn": [
+    34
+   ]
+  },
+  {
+   "type": "anniversary",
+   "score": 1.08,
+   "anniversary": {
+    "date": "12-26",
+    "year": 1963,
+    "title": "66 goals in ten First Division matches on Boxing Day",
+    "people": [
+     "Graham Leggat",
+     "George Best"
+    ],
+    "clubs": [
+     "Fulham F.C.",
+     "Ipswich Town F.C.",
+     "Burnley F.C.",
+     "Manchester United F.C."
+    ],
+    "countries": [
+     "England"
+    ],
+    "angle": "Fulham beat Ipswich 10-1 (Graham Leggat scored four), and two days later Manchester United beat Burnley 5-1 in the return, avenging a 6-1 Boxing Day defeat, with George Best scoring his first United goal.",
+    "round": false,
+    "sources": [
+     "https://en.wikipedia.org/wiki/1963%E2%80%9364_Football_League_First_Division",
+     "https://www.irishtimes.com/sport/soccer/english-soccer/gung-ho-attacking-all-the-rage-when-old-top-flight-produced-a-festive-feast-1.1636924"
+    ],
+    "yearsAgo": 63,
+    "inDays": 10
+   },
+   "names": [
+    "England"
+   ],
+   "headline": "In 10 days (12-26): 63 years since 66 goals in ten First Division matches on Boxing Day. Angle: Fulham beat Ipswich 10-1 (Graham Leggat scored four), and two days later Manchester United beat Burnley 5-1 in the return, avenging a 6-1 Boxing Day defeat, with George Best scoring his first United goal.",
+   "why": [],
+   "coveredIn": [
+    37
+   ]
+  },
+  {
+   "type": "anniversary",
+   "score": 1.04,
+   "anniversary": {
+    "date": "12-29",
+    "year": 2022,
+    "title": "Pele dies aged 82",
+    "people": [
+     "Pelé"
+    ],
+    "clubs": [
+     "Santos FC"
+    ],
+    "countries": [
+     "Brazil"
+    ],
+    "angle": "Pele died at Sao Paulo's Albert Einstein hospital at 3:27pm local time; he is the only player to win three World Cups and Brazil's all-time top scorer with 77 goals in 92 games.",
+    "round": false,
+    "sources": [
+     "https://en.wikipedia.org/wiki/Pel%C3%A9",
+     "https://www.aljazeera.com/amp/news/2022/12/29/brazilian-football-legend-pele-dies-aged-82"
+    ],
+    "yearsAgo": 4,
+    "inDays": 13
+   },
+   "names": [
+    "Brazil"
+   ],
+   "headline": "In 13 days (12-29): 4 years since Pele dies aged 82. Angle: Pele died at Sao Paulo's Albert Einstein hospital at 3:27pm local time; he is the only player to win three World Cups and Brazil's all-time top scorer with 77 goals in 92 games.",
+   "why": [],
+   "coveredIn": [
+    6
+   ]
+  }
+ ],
+ "heat": [
+  {
+   "name": "Manchester United",
+   "kind": "club",
+   "heat": 7.27,
+   "why": [
+    "BBC: 'Liability' Fernandes among those who should not be at Man Utd - Rooney",
+    "BBC: PSG rival Arsenal for Nusa - Tuesday's gossip",
+    "BBC: 'They're in a relegation fight' - Rooney's warning to Man Utd",
+    "GUARDIAN: Pochettino insists Manchester United ‘cannot give up’ and have quality to stay up"
+   ]
+  },
+  {
+   "name": "Arsenal",
+   "kind": "club",
+   "heat": 6,
+   "why": [
+    "BBC: Hull's winning streak is longest in Premier League - and sums up its unpredictability",
+    "BBC: Cushing leading candidate to become Arsenal head coach",
+    "BBC: PSG rival Arsenal for Nusa - Tuesday's gossip",
+    "GUARDIAN: Charlie Nicholas: ‘I knew my days were numbered when George Graham got the Arsenal job’"
+   ]
+  },
+  {
+   "name": "Manchester City",
+   "kind": "club",
+   "heat": 6,
+   "why": [
+    "BBC: Bradford expect 'world class' Man City opposition",
+    "BBC: Man City lawyer Pannick 'confident' as appeal begins",
+    "BBC: Drama, chaos and uncertainty - a game to sum up Man City's season",
+    "GUARDIAN: VAR adds plenty of drama but is it worth the cost? Perhaps not | Jonathan Wilson"
+   ]
+  },
+  {
+   "name": "England",
+   "kind": "country",
+   "heat": 5,
+   "why": [
+    "BBC: Hull's winning streak is longest in Premier League - and sums up its unpredictability",
+    "BBC: 'A lot of confusion' - why isn't Earps starting for London City?",
+    "BBC: Kane is crowned BBC's Sports Personality of the Year",
+    "GUARDIAN: Harry Kane reveals twin 2027 targets to improve on memorable personal year"
+   ]
+  },
+  {
+   "name": "Crystal Palace",
+   "kind": "club",
+   "heat": 5,
+   "why": [
+    "BBC: Pochettino 'not surprised' by Man Utd issues after defeat at Palace",
+    "BBC: Man Utd stay in relegation zone after defeat by bottom side Palace",
+    "BBC: You can't beat winning feeling - Palace boss Frank",
+    "GUARDIAN: Thomas Frank bemoans ‘horrendous’ two-legged Carabao Cup semi-finals"
+   ]
+  },
+  {
+   "name": "Liverpool",
+   "kind": "club",
+   "heat": 5,
+   "why": [
+    "BBC: The Irishman thriving in Norway after leaving Liverpool",
+    "BBC: Olsson scores four in 16 minutes as Liverpool beat Birmingham",
+    "GUARDIAN: Ekitiké’s Liverpool return delayed as Iraola rules out January stopgap signing",
+    "GUARDIAN: WSL talking points: Olsson makes history and Earps watches thrashing from bench"
+   ]
+  },
+  {
+   "name": "Brazil",
+   "kind": "country",
+   "heat": 4.08,
+   "why": [
+    "BBC: The English coaches set to battle the Lionesses in Brazil",
+    "GUARDIAN: Premier League: 10 talking points from the weekend’s action",
+    "Google Trends US: \"canada\" (200+ searches) - Brazil, Canada, Mexico to Form Group to Counter Trump Influence"
+   ]
+  },
+  {
+   "name": "Harry Kane",
+   "kind": "person",
+   "heat": 4,
+   "why": [
+    "BBC: Kane is crowned BBC's Sports Personality of the Year",
+    "BBC: Kane wins inaugural Men's Footballer of the Year award",
+    "BBC: 73 goals from dropping deep - we ask Kane to break down how he did it",
+    "GUARDIAN: Harry Kane reveals twin 2027 targets to improve on memorable personal year"
+   ]
+  },
+  {
+   "name": "Chelsea",
+   "kind": "club",
+   "heat": 4,
+   "why": [
+    "BBC: Champions League jeopardy - Women's Football Weekly podcast",
+    "BBC: Drama, chaos and uncertainty - a game to sum up Man City's season",
+    "GUARDIAN: VAR adds plenty of drama but is it worth the cost? Perhaps not | Jonathan Wilson",
+    "GUARDIAN: How the Guardian ranked the 100 best female footballers in the world 2026"
+   ]
+  },
+  {
+   "name": "Primera División de México",
+   "kind": "person",
+   "heat": 3.49,
+   "why": [
+    "Google Trends US: \"canada\" (200+ searches) - Brazil, Canada, Mexico to Form Group to Counter Trump Influence",
+    "Wikipedia es: 25,918 reads of \"Primera División de México\""
+   ]
+  },
+  {
+   "name": "Willie Johnston",
+   "kind": "person",
+   "heat": 3.46,
+   "why": [
+    "BBC: Rangers great Johnston, hero of Cup Winners' Cup final, dies aged 79",
+    "BBC: 'A force of nature' - Rangers & Scotland winger Johnston dies",
+    "Wikipedia en: 29,155 reads of \"Willie Johnston\""
+   ]
+  },
+  {
+   "name": "Oli McBurnie",
+   "kind": "person",
+   "heat": 3.31,
+   "why": [
+    "BBC: Hull punish Spurs' early errors to extend unbeaten run",
+    "BBC: Why McBurnie got yellow card for mask celebration - and Crooks didn't",
+    "Wikipedia en: 20,250 reads of \"Oli McBurnie\""
+   ]
+  },
+  {
+   "name": "Scotland",
+   "kind": "country",
+   "heat": 3,
+   "why": [
+    "BBC: Ex-Scotland defender Pressley resigns as Dundee boss",
+    "BBC: Rangers great Johnston, hero of Cup Winners' Cup final, dies aged 79",
+    "BBC: 'A force of nature' - Rangers & Scotland winger Johnston dies"
+   ]
+  },
+  {
+   "name": "Rangers F.C.",
+   "kind": "club",
+   "heat": 3,
+   "why": [
+    "BBC: Rangers great Johnston, hero of Cup Winners' Cup final, dies aged 79",
+    "BBC: Rangers lose £14.7m despite profit on player sales",
+    "BBC: Rangers and Hibs face sanctions over use of flares"
+   ]
+  },
+  {
+   "name": "Aston Villa",
+   "kind": "club",
+   "heat": 3,
+   "why": [
+    "BBC: 'Inconsistent but electric' - why future looks bright for Emery's new Villa",
+    "BBC: Jackson hits hat-trick as Aston Villa demolish Coventry",
+    "GUARDIAN: PSG ease to victory against Paris FC in a derby that does not yet really matter"
+   ]
+  },
+  {
+   "name": "David Villa",
+   "kind": "person",
+   "heat": 3,
+   "why": [
+    "BBC: 'Inconsistent but electric' - why future looks bright for Emery's new Villa",
+    "BBC: Jackson hits hat-trick as Aston Villa demolish Coventry",
+    "GUARDIAN: PSG ease to victory against Paris FC in a derby that does not yet really matter"
+   ]
+  },
+  {
+   "name": "Joel Huiqui",
+   "kind": "person",
+   "heat": 2.93,
+   "why": [
+    "Wikipedia en: 14,325 reads of \"Joel Huiqui\"",
+    "Wikipedia es: 58,829 reads of \"Joel Huiqui\""
+   ]
+  },
+  {
+   "name": "Cristiano Ronaldo",
+   "kind": "person",
+   "heat": 2.71,
+   "why": [
+    "GUARDIAN: Ange Postecoglou locked in media battle but rediscovering his touch at Al-Nassr",
+    "Wikipedia en: 16,994 reads of \"Cristiano Ronaldo\"",
+    "Wikipedia es: 2,880 reads of \"Cristiano Ronaldo\"",
+    "Wikipedia pt: 1,045 reads of \"Cristiano Ronaldo\""
+   ]
+  },
+  {
+   "name": "Harry McKirdy",
+   "kind": "person",
+   "heat": 2.41,
+   "why": [
+    "GUARDIAN: David Squires on … a football journeyman serving up a Christmas classic",
+    "Wikipedia en: 25,859 reads of \"Harry McKirdy\""
+   ]
+  },
+  {
+   "name": "Lionel Messi",
+   "kind": "person",
+   "heat": 2.38,
+   "why": [
+    "GUARDIAN: Lionel Messi becomes MLS’s first-ever three-time MVP, winning his third straight",
+    "GUARDIAN: Ryan Gauld: ‘It would be terrible to imagine Vancouver without an MLS team’",
+    "Wikipedia es: 2,388 reads of \"Lionel Messi\""
+   ]
+  },
+  {
+   "name": "Jamie O'Hara (footballer)",
+   "kind": "person",
+   "heat": 2.37,
+   "why": [
+    "BBC: Why McBurnie got yellow card for mask celebration - and Crooks didn't",
+    "Wikipedia en: 23,533 reads of \"Jamie O'Hara (footballer)\""
+   ]
+  },
+  {
+   "name": "Raphinha",
+   "kind": "person",
+   "heat": 2.33,
+   "why": [
+    "GUARDIAN: European football: López and Jesus star as Barcelona hit Málaga for six",
+    "GUARDIAN: Champions League review: Mbappé magic, Turkish theatrics and Bayern’s catastrophe",
+    "Wikipedia es: 2,157 reads of \"Raphinha\""
+   ]
+  },
+  {
+   "name": "Mexico",
+   "kind": "country",
+   "heat": 2.08,
+   "why": [
+    "Google Trends US: \"canada\" (200+ searches) - Brazil, Canada, Mexico to Form Group to Counter Trump Influence"
+   ]
+  },
+  {
+   "name": "Wayne Rooney",
+   "kind": "person",
+   "heat": 2,
+   "why": [
+    "BBC: 'Liability' Fernandes among those who should not be at Man Utd - Rooney",
+    "BBC: 'They're in a relegation fight' - Rooney's warning to Man Utd"
+   ]
+  },
+  {
+   "name": "Mauricio Pochettino",
+   "kind": "person",
+   "heat": 2,
+   "why": [
+    "BBC: Pochettino 'not surprised' by Man Utd issues after defeat at Palace",
+    "GUARDIAN: Pochettino insists Manchester United ‘cannot give up’ and have quality to stay up"
+   ]
+  },
+  {
+   "name": "Hull City",
+   "kind": "club",
+   "heat": 2,
+   "why": [
+    "BBC: Why McBurnie got yellow card for mask celebration - and Crooks didn't",
+    "BBC: 'Brain team & the professor' - how Hull City are defying the odds"
+   ]
+  },
+  {
+   "name": "Ireland",
+   "kind": "country",
+   "heat": 2,
+   "why": [
+    "BBC: The Irishman thriving in Norway after leaving Liverpool",
+    "GUARDIAN: Carla Ward shapes golden generation as Republic of Ireland head to World Cup"
+   ]
+  },
+  {
+   "name": "Republic of Ireland",
+   "kind": "country",
+   "heat": 2,
+   "why": [
+    "BBC: The Irishman thriving in Norway after leaving Liverpool",
+    "GUARDIAN: Carla Ward shapes golden generation as Republic of Ireland head to World Cup"
+   ]
+  },
+  {
+   "name": "Bayern Munich",
+   "kind": "club",
+   "heat": 2,
+   "why": [
+    "BBC: Bayern finally beaten in Bundesliga after shock loss at Hoffenheim",
+    "BBC: Kane wins inaugural Men's Footballer of the Year award"
+   ]
+  },
+  {
+   "name": "Celtic",
+   "kind": "club",
+   "heat": 2,
+   "why": [
+    "BBC: Celtic-linked Chiakha could make January move - gossip",
+    "GUARDIAN: Charlie Nicholas: ‘I knew my days were numbered when George Graham got the Arsenal job’"
+   ]
+  },
+  {
+   "name": "Barcelona",
+   "kind": "club",
+   "heat": 2,
+   "why": [
+    "GUARDIAN: European football: López and Jesus star as Barcelona hit Málaga for six",
+    "GUARDIAN: Champions League review: Mbappé magic, Turkish theatrics and Bayern’s catastrophe"
+   ]
+  },
+  {
+   "name": "Andrés Gudiño",
+   "kind": "person",
+   "heat": 1.6,
+   "why": [
+    "Wikipedia es: 40,144 reads of \"Andrés Gudiño\""
+   ]
+  },
+  {
+   "name": "Club de Fútbol Cruz Azul",
+   "kind": "club",
+   "heat": 1.45,
+   "why": [
+    "Wikipedia es: 28,235 reads of \"Club de Fútbol Cruz Azul\""
+   ]
+  },
+  {
+   "name": "Ayden Heaven",
+   "kind": "person",
+   "heat": 1.4,
+   "why": [
+    "Wikipedia en: 25,394 reads of \"Ayden Heaven\""
+   ]
+  },
+  {
+   "name": "Kylian Mbappé",
+   "kind": "person",
+   "heat": 1.32,
+   "why": [
+    "GUARDIAN: Champions League review: Mbappé magic, Turkish theatrics and Bayern’s catastrophe",
+    "Wikipedia es: 2,095 reads of \"Kylian Mbappé\""
+   ]
+  },
+  {
+   "name": "Hull City A.F.C.",
+   "kind": "person",
+   "heat": 1.18,
+   "why": [
+    "Wikipedia en: 15,117 reads of \"Hull City A.F.C.\""
+   ]
+  },
+  {
+   "name": "Cruz Azul",
+   "kind": "person",
+   "heat": 1.16,
+   "why": [
+    "Wikipedia en: 14,620 reads of \"Cruz Azul\""
+   ]
+  },
+  {
+   "name": "Roberto Alvarado",
+   "kind": "person",
+   "heat": 1.16,
+   "why": [
+    "Wikipedia es: 14,588 reads of \"Roberto Alvarado\""
+   ]
+  },
+  {
+   "name": "Paolo Guerrero",
+   "kind": "person",
+   "heat": 1.09,
+   "why": [
+    "Wikipedia es: 3,938 reads of \"Paolo Guerrero\"",
+    "Wikipedia pt: 3,147 reads of \"Paolo Guerrero\""
+   ]
+  },
+  {
+   "name": "Felipe Anderson",
+   "kind": "person",
+   "heat": 1.01,
+   "why": [
+    "GUARDIAN: VAR adds plenty of drama but is it worth the cost? Perhaps not | Jonathan Wilson",
+    "Wikipedia pt: 1,021 reads of \"Felipe Anderson\""
+   ]
+  }
+ ]
+}
