@@ -3995,5 +3995,622 @@
   "logged_note": "Added at the 21 Dec 2026 review so that every posted Reel has a row. No reel-evaluator wrote a gate row for this Reel before it was installed. Scores found elsewhere are listed in gate_evidence_outside_log; they are not this row's scores and none scores the posted words independently.",
   "gate_evidence_outside_log": "Writer self-score 12/14 (story-089/script.md line 107), with the writer's own caveat that S1 could be 1. Independent script check (batch-21dec/verify-081-084.md, section '081 Shearer' under the earlier numbering): PASS, no rubric total. check_reel.py: 1 measured failure (every word survives the music; story-089-fix/chk/check.txt) listing 'newly'/'Mule'; a real misread ('Newly' voiced as 'Muley') was fixed on 20 Dec (story-089/PROVENANCE.md line 54). The reviewer transcribed 0-14 s of the posted file (sha1 c124e122...) with faster-whisper small.en on 21 Dec: it says 'Newly promoted Blackburn'. No gate 1, no gate 3. Installed 20 Dec 10:13Z (reels release), the day before posting.",
   "outcome": "pending: posted 2026-12-21T00:03Z (Facebook reel 1227643709935738, Instagram media 17999955252099913). sent.json reel sha1 c124e1227ba70b7ed3c4070b35b3b43880ef0fe3 = sha1 of ~/Developer/football-stories-samples/story-089/final.mp4 (checked 21 Dec 2026). First snapshot at least 48 h old will be data/metrics/2026-12-23.json. Early read (live.json 2026-12-21T04:40Z): TikTok 308 views, 10 likes, 0 shares at 4.6 h; YouTube 55 views, 1 like at 4.6 h."
+ },
+ {
+  "story": "921 (extra-921-city-spurs-var, City v Spurs VAR twice, Sun 3 Jan 2027)",
+  "gate": "1 pitch",
+  "date": "2026-12-27",
+  "scores": {
+   "P1": {
+    "score": 1,
+    "evidence": "H1 'City scored a stoppage-time winner against Spurs twice in 2019. VAR ruled out both.' states the outcome, so the only loop is 'what was the second?', and the City and Spurs fans it targets can answer it: Jesus/Laporte, 17 Aug 2019, was the first big VAR row of the Premier League's first VAR season and was framed as a repeat at the time (Yahoo 'Deja vu'; 90min '122 days after their European exit, City were denied another stoppage-time winner against Spurs on the same ground', in an article titled 'How VAR has haunted Man City in clashes with Tottenham', re-opened by the evaluator). Fails owner-taste rule 2. The one fact few fans know (IFAB voted the law on 2 Mar 2019) sits in line 8, and it does not change Llorente's verdict (old law in force until 1 June; the referee ruled no arm contact), so it is a technicality, not a 'no way'."
+   },
+   "P2": {
+    "score": 2,
+    "evidence": "Man City, Spurs, Guardiola, Sterling; the 2019 CL quarter-final is a global moment (Guardian/Yahoo, City AM, SI, UEFA classics page)."
+   },
+   "P3": {
+    "score": 1,
+    "evidence": "Setback (April exit) -> triumph (title by one point, 98 v 97) -> setback again (August). The triumph sits in the middle and the Reel ends on a loss, so the arc is partial. The intended contradiction (Llorente stands, Laporte doesn't) dissolves once explained: different laws in force and a referee ruling of no arm contact in April."
+   },
+   "P4": {
+    "score": 1,
+    "evidence": "'City, Spurs and VAR: robbed twice, or just the rules?' is an opinion split, scored 1 as in 913-918. Both calls were correct by the sources (Guardiola in April: 'It was offside'; PA in August: 'the decision was correct'), so 'robbed twice' is a weak side."
+   },
+   "P5": {
+    "score": 2,
+    "evidence": "April: Guardian via Yahoo, City AM, SI, 90min. August: Sports Mole/PA, Yahoo, theScore, The National; 90min re-opened by the evaluator."
+   }
+  },
+  "total": 7,
+  "bar": "8 of 10, with P1 at 2",
+  "pass": false,
+  "hard_rules": "Pass: the H1 hook fact is true and in 2+ outlets per half. Note the script's claim that line 0 fits 3 rows is wrong: 5 rows at 84 px and 930 px (4 at 1000 px), PIL Helvetica Neue, because 'stoppage-time' wraps as one long token.",
+  "hook_options": "Best of the six: H5 on surprise ('one of them would count today' plants a question fans answer wrongly: Sterling), but its claim is derived: no opened outlet says Jesus's goal would stand, so it fails 'no invented facts' as worded (P1 2, P5 1, hard rule at risk). H1 is the best of the safe options (7/10). H2 plants a false impression (that Llorente's goal was handball under a law not yet in force), H3 is a softer H1, H4 is 22 words and 5+ rows, H6 overclaims ('decided') and leaves the VAR thread. Recommended replacement (evaluator, sourced): 'VAR took two late City winners against Spurs in 2019. The rule behind one was later scrapped.' (17 words, 93 characters, 4 rows at 930 px regular). Sources: IFAB 5 Mar 2021 via FIFA (research F12) and SI 5 Mar 2021 (re-opened): accidental handball leading to a team-mate's goal 'will no longer be considered an offense', from 1 July 2021; 90min: 'the law was amended to only disallow accidental handballs if the scorer committed the offence'. Fans guess Sterling; it is Jesus. 'Scrapped' covers the team-mate clause only; the fact-checker must OK the word, or use 'changed'.",
+  "fixes": [
+   "P1 -> 2: replace H1 with 'VAR took two late City winners against Spurs in 2019. The rule behind one was later scrapped.' and pay it off in line 8 (see the gate 2 row). Projected P1 2 (it is a re-pitch, so the owner picks).",
+   "P3 -> 2: the new payoff ends on vindication (the rule that cost City was dropped), which makes the arc close on a turn rather than a loss. Projected 2.",
+   "P4 stays 1 with any split verdict; 2 needs a name-your-own-case question, e.g. 'Which VAR call still hurts your club most?' (rubric conflict with the owner's split-verdict preference, as noted on 916-918)."
+  ],
+  "owner_verdict": null,
+  "projected_after_fixes": "New hook: P1 2, P2 2, P3 2, P4 1, P5 2 = 9, pass.",
+  "share_prediction": "Low-to-middling with H1 (City fans already know both); middling with the 'rule later scrapped' hook on derby day.",
+  "note": "Scored drafts/extras-2026-12-29/script-921-city-spurs-var.md v1 (recommended H1) with research-921-city-spurs-var.md, 27 Dec 2026. docs/fact-checks/921.md did not exist at scoring time (a fact-checker is working in parallel); the source hard rule is judged on the research file. Evaluator re-opened: 90min 'How VAR has haunted Man City in clashes with Tottenham', Irish Times 3 Mar 2019 (IFAB vote), SI 3 Dec 2018 (VAR in CL knockouts from 12 Feb 2019), SI 5 Mar 2021 (accidental team-mate handball no longer an offence from 1 July 2021). Shape note: 920 (Thu 31 Dec, Wenger replay) is also a refereeing-decision story closing on an 'X, or the rules?' split three days earlier.",
+  "outcome": "not posted yet (planned Sun 3 Jan 2027 12:00 UTC)."
+ },
+ {
+  "story": "921 (extra-921-city-spurs-var, City v Spurs VAR twice, Sun 3 Jan 2027)",
+  "gate": "2 script",
+  "date": "2026-12-27",
+  "scores": {
+   "S1": {
+    "score": 1,
+    "evidence": "Line 0 is one fact in two short sentences, but it fails the owner-taste check (rule 2: City fans can answer it; rule 1: 'VAR ruled out both' states the outcome), so it can't take the taste exception, and it is 5 rows at 84 px / 930 px regular (4 at 1000 px) against 'three or four rows at most'."
+   },
+   "S2": {
+    "score": 2,
+    "evidence": "Line 1: 'April 2019, Champions League quarter-final. Sterling scores in stoppage time. Guardiola races down the touchline.'"
+   },
+   "S3": {
+    "score": 1,
+    "evidence": "Line 2 'Five goals had come in the first twenty-one minutes, a Champions League record.' is famous-match colour that does nothing for the VAR thread, and it rewinds away from the moment line 1 set up (stoppage time -> minute 21 -> minute 73 -> stoppage time). Line 5 (title by a point) is on the City v Spurs thread as the comeback, so it stays."
+   },
+   "S4": {
+    "score": 1,
+    "evidence": "Only one or two lesser-known facts: the IFAB vote six weeks before Llorente (line 8) and perhaps Foden's 1-0 three days later (line 5). Llorente's check, Aguero offside, away goals, the five-goal record, the title by one point and the Laporte handball are well known to the fans it targets."
+   },
+   "S5": {
+    "score": 1,
+    "evidence": "Line 8 'Football had voted for that law six weeks before Llorente's goal.' ties back to the first winner, but it implies Llorente's goal should have gone. The law was not in force until 1 June 2019 (ESPN 13 Mar 2019) and line 3 already says the referee ruled no arm contact, so the tie is a technicality that a fan rebuts in one reply, and it leans stronger than the sources (the research itself warns against the 'Llorente changed the law' reading)."
+   },
+   "S6": {
+    "score": 2,
+    "evidence": "Both winners and both reasons are told: lines 1-4 (Sterling, Aguero offside) and lines 6-7 (Jesus, Laporte's arm, the new law)."
+   },
+   "S7": {
+    "score": 2,
+    "evidence": "150 spoken words by the evaluator's count (matches the header). About 56-58 s at 2.6-2.7 words/s plus the 4 s card, about 60-62 s, under sample 4's end_src of 65."
+   }
+  },
+  "total": 10,
+  "bar": "12 of 14, with S1 and S3 at 2",
+  "pass": false,
+  "hard_rules": "Provisional pass on the research file; docs/fact-checks/921.md did not exist when scored, so 'every line has a fact-check row' is not yet met and must be re-checked. Per research: two or more opened sources per line (line 1's 'races down the touchline' is Reuters via SBS; The Star supports the celebration, not the touchline run). No exact quotes are spoken. Hook and question fields match lines 0 and 9. No asks. Watch: line 5 'Three days later' (counted, Wed 17 to Sat 20) against Sky and mancity's 'four days'; line 8's implication (see S5).",
+  "fixes": [
+   "S1 -> 2: line 0 and the hook field -> 'VAR took two late City winners against Spurs in 2019. The rule behind one was later scrapped.' (4 rows; sources in the gate 1 row).",
+   "S3 -> 2: replace line 2 with an on-thread line, e.g. 'VAR had only arrived in the Champions League that February.' (10 words; SI 3 Dec 2018, re-opened: VAR from the last 16, 12 Feb 2019; UEFA via Wikipedia's knockout-phase page). Then line 3 opens 'Earlier, a corner...' instead of 'But a corner...'.",
+   "S5 -> 2: line 8 -> 'Two years later, that law changed: a team-mate's accidental touch no longer rules out a goal. Today, City host Spurs again.' (21 words; IFAB 5 Mar 2021 via FIFA, SI 5 Mar 2021, 90min). This closes the hook's loop. Drop the 'voted six weeks before Llorente' line or keep it only in the caption with 'it began in June'.",
+   "S4 -> 2: with the two swaps the lesser-known facts become the 2021 change, VAR's first CL season, the 2 Mar 2019 vote (caption) and Foden three days later: 3+, projected 2.",
+   "S7 after the fixes: about 155 words, about 63.6 s with the card at 2.6 words/s, only about 1.4 s under end_src 65. Trim line 7 to 'VAR rules it out. The ball had brushed Aymeric Laporte's arm, under a new handball law.' (-4) to keep margin; re-measure the voice length.",
+   "Before voice: the fact-checker adds rows for every line of the final words in docs/fact-checks/921.md, including the 2021 change and 'scrapped'/'changed'."
+  ],
+  "owner_verdict": null,
+  "projected_after_fixes": "S1 2, S2 2, S3 2, S4 2, S5 2, S6 2, S7 2 = 14 (S7 2 only if the re-measured voice stays under 65 s with the card).",
+  "note": "Scored drafts/extras-2026-12-29/script-921-city-spurs-var.md v1 (recommended H1) with research-921-city-spurs-var.md, 27 Dec 2026. docs/fact-checks/921.md did not exist at scoring time (a fact-checker is working in parallel); the source hard rule is judged on the research file. Evaluator re-opened: 90min 'How VAR has haunted Man City in clashes with Tottenham', Irish Times 3 Mar 2019 (IFAB vote), SI 3 Dec 2018 (VAR in CL knockouts from 12 Feb 2019), SI 5 Mar 2021 (accidental team-mate handball no longer an offence from 1 July 2021). Shape note: 920 (Thu 31 Dec, Wenger replay) is also a refereeing-decision story closing on an 'X, or the rules?' split three days earlier. Owner-taste check: FAIL on the H1 hook (fans can answer it); the body follows the looped arc and is labelled; it stays on the fixture thread.",
+  "outcome": "not posted yet (planned Sun 3 Jan 2027 12:00 UTC)."
+ },
+ {
+  "story": "920 (extra-920-wenger-replay, Wenger's replay and FIFA, Thu 31 Dec 2026)",
+  "gate": "1 pitch",
+  "date": "2026-12-27",
+  "scores": {
+   "P1": {
+    "score": 1,
+    "evidence": "Hook A 'Wenger's fair-play replay almost never happened. Who nearly stopped it?' The FIFA angle is genuinely little retold (Goal.com and paininthearsenal 2021 retrospectives give FA-only versions), but the loop has a tiny answer set (Bruce, the FA, FIFA) and 'FIFA' is the default guess. Its answer is anticlimactic: a committee meeting that the same paper's headline the day before said was 'expected to let re-match go ahead' (Irish Times 22 Feb 1999), then a yes. A fan who hears 'FIFA met and said yes' says 'ok, so what?' (the Messi v5 miss). 'Almost never happened' is also stronger than the sources. Mildly new, not a 'no way'. Best option on the sheet: C (the injured player scored in the rematch), projected P1 2; A 1, B 1, B2 1, D 0, E 1."
+   },
+   "P2": {
+    "score": 2,
+    "evidence": "Wenger and his 1999 fair-play replay: a global name and a moment FIFA itself retells (inside.fifa.com fr article)."
+   },
+   "P3": {
+    "score": 1,
+    "evidence": "Partial. The contradiction (no law broken, yet replayed) is the famous part. The new arc (FIFA doubt -> late green light -> Sheffield United lose by the same score) has no triumph for anyone; the replay changes nothing. Not a clear setback-to-triumph."
+   },
+   "P4": {
+    "score": 1,
+    "evidence": "'Should Wenger have replayed it, or should the goal have stood?' is an opinion split (rubric 1, precedent 913-918). After line 8, 'the goal' also reads as Hull's goal, so the question is ambiguous."
+   },
+   "P5": {
+    "score": 1,
+    "evidence": "'Threat to cancel' / 'almost never happened' rests on one outlet: Irish Times 23 Feb 1999 ('FIFA withdrew its threat to cancel', re-opened by the evaluator) plus its own 22 and 24 Feb reports. Washington Post 24 Feb 1999 is a search excerpt only (403; it says FIFA sanctioned it 'on the Monday before' on condition both clubs signed a document), Birmingham Post is a headline only. One opened outlet."
+   }
+  },
+  "total": 6,
+  "bar": "8 of 10, with P1 at 2",
+  "pass": false,
+  "hard_rules": "Not failed outright, but unproven: the hook is true only as the Irish Times reports it, and 'almost never happened' goes further than the sources (Irish Times 22 Feb headline: 'FIFA expected to let re-match go ahead'). Owner-taste check: FAIL for hook A (fans can guess 'FIFA', and the answer does not surprise).",
+  "fixes": [
+   "P1 and P5 -> 2: switch to hook C, tightened: \"Wenger replayed a game for an injured player. In the rematch, that player scored.\" (13 words) or the draft's \"The injured player at the heart of Wenger's famous replay scored in it.\" Sources: Morris the injured player (Irish Times 15 and 23 Feb 1999, Goal.com); Morris scored, 86' (Irish Times 24 Feb 1999, re-opened; 11v11 excerpt and Wikipedia 1998-99 Sheffield United season). The fact-checker should open a second full source for the goal (11v11 refused; try Wikipedia + Sheffield Star/Yorkshire Post). Projected P1 2, P5 2.",
+   "If the owner wants the FIFA hook kept: drop 'almost never happened' and say only what two outlets support: \"FIFA only cleared Wenger's famous replay the night before kick-off.\" (Irish Times 23 Feb + Washington Post 'Monday before', once WaPo is opened in full or a second paper is found). Still P1 1 in my judgement.",
+   "P4 -> 2 (base rubric): a name-your-own-case question, e.g. \"Which goal would you have given back?\"; the split verdict the owner prefers stays at 1. P3 cannot move without a different story.",
+   "With hook C: P1 2, P2 2, P3 1, P4 1, P5 2 = 8, a pass at the bar (9 with a name-your-own-case question)."
+  ],
+  "owner_verdict": null,
+  "projected_after_fixes": "Hook C: 8/10 pass (9 with P4 fix). Hook A kept: 6/10 fail.",
+  "share_prediction": "Low with hook A (an administrative twist). Middling with hook C: Arsenal and Blades fans repeat the irony.",
+  "note": "Scored the snapshot of drafts/extras-2026-12-29/script-920-wenger-replay.md (sha1 42a297a4) and research-920-wenger-replay.md (sha1 7aa6b412) on 27 Dec 2026; docs/fact-checks/920.md did not exist yet (fact-checker working in parallel). The evaluator re-opened Irish Times 22, 23 and 24 Feb 1999 and Sky Sports 13627721; Washington Post 403 (search excerpt only); paininthearsenal 2021 retrospective opened (no FIFA, no Morris).",
+  "outcome": "not posted yet (planned Thu 31 Dec 2026 12:00 UTC)."
+ },
+ {
+  "story": "920 (extra-920-wenger-replay, Wenger's replay and FIFA, Thu 31 Dec 2026)",
+  "gate": "2 script",
+  "date": "2026-12-27",
+  "scores": {
+   "S1": {
+    "score": 1,
+    "evidence": "Line 0 is short (10 words) and an open loop, but it fails the owner-taste check (see the gate 1 row), so it cannot take the question exception, and 'almost never happened' overstates the single source."
+   },
+   "S2": {
+    "score": 2,
+    "evidence": "Line 1: 'Highbury, 1999. Sheffield United kick the ball out for an injured player. Parlour throws it back, debutant Kanu runs on, and Overmars scores.' Straight into the moment (23 words, long; 'runs on' can be heard as 'comes on as a sub')."
+   },
+   "S3": {
+    "score": 1,
+    "evidence": "Line 8 'On Boxing Day, Hull scored while the referee had Liverpool's Joe Gomez off for treatment.' is a side line: three new names (Hull, Liverpool, Gomez) in the last 10 s, a different situation (a referee enforcing the one-minute treatment law, not a sportsmanship return of the ball), and the link is never stated. The research forbids claiming any fair-play or replay link (no source makes one), so the line can only sit next to the story. It also makes line 9's 'the goal' ambiguous. Line 4 (tickets) is on the thread: it raises the stakes before FIFA."
+   },
+   "S4": {
+    "score": 2,
+    "evidence": "Lesser-known and sourced: FA agreed within an hour (Irish Times 23 Feb, Dagbladet 14 Feb); tickets sold at half price (Irish Times 22 Feb, Arsenal history blog); FIFA emergency meeting and 'no law was broken' (Irish Times 22 Feb, re-opened; FIFA fr for 'no law'); green light 24 hours before (Irish Times 23 Feb, re-opened; WaPo excerpt 'Monday before'); Morris, the injured player, scored in the rematch (Irish Times 23 and 24 Feb, re-opened)."
+   },
+   "S5": {
+    "score": 1,
+    "evidence": "Line 7 'Arsenal win again, two-one. And Sheffield United's goal? Scored by Lee Morris, the injured player.' is a strong twist, but it ties to line 1 (the injured player), not to the hook (who nearly stopped it). The script's claim that it closes 'almost never happened' is not in the words."
+   },
+   "S6": {
+    "score": 1,
+    "evidence": "The hook promises someone 'nearly stopped it'. Lines 5-6 show FIFA asking a question, meeting, and approving late; no line says FIFA threatened to cancel or nearly refused. The promise is implied, partly told."
+   },
+   "S7": {
+    "score": 2,
+    "evidence": "139 spoken words by the evaluator's count (matches the header), inside 120-160; about 52 s of voice on 912's rate + gaps + 4 s card, roughly 58-60 s against end_src 62.5 (2.5 to 4.5 s spare: tight, measure after voicing)."
+   }
+  },
+  "total": 10,
+  "bar": "12 of 14, with S1 and S3 at 2",
+  "pass": false,
+  "hard_rules": "FAIL for now: docs/fact-checks/920.md does not exist, so no line has a fact-check row yet. Lines 0, 5 and 6 rest on one opened outlet (Irish Times) and need a second or 'reportedly'; line 6's 'Bruce calls it incredible' is attributed speech (accepted). No quote marks used. No asks. hook and question fields match lines 0 and 9.",
+  "fixes": [
+   "S1, S5, S6 -> 2: hook C (gate 1 row). Then line 7 closes the hook directly: \"Arsenal win again, two-one. Sheffield United's goal, four minutes from time? Lee Morris, the injured player.\" (86' from Irish Times 24 Feb + 11v11). The FIFA lines 5-6 stay as the conflict and comeback (S4 stays 2).",
+   "S3 -> 2, option 1 (safest): cut line 8 from the voice and keep the Hull/Gomez peg in the caption only, as the header allows. 124 words, still S7 2.",
+   "S3 -> 2, option 2 (owner's call; only if the line serves the question): line 8 -> \"On Boxing Day, Hull scored while Liverpool's Joe Gomez was off for treatment. That goal stood.\" (Sky 13627721, ESPN 401878733: final score 1-1) and line 9 -> \"Overmars's goal broke no law either. Should it have stood?\" or a name-your-own-case question. This states the link through the one thing both goals share (no law broken, goal stood) without claiming anyone asked for a replay. Projected S3 2 only if the owner agrees it reads as one thread; I would still pick option 1.",
+   "Line 1: 'debutant Kanu runs on' -> 'debutant Kanu runs onto it' (+2 words) so it isn't heard as a substitution.",
+   "Line 5: keep 'no law was broken' tied to FIFA ('FIFA agrees no law was broken, but asks if a replay is allowed') so it is Zen-Ruffinen's point, not the narrator's logic.",
+   "Fact check: 920.md rows for every line; a second opened outlet for the emergency meeting and the 24-hour timing, or 'reportedly'.",
+   "Projected with hook C, line 8 cut and line 7 reworded: S1 2, S2 2, S3 2, S4 2, S5 2, S6 2, S7 2 = 14, pass once 920.md is complete."
+  ],
+  "owner_verdict": null,
+  "projected_after_fixes": "14/14 with hook C, line 8 cut (peg in caption), line 7 reworded, and a complete 920.md.",
+  "note": "Scored the snapshot of drafts/extras-2026-12-29/script-920-wenger-replay.md (sha1 42a297a4) and research-920-wenger-replay.md (sha1 7aa6b412) on 27 Dec 2026; docs/fact-checks/920.md did not exist yet (fact-checker working in parallel). The evaluator re-opened Irish Times 22, 23 and 24 Feb 1999 and Sky Sports 13627721; Washington Post 403 (search excerpt only); paininthearsenal 2021 retrospective opened (no FIFA, no Morris).",
+  "outcome": "not posted yet (planned Thu 31 Dec 2026 12:00 UTC)."
+ },
+ {
+  "story": "919 (extra-919-brighton, Brighton from Smith's miss to the top three, Tue 29 Dec 2026)",
+  "gate": "1 pitch (hook A: helicopter / no home)",
+  "date": "2026-12-27",
+  "scores": {
+   "P1": {
+    "score": 1,
+    "evidence": "'Brighton flew to this FA Cup final by helicopter. Fourteen years later, they had no home.' The helicopter is trivia, not stakes, and the loop it opens ('how did they lose their home?') is answered by the club's best-known modern story: the board sold the Goldstone, Gillingham, Withdean, the Amex. Every Brighton fan can answer it now (owner-taste.md rule 2; the draft itself concedes 'Older Brighton fans know the exile'), and the press retells it every time Brighton do well (ESPN 2023 'promoted ... 20 years after selling their stadium'; PL.com 24 May 2023). Neutrals: mildly new."
+   },
+   "P2": {
+    "score": 1,
+    "evidence": "Brighton are followed by Premier League viewers worldwide and are third this week, but they are not a global name, and 'And Smith must score' is an English memory (McClaren 917 precedent: 1)."
+   },
+   "P3": {
+    "score": 2,
+    "evidence": "Cup final and relegation 1983 -> bottom, ground sold, two points docked -> survival at Hereford -> 14 years without a home -> the Amex 2011 -> third in the Premier League (ESPN standings, jadwallive 27 Dec)."
+   },
+   "P4": {
+    "score": 1,
+    "evidence": "'Brighton in the title race: real contenders, or a Christmas fluke?' is a split opinion question (scored 1 since the share test ended; 916-918 precedent), and it leaves the body's thread (home and survival) for a title argument the body never builds."
+   },
+   "P5": {
+    "score": 2,
+    "evidence": "Helicopter: Wikipedia 1983 FA Cup final and the club's 22 May 2023 article (both re-opened by the evaluator), plus the BCal history site. No home by 1997: Wikipedia Goldstone Ground and 1996-97 Football League (Goldstone's last game 26 Apr 1997), PL.com 2023."
+   }
+  },
+  "total": 7,
+  "bar": "8 of 10, with P1 at 2",
+  "pass": false,
+  "hard_rules": "Pass: both halves of hook A are true. 21 May 1983 to April/May 1997 is 13 years 11 months; 'fourteen years' matches Wikipedia's own '14 years'.",
+  "fixes": [
+   "P1 cannot reach 2 with this hook fact: swap to hook B (see the hook B row). Projected with B: P1 2.",
+   "P4 -> 2: a name-your-own-case question on the thread, e.g. 'Ninety minutes from non-league in 1997. Third today. Has any club come further?' (an opinion, no claim; 1997 draw-or-down: Wikipedia 1996-97 Football League). If the owner prefers a split verdict, keep the current question and accept P4 1."
+  ],
+  "projected_after_fixes": "Hook A cannot pass (P1 stays 1). With hook B and the new question: 9.",
+  "owner_verdict": null,
+  "note": "Scored drafts/extras-2026-12-29/script-919-brighton.md (v1) and research-919-brighton.md as read 27 Dec 2026. docs/fact-checks/919.md did not exist at scoring time (fact-checker working in parallel). Evaluator re-opened: Wikipedia 1983 FA Cup final (helicopter, 'and Smith must score'); brightonandhovealbion.com 22 May 2023 (Gatting: 'Travelling to Wembley by helicopter wasn't my cup of tea'); RSSSF 1996-97 (Brighton 53-70, Hereford 50-65, both 47 pts, Brighton '* two points deducted'); Wikipedia 1996-97 Football League raw (GF takes precedence over GD; 'Brighton need at least a draw to survive'; 'faced with being left homeless'); Wikipedia Goldstone Ground raw. Rows measured with PIL Helvetica Neue 84 px at 930 px: hook A 4 rows, hook B 4 rows (regular). Spoken words with years said in full: about 155-159.",
+  "outcome": "not posted yet (planned Tue 29 Dec 2026 12:00 UTC)."
+ },
+ {
+  "story": "919 (extra-919-brighton, Brighton from Smith's miss to the top three, Tue 29 Dec 2026)",
+  "gate": "1 pitch (hook B: worse goal difference)",
+  "date": "2026-12-27",
+  "scores": {
+   "P1": {
+    "score": 2,
+    "evidence": "'Fourteen years after this miss, Brighton beat the drop with a worse goal difference. How?' A modern fan believes that is impossible and cannot answer it: the answer is the 1990s Football League rule that goals scored came before goal difference (Wikipedia 1996-97 FL table rule; RSSSF: Brighton 53-70, -17; Hereford 50-65, -15; 47 points each). It is one quotable line ('they stayed up with the worse goal difference') and passes owner-taste rules 1-3. Caveats: older Brighton fans may know it, and under the PARKED stricter P1 (a rule curiosity, not an act against the legend) it would cap at 1; under the rubric in force it is a 2."
+   },
+   "P2": {
+    "score": 1,
+    "evidence": "As hook A: Premier League club known worldwide but not a global name; the 1983 miss is an English memory."
+   },
+   "P3": {
+    "score": 2,
+    "evidence": "Same arc as hook A; the Hereford survival becomes the centre."
+   },
+   "P4": {
+    "score": 1,
+    "evidence": "Same closing question as hook A: split opinion, off the survival thread."
+   },
+   "P5": {
+    "score": 2,
+    "evidence": "RSSSF 1996-97 and Wikipedia 1996-97 Football League table (both re-opened by the evaluator); WeAreBrighton p=3071 ('three fewer goals') and the Wikipedia club page ('despite Hereford having a better goal difference') in the research."
+   }
+  },
+  "total": 8,
+  "bar": "8 of 10, with P1 at 2",
+  "pass": true,
+  "hard_rules": "Pass: the hook is true. 'Beat the drop' is true (the drop was out of the Football League to the Conference; line 3 'bottom of the Football League' sets those stakes).",
+  "fixes": [
+   "P4 -> 2 (optional, lifts the total off the bar): 'Ninety minutes from non-league in 1997. Third today. Has any club come further?' The owner may prefer a split verdict; then P4 stays 1 and the gate still passes at 8.",
+   "Re-check 'third' (premierleague.com plus one outlet) before 12:00 UTC on 29 Dec."
+  ],
+  "projected_after_fixes": "9 with the name-your-own-case question.",
+  "owner_verdict": null,
+  "note": "Scored drafts/extras-2026-12-29/script-919-brighton.md (v1) and research-919-brighton.md as read 27 Dec 2026. docs/fact-checks/919.md did not exist at scoring time (fact-checker working in parallel). Evaluator re-opened: Wikipedia 1983 FA Cup final (helicopter, 'and Smith must score'); brightonandhovealbion.com 22 May 2023 (Gatting: 'Travelling to Wembley by helicopter wasn't my cup of tea'); RSSSF 1996-97 (Brighton 53-70, Hereford 50-65, both 47 pts, Brighton '* two points deducted'); Wikipedia 1996-97 Football League raw (GF takes precedence over GD; 'Brighton need at least a draw to survive'; 'faced with being left homeless'); Wikipedia Goldstone Ground raw. Rows measured with PIL Helvetica Neue 84 px at 930 px: hook A 4 rows, hook B 4 rows (regular). Spoken words with years said in full: about 155-159.",
+  "outcome": "not posted yet (planned Tue 29 Dec 2026 12:00 UTC)."
+ },
+ {
+  "story": "919 (extra-919-brighton, Brighton from Smith's miss to the top three, Tue 29 Dec 2026)",
+  "gate": "2 script (hook A)",
+  "date": "2026-12-27",
+  "scores": {
+   "S1": {
+    "score": 1,
+    "evidence": "Two short sentences, one figure ('Fourteen'), 4 rows: the form is fine, but it fails the owner-taste check (Brighton fans can answer 'how did they lose their home?'), so it cannot take the taste exception, and two facts (helicopter + no home) is cluttered for a shock line."
+   },
+   "S2": {
+    "score": 2,
+    "evidence": "Line 1: 'Wembley, 1983, the end of extra time. \"And Smith must score!\" Gary Bailey saves.'"
+   },
+   "S3": {
+    "score": 2,
+    "evidence": "Every line is the club's home and survival: relegation, ground sold, protest and deduction, Hereford, exile, the Amex, today. No side names (Bloom, Foster, Tom Hark kept out)."
+   },
+   "S4": {
+    "score": 2,
+    "evidence": "Lesser-known and sourced: protest docked two points (Irish Times 10 Dec 1996, Wikipedia, RSSSF); own goal then sub Reinelt (Wikipedia, WeAreBrighton, FFT 2021); better goal difference, still relegated on goals scored (RSSSF, Wikipedia); 70 miles to Gillingham (Wikipedia, PL.com, FFT); 12 years at an athletics track (PL.com, Wikipedia)."
+   },
+   "S5": {
+    "score": 2,
+    "evidence": "Line 8 'In 2011 they moved into a stadium of their own' ties straight back to 'they had no home'."
+   },
+   "S6": {
+    "score": 2,
+    "evidence": "'No home' is told in lines 3, 7 and 8; the helicopter is a premise, not a promise."
+   },
+   "S7": {
+    "score": 2,
+    "evidence": "150 written words, about 155-159 spoken with years in full; 918 ran 155 words to 59.3 s with the card, so about 60 s against sample 4's end_src 65."
+   }
+  },
+  "total": 13,
+  "bar": "12 of 14, with S1 and S3 at 2",
+  "pass": false,
+  "hard_rules": "NOT MET YET: docs/fact-checks/919.md does not exist, so no line has a fact-check row (sources are in the research file only). Quote 'And Smith must score!' is verbatim apart from punctuation (Wikipedia x2). Hook and question fields match lines 0 and 9. No asks. Line 3 wording: Wikipedia Goldstone says the board sold the freehold (agreed before 1996); 'is selling' in 1996 is loose, 'has sold' is safer.",
+  "fixes": [
+   "S1 -> 2 only by swapping to hook B (owner-taste fail with A).",
+   "Fact-checker: write docs/fact-checks/919.md with a row per line before any re-score.",
+   "Line 3: 'and the board is selling their ground' -> 'and the board has sold their ground' unless the fact-checker dates the sale to 1996."
+  ],
+  "projected_after_fixes": "Hook A stays a fail (S1 1, taste check fails).",
+  "owner_verdict": null,
+  "note": "Scored drafts/extras-2026-12-29/script-919-brighton.md (v1) and research-919-brighton.md as read 27 Dec 2026. docs/fact-checks/919.md did not exist at scoring time (fact-checker working in parallel). Evaluator re-opened: Wikipedia 1983 FA Cup final (helicopter, 'and Smith must score'); brightonandhovealbion.com 22 May 2023 (Gatting: 'Travelling to Wembley by helicopter wasn't my cup of tea'); RSSSF 1996-97 (Brighton 53-70, Hereford 50-65, both 47 pts, Brighton '* two points deducted'); Wikipedia 1996-97 Football League raw (GF takes precedence over GD; 'Brighton need at least a draw to survive'; 'faced with being left homeless'); Wikipedia Goldstone Ground raw. Rows measured with PIL Helvetica Neue 84 px at 930 px: hook A 4 rows, hook B 4 rows (regular). Spoken words with years said in full: about 155-159.",
+  "outcome": "not posted yet (planned Tue 29 Dec 2026 12:00 UTC)."
+ },
+ {
+  "story": "919 (extra-919-brighton, Brighton from Smith's miss to the top three, Tue 29 Dec 2026)",
+  "gate": "2 script (hook B variant)",
+  "date": "2026-12-27",
+  "scores": {
+   "S1": {
+    "score": 2,
+    "evidence": "Open-loop question that passes the owner-taste check, one figure, 4 rows (PIL 84 px at 930 px), over the miss it names ('this miss' = frame 0, Smith and Bailey)."
+   },
+   "S2": {
+    "score": 2,
+    "evidence": "Line 1 unchanged: the miss itself."
+   },
+   "S3": {
+    "score": 2,
+    "evidence": "One thread (fall, survival, rise). No side lines."
+   },
+   "S4": {
+    "score": 2,
+    "evidence": "As hook A; the goals-scored rule is now the hook's answer and still sourced in two outlets."
+   },
+   "S5": {
+    "score": 1,
+    "evidence": "The draft's B line 8 'In 2011 they finally got a new stadium. Today, they're third in the Premier League.' ties to the rise, not to the hook's goal difference; the hook's loop closes in line 6, three lines before the end."
+   },
+   "S6": {
+    "score": 2,
+    "evidence": "Line 6 tells how: level on points, Hereford's goal difference better, goals scored came first."
+   },
+   "S7": {
+    "score": 2,
+    "evidence": "About 155-159 spoken words, about 60 s, under end_src 65. The S5 fix must not take it over 160."
+   }
+  },
+  "total": 13,
+  "bar": "12 of 14, with S1 and S3 at 2",
+  "pass": false,
+  "hard_rules": "NOT MET YET: docs/fact-checks/919.md missing (no fact-check rows). Hook field must be changed to the B wording. Otherwise as hook A (line 3 'is selling' -> 'has sold').",
+  "fixes": [
+   "S5 -> 2: line 8 -> 'In twenty eleven, a stadium of their own. Today, they're third, with a goal difference of plus twenty-five.' (+25: goal.mu match report and jadwallive, 26-27 Dec; Brighton do not play again until 19:30 UTC on 29 Dec, after the post; re-check before 12:00 UTC). It ties the payoff to the hook's 'worse goal difference'. 19 words vs 18 now; keep the total at or under 160 spoken words (e.g. line 1 'the end of extra time' -> 'the last kick of extra time' costs 0; if over, cut 'the end of' to 'Wembley, 1983, extra time.').",
+   "Set hook: to the B line 0, and question: to the final line 9.",
+   "Fact-checker: docs/fact-checks/919.md with a row per line (B wording), two sources each.",
+   "Line 3: 'is selling' -> 'has sold' unless the sale is dated to 1996."
+  ],
+  "projected_after_fixes": "14 once the fact-check file exists and the S5 fix lands: PASS.",
+  "owner_verdict": null,
+  "note": "Scored drafts/extras-2026-12-29/script-919-brighton.md (v1) and research-919-brighton.md as read 27 Dec 2026. docs/fact-checks/919.md did not exist at scoring time (fact-checker working in parallel). Evaluator re-opened: Wikipedia 1983 FA Cup final (helicopter, 'and Smith must score'); brightonandhovealbion.com 22 May 2023 (Gatting: 'Travelling to Wembley by helicopter wasn't my cup of tea'); RSSSF 1996-97 (Brighton 53-70, Hereford 50-65, both 47 pts, Brighton '* two points deducted'); Wikipedia 1996-97 Football League raw (GF takes precedence over GD; 'Brighton need at least a draw to survive'; 'faced with being left homeless'); Wikipedia Goldstone Ground raw. Rows measured with PIL Helvetica Neue 84 px at 930 px: hook A 4 rows, hook B 4 rows (regular). Spoken words with years said in full: about 155-159.",
+  "outcome": "not posted yet (planned Tue 29 Dec 2026 12:00 UTC)."
+ },
+ {
+  "story": "921 (extra-921-city-spurs-var, City v Spurs VAR twice, Sun 3 Jan 2027)",
+  "gate": "1 pitch (v2)",
+  "date": "2026-12-27",
+  "scores": {
+   "P1": {
+    "score": 2,
+    "evidence": "Line 0 'VAR took two late City winners against Spurs in 2019. The rule behind one was later changed.' plants 'which one, and what changed?' It can't be answered from this week's headlines, and the frame-0 picture (Sterling, April) points the guess at offside while the answer is Jesus/Laporte and the 2021 team-mate clause (FIFA/IFAB 5 Mar 2021). This passes owner-taste rules 1, 2 and 4, so the open-loop exception gives P1 a 2. It only just gets the 2. 'Changed' is vaguer and less quotable than v1's proposed 'scrapped'. A City fan who follows the laws could guess 'the handball one', and nobody shouts 'no way' at a rule tweak. If the owner finds it soft, this is the parked P1 proposal case (a process curiosity would cap at 1)."
+   },
+   "P2": {
+    "score": 2,
+    "evidence": "Man City, Spurs, Guardiola, Sterling, the 2019 Champions League quarter-final (UEFA 'Champions League Classics' page)."
+   },
+   "P3": {
+    "score": 2,
+    "evidence": "Clear setback-to-triumph segment: knocked out on away goals (line 4), then three days later beat Spurs and won the title by one point, 98 v 97 (line 5; premierleague.com, Al Jazeera). It then closes on a contradiction: the rule that cost City in August was changed (line 8). v1 scored 1 because it ended on the loss. v2 ends on the turn."
+   },
+   "P4": {
+    "score": 1,
+    "evidence": "'April or August: which VAR call hurt City more?' is a split opinion question, 1 under the base rubric (the share-test block has expired, as on 913-921 v1). It is also one-sided: April cost a Champions League semi-final and the quadruple bid (FFT-A 'ends Manchester City's quadruple bid'), while August cost two points in a season City finished second by a wide gap. Most fans will answer 'April' in one go, which leaves little to argue about."
+   },
+   "P5": {
+    "score": 2,
+    "evidence": "Two winners ruled out: April from SPU, GUA, CAM and STAR; August from SM2, YAH, TS3 and NAT (fact-check rows 0, 4, 6, 7). Rule later changed: FIFA/IFAB 5 Mar 2021 (opened by the evaluator) and SI 5 Mar 2021 (opened by the v1 evaluator). TS3 links the August call to that clause: 'a rule change heading into the campaign meant the tally was called back'."
+   }
+  },
+  "total": 9,
+  "bar": "8 of 10, with P1 at 2",
+  "pass": true,
+  "hard_rules": "Pass. The hook fact is true. 'The rule behind one' refers to Law 12's accidental team-mate handball clause, which was removed from 1 July 2021. Offside, the rule behind the other, was not changed in that way, so 'one' is accurate.",
+  "fixes": [
+   "Optional, P4 stays 1 under any split verdict: the April/August split is lopsided. A question with two live sides would argue better, e.g. 'Jesus's goal: rightly ruled out, or should it have stood?' (both sides sourced: PA/SM2 'the decision was correct' under the 2019 law; FIFA 2021 removed the clause). The owner chooses; the rubric score doesn't change.",
+   "P1 risk for the owner's ear: if 'later changed' feels flat, the Gate 2 fix (IFAB refused a review, then changed the law) puts the contradiction in the payoff without touching the approved hook."
+  ],
+  "owner_verdict": null,
+  "note": "v2 re-run. Scored the '## v2' section of drafts/extras-2026-12-29/script-921-city-spurs-var.md (master, 27 Dec 2026) against owner-taste.md and SKILL.md step 1. Line 0 measured with PIL Helvetica Neue 84 px (regular, accent words bold, the 908-v5 rows_of logic) in a 930 px column: 4 rows for every accent choice tested ('VAR took two late City / winners against Spurs in / 2019. The rule behind / one was later changed.'); row 2 is 920 of 930 px, and an accented 'winners' or 'Spurs' only moves 'in' down (still 4 rows). Spoken words 147 by count (17/15/10/17/14/16/12/16/21/9). Evaluator opened: FIFA/IFAB release 5 Mar 2021 ('Accidental handball that leads to a team-mate scoring a goal ... will no longer be considered an offence', in force 1 July 2021); Sky Sports 19 Aug 2019 (IFAB secretary Lukas Brud: 'I wouldn't say they are triggers for us to review the law'); search results for SI 20 Aug 2019 'IFAB reject calls for handball rule review after VAR disallowed Man City winner', FourFourTwo/PA 'Gabriel Jesus handball controversy won't be a trigger for change, insists IFAB'; UEFA newsid 2590744 and SI 3 Dec 2018 (VAR in the Champions League from the round of 16, 12 Feb 2019). docs/fact-checks/921.md re-read at the end of scoring: still v1 rows only (118 lines).",
+  "outcome": "not posted yet (planned Sun 3 Jan 2027 12:00 UTC)."
+ },
+ {
+  "story": "921 (extra-921-city-spurs-var, City v Spurs VAR twice, Sun 3 Jan 2027)",
+  "gate": "2 script (v2)",
+  "date": "2026-12-27",
+  "scores": {
+   "S1": {
+    "score": 2,
+    "evidence": "Two short sentences, one hard fact plus an open loop, and it passes the owner-taste check (see P1), so the taste exception applies. 4 rows at Helvetica Neue 84 px in 930 px, within 'three or four rows at most' (v1 was 5 rows)."
+   },
+   "S2": {
+    "score": 2,
+    "evidence": "Line 1: 'April 2019, Champions League quarter-final. Sterling scores in stoppage time. Guardiola leaps on the touchline.'"
+   },
+   "S3": {
+    "score": 2,
+    "evidence": "The five-goal-record detour is gone. Line 2 ('VAR had only arrived in the Champions League that February.') is on the VAR thread. Line 5 (beat Spurs three days later, title by one point) is the looped arc's comeback beat in the same fixture. Every line serves City v Spurs and VAR."
+   },
+   "S4": {
+    "score": 1,
+    "evidence": "Lesser-known facts in the middle: VAR's Champions League arrival in February 2019 (line 2) and the 2021 team-mate clause (line 8). Foden's 1-0 three days later (line 5) is partly known. The rest retells famous moments City and Spurs fans know: Llorente's long check, the Aguero offside, away goals, the title by a point, Laporte's arm. That makes 2 to 3 at best, and the 2 Mar 2019 vote moved to the caption, which doesn't count for the middle. 1 to 2 clear new facts scores 1."
+   },
+   "S5": {
+    "score": 2,
+    "evidence": "Line 8 'Two years later, that law changed: a team-mate's accidental handball no longer rules out a goal. Today, City host Spurs again.' answers the hook's 'rule behind one was later changed' and brings it to Sunday's fixture."
+   },
+   "S6": {
+    "score": 2,
+    "evidence": "The hook promises two winners and one changed rule. Sterling/offside is told in lines 1 and 4, Jesus/Laporte in lines 6 and 7, and the change in line 8."
+   },
+   "S7": {
+    "score": 2,
+    "evidence": "147 spoken words, inside 120-160. At Dylan 1.1x (about 2.6 words per second) that is about 56.5 s, plus the 4 s card, about 60.5 s, under sample 4's end_src of 65. Not voiced yet, so re-measure after the voice."
+   }
+  },
+  "total": 13,
+  "bar": "12 of 14, with S1 and S3 at 2",
+  "pass": false,
+  "hard_rules": "FAIL, pending: 'every line has a fact-check row' is not met. When docs/fact-checks/921.md was re-read at the end of scoring, it held v1 rows only. With no row for the v2 words: line 0 (new hook; sources only in the H5 note, FIFA21), line 2 (VAR arrived in the Champions League in February; no row, though sourced by UEFA and SI 3 Dec 2018), line 8 (2021 change and 'two years later'; FIFA21 only in the H5 note) and line 9 (new question). Lines 1, 3 and 7 use wording the v1 rows proposed or cover ('leaps on the touchline', 'After a long VAR check, the goal stood', 'under a new handball law'), but the rows still carry the v1 text. Lines 4, 5 and 6 are unchanged and have rows. No exact quotes are spoken. Nothing asks for likes, shares or follows. The hook and question fields match lines 0 and 9 word for word. Owner-taste check: pass (open loop, looped arc labelled, on the fixture thread).",
+  "fixes": [
+   "Hard rule: the fact-checker adds v2 rows for lines 0, 1, 2, 3, 7, 8 and 9 in docs/fact-checks/921.md, with the exact v2 wording and two sources each. Line 0/8: FIFA/IFAB 5 Mar 2021 plus SI 5 Mar 2021 or 90min; 'two years later' = Aug 2019 to 1 July 2021 in force. Line 2: UEFA newsid 2590744 plus SI 3 Dec 2018. Gate 2 passes once these rows exist (13/14).",
+   "S4 1 -> 2 (and a sharper payoff), recommended: put one more lesser-known fact into line 8. IFAB refused to review the law after the Jesus goal (Sky Sports 19 Aug 2019, Lukas Brud: 'I wouldn't say they are triggers for us to review the law'; SI 20 Aug 2019 'IFAB reject calls for handball rule review after VAR disallowed Man City winner'; FourFourTwo/PA). Line 8 -> 'Days later, the lawmakers refused to review it. In 2021, they changed it: a team-mate's accidental handball no longer rules out a goal. Today, City host Spurs again.' (27 words, +6). To keep the length margin, line 2 -> 'VAR was new to the Champions League.' (7 words, -3). New total 150 words, about 61.7 s with the card, under 65. Projected S4 2, S5 2, total 14/14. Needs fact rows for both changed lines.",
+   "Optional clarity: line 7 'The ball had brushed Aymeric Laporte's arm, under a new handball law.' reads as if the touch happened 'under' the law. Clearer at the same length: 'VAR rules it out under a new handball law. The ball had brushed Aymeric Laporte's arm.' (16 words)."
+  ],
+  "owner_verdict": null,
+  "projected_after_fixes": "Rows added only: 13/14, pass. Rows plus the line 8/line 2 swap: 14/14, pass.",
+  "note": "v2 re-run. Scored the '## v2' section of drafts/extras-2026-12-29/script-921-city-spurs-var.md (master, 27 Dec 2026) against owner-taste.md and SKILL.md step 1. Line 0 measured with PIL Helvetica Neue 84 px (regular, accent words bold, the 908-v5 rows_of logic) in a 930 px column: 4 rows for every accent choice tested ('VAR took two late City / winners against Spurs in / 2019. The rule behind / one was later changed.'); row 2 is 920 of 930 px, and an accented 'winners' or 'Spurs' only moves 'in' down (still 4 rows). Spoken words 147 by count (17/15/10/17/14/16/12/16/21/9). Evaluator opened: FIFA/IFAB release 5 Mar 2021 ('Accidental handball that leads to a team-mate scoring a goal ... will no longer be considered an offence', in force 1 July 2021); Sky Sports 19 Aug 2019 (IFAB secretary Lukas Brud: 'I wouldn't say they are triggers for us to review the law'); search results for SI 20 Aug 2019 'IFAB reject calls for handball rule review after VAR disallowed Man City winner', FourFourTwo/PA 'Gabriel Jesus handball controversy won't be a trigger for change, insists IFAB'; UEFA newsid 2590744 and SI 3 Dec 2018 (VAR in the Champions League from the round of 16, 12 Feb 2019). docs/fact-checks/921.md re-read at the end of scoring: still v1 rows only (118 lines).",
+  "outcome": "not posted yet (planned Sun 3 Jan 2027 12:00 UTC)."
+ },
+ {
+  "story": "920 (extra-920-wenger-replay, Wenger's replay and FIFA, Thu 31 Dec 2026)",
+  "gate": "1 pitch (v2.1, hook C)",
+  "date": "2026-12-27",
+  "scores": {
+   "P1": {
+    "score": 2,
+    "evidence": "Hook 'The injured player behind Wenger's famous replay scored in the rematch.' is one quotable 12-word shock line (share-test rule). Fans know Kanu, Overmars and Wenger's offer; Goal.com, arsenal.com AR2/AR3, playingfor90 and Pain in the Arsenal retellings never mention Morris's rematch goal, so a fan who knows the tie still says 'no way'. Owner-taste: plants 'how?' that a fan cannot answer; risk noted that it spends the twist on frame 0."
+   },
+   "P2": {
+    "score": 2,
+    "evidence": "Wenger and the 1999 fair-play replay: global name and moment (inside.fifa.com fr 2020 retells it)."
+   },
+   "P3": {
+    "score": 1,
+    "evidence": "Irony, not a full arc: the player whose injury started it scores in the rematch, but Sheffield United lose by the same 2-1 (IT24 'Same score, different result'). Consolation goal = partial triumph."
+   },
+   "P4": {
+    "score": 2,
+    "evidence": "Line 8 'Wenger's replay: true sportsmanship, or should Overmars's goal have stood?' is a two-sided verdict fans take sides on (share-test P4 rule, block still in evaluators.md). No longer ambiguous now the Hull line is out of the voice."
+   },
+   "P5": {
+    "score": 2,
+    "evidence": "Morris the injured player: IT15 ('an injury to their teenage midfielder Lee Morris'), IT23 ('so Lee Morris could receive treatment for an injury'), both re-opened by the evaluator 27 Dec; Goal.com, AR3, FIFA fr. Morris scored: IT24 re-opened ('Morris popped up to give the drama a final twist'; 'Goals: Morris 86') plus Wikipedia 1998-99 Arsenal and Sheffield United seasons (Morris 86'; cites Birmingham Post). 11v11 and weltfussball agree in search excerpts (403 to reader and curl). Second full outlet for the goal is Wikipedia: thin but uncontradicted except AI-generated Grokipedia."
+   }
+  },
+  "total": 9,
+  "bar": "8 of 10, with P1 at 2",
+  "pass": true,
+  "hard_rules": "Pass. Hook fact true (IT15, IT23, IT24, WK-A). Owner-taste check passed for the hook.",
+  "fixes": [
+   "Optional P3 -> 2 not available without changing the story; accept 1.",
+   "Fact-checker: append a v2 section to docs/fact-checks/920.md with the hook row (Morris injured: IT15, IT23, GL; Morris scored 86': IT24 + WK-A/WK-S; 11v11/weltfussball excerpts). If a second non-Wikipedia outlet for the goal is wanted, next route is the Sheffield Star/Yorkshire Post archive or a 1999 Times/Guardian match report via an allowed route."
+  ],
+  "owner_verdict": null
+ },
+ {
+  "story": "920 (extra-920-wenger-replay, Wenger's replay and FIFA, Thu 31 Dec 2026)",
+  "gate": "2 script (v2.1)",
+  "date": "2026-12-27",
+  "scores": {
+   "S1": {
+    "score": 2,
+    "evidence": "Line 0, 12 words, one fact, no figure, stated plainly. Measured at Helvetica Neue 84 px in a 930 px column: 4 rows in regular, bold and mixed bold (709/637/919/497 px with injured, player, scored, rematch bold), about 396 px tall inside the 1140-1600 area: at the 'three or four rows' limit, row 3 has 11 px spare. 'Behind' is fair: IT15 and IT23 say Kelly kicked the ball out because of Morris's injury, the chain that produced the replay; 'injured' carries the causal sense, not agency."
+   },
+   "S2": {
+    "score": 2,
+    "evidence": "Line 1 'Highbury, 1999. Sheffield United kick the ball out for their injured player...' starts in the moment. 24 words: longest line; watch caption pace."
+   },
+   "S3": {
+    "score": 2,
+    "evidence": "Every line is the replay thread; Hull/Gomez is now caption-only. Weakest line is 4 'Tickets for the rematch are half price.' (on thread, low function now the sell-out is gone; first cut if long), not a detour."
+   },
+   "S4": {
+    "score": 2,
+    "evidence": "FA agreed within an hour (IT23 + Dagbladet); half-price tickets (IT22 + History of Arsenal blog); FIFA queried the cup rules (IT22, IT23, WP excerpt); green light the night before (IT23 'last night' + Bruce 'decided on the night before the game', WP excerpt 'On Monday night'); Morris 86' (IT24 + WK-A)."
+   },
+   "S5": {
+    "score": 2,
+    "evidence": "Line 7 'Arsenal win again, two-one. Sheffield United's goal, four minutes from time? Lee Morris, the injured player.' ties word for word to the hook and adds the same-score twist and name/minute. Note: the hook already gave the twist, so the payoff confirms rather than surprises."
+   },
+   "S6": {
+    "score": 2,
+    "evidence": "'Behind Wenger's replay' told in lines 1-3; 'scored in the rematch' told in line 7."
+   },
+   "S7": {
+    "score": 1,
+    "evidence": "118 spoken words (same count method gives v1 139, matching its header; hyphenated two-one and kick-off as one word); under the 120-160 band. Fits under end_src 62.5 without a loop (about 45 s voice + gaps + 4 s card = about 53 s), so 1 not 0."
+   }
+  },
+  "total": 13,
+  "bar": "12 of 14, with S1 and S3 at 2",
+  "pass": true,
+  "hard_rules": "Pass in substance. hook and question fields match lines 0 and 8 exactly; no quote marks spoken; no asks. Every v2 fact traces to a docs/fact-checks/920.md row (written for v1), but the file has no v2 section: the exact v2 wordings of line 0 ('behind ... scored in the rematch'), line 6 ('only the night before kick-off') and line 7 ('four minutes from time') have no row of their own. Facts: line 0 = rows 1+7; line 6 = row 6 sources (IT23 'last night', WP excerpt 'Monday night'); line 7 = row 7/chip (Morris 86', 90-86 = 4).",
+  "fixes": [
+   "Before the owner sees it: fact-checker appends a v2 table to docs/fact-checks/920.md covering lines 0, 5 ('steps in, asking whether the cup rules even allow a replay'), 6 and 7 exactly as worded, plus caption 'That goal stood.' (Sky + ESPN 1-1).",
+   "S7 -> 2 (total 14): add 2+ words, e.g. line 4 'Arsenal halve ticket prices for the rematch.' (blog BL1 says Arsenal halved them; IT22 half price); or line 2 'Steve Bruce tries to take his team off the pitch.' (+2 words, IT15/AR3/WK-S) = 120.",
+   "Optional, 3 rows on frame 0: 'The injured man behind Wenger's replay scored in the rematch.' (drops 'famous'); measure again.",
+   "Flag for owner: the video no longer mentions the Boxing Day peg (caption only)."
+  ],
+  "owner_verdict": null
+ },
+ {
+  "story": "919 (extra-919-brighton, Brighton from Smith's miss to the top three, Tue 29 Dec 2026)",
+  "gate": "1 pitch (v2, hook B + 'Ninety minutes from non-league' question)",
+  "date": "2026-12-27",
+  "scores": {
+   "P1": {
+    "score": 2,
+    "evidence": "Unchanged hook B: 'Fourteen years after this miss, Brighton beat the drop with a worse goal difference. How?' Modern fans think it impossible; the answer (goals scored ranked before goal difference in the 1996-97 Football League: RSSSF Brighton 53-70 -17, Hereford 50-65 -15, 47 pts each; Wikipedia 1996-97 FL) is not in this week's headlines. Risks kept on record: older Brighton fans may know it, it is a rule curiosity (parked stricter P1 would cap at 1), and the hook is on 1997, not on this week's news (owner-taste rule 4), with the news only in line 8."
+   },
+   "P2": {
+    "score": 1,
+    "evidence": "Brighton are a Premier League club watched worldwide and third this week, but not a global name; 'And Smith must score' is an English memory (917 McClaren precedent)."
+   },
+   "P3": {
+    "score": 2,
+    "evidence": "Cup final miss and relegation 1983 -> bottom of the League, ground sold, docked two points -> survival on goals scored at Hereford -> 14 years without a permanent home -> the Amex 2011 -> third (ESPN, BBC, 27 Dec)."
+   },
+   "P4": {
+    "score": 2,
+    "evidence": "'Ninety minutes from non-league to third in the Premier League. Has any club come further?' invites fans to name their own club (Luton, Swansea 2003, Bournemouth 2009, Wigan, Wimbledon) and argue whether Brighton count, since they never actually dropped: the rubric's 2 ('invites people to name their own case'), share-test limit ended 28 Nov. It stays on the survival thread and is a question, not a claim."
+   },
+   "P5": {
+    "score": 2,
+    "evidence": "Hook fact in RSSSF 1996-97 and Wikipedia 1996-97 Football League (both opened by the evaluator on 27 Dec), plus WeAreBrighton p=3071 ('three less goals') and the Wikipedia club page."
+   }
+  },
+  "total": 9,
+  "bar": "8 of 10, with P1 at 2",
+  "pass": true,
+  "hard_rules": "Pass: the hook is true (47-47 on points, Brighton GD -17 v Hereford -15, Brighton up on 53 v 50 goals scored). The question's premise is true: one game decided it, a defeat would have taken Brighton out of the Football League (Wikipedia 1996-97 FL, Wikipedia Goldstone, FourFourTwo 2021, WeAreBrighton).",
+  "fixes": [
+   "None required for the gate.",
+   "Owner should know the two P1 risks before OK: older Brighton fans may know the goals-scored rule, and the hook sits on 1997 rather than this week's news (owner-taste rule 4). If the owner wants the news in the hook, it needs a new hook and a re-score."
+  ],
+  "projected_after_fixes": "9 (no change needed).",
+  "owner_verdict": null,
+  "note": "Scored script v2 (the '## v2' section of drafts/extras-2026-12-29/script-919-brighton.md, hook B) with owner-taste.md and SKILL.md step 1, 27 Dec 2026 about 06:45 UTC. Line 0 and the question measured with PIL Helvetica Neue 84 px in a 930 px column: line 0 4 rows ('Fourteen years after this' 908 px / 'miss, Brighton beat the' 872 / 'drop with a worse goal' 855 / 'difference. How?' 639); question 4 rows (widest 925 px). Words: 160 written, 163 spoken (1983, 1996, 1997 each said as two words). 918 ran 155 spoken words to 59.3 s (final.mp4), so v2 is about 61-62 s against sample 4's end_src 65. Evaluator opened: ESPN standings API and BBC table (Brighton 17 10 3 4 36 11 +25 33, 3rd), BBC Brighton fixtures and ESPN team schedule (next game Tottenham v Brighton 29 Dec 19:30Z), Wikipedia 1996-97 Football League raw ('Brighton need at least a draw to survive'; 'set to go down to the Conference'; Macclesfield replaced Hereford), Wikipedia Goldstone Ground raw, FourFourTwo 2021 ('Homeless, they were heading for non-league'), WeAreBrighton p=3071 ('the 1-1 draw they needed'). Rows v2-8 and v2-9 appended to docs/fact-checks/919.md. Every other v2 line matches a fact-checker row (rows 1-7 with the SOFTENED wordings adopted; row 8 'a new permanent home').",
+  "outcome": "not posted yet (planned Tue 29 Dec 2026 12:00 UTC)."
+ },
+ {
+  "story": "919 (extra-919-brighton, Brighton from Smith's miss to the top three, Tue 29 Dec 2026)",
+  "gate": "2 script (v2, hook B)",
+  "date": "2026-12-27",
+  "scores": {
+   "S1": {
+    "score": 2,
+    "evidence": "Open-loop question that passes the owner-taste check, one figure ('Fourteen'), 4 rows at 84 px in 930 px (limit 'three or four rows at most'), over the miss it names (frame 0 Smith shooting, Bailey diving)."
+   },
+   "S2": {
+    "score": 2,
+    "evidence": "Line 1: 'Wembley, 1983, the end of extra time. \"And Smith must score.\" Gary Bailey saves.' The moment itself, no build-up."
+   },
+   "S3": {
+    "score": 2,
+    "evidence": "Every line serves fall -> survival -> rise: replay and relegation (2), bottom and ground sold (3), protest and -2 (4), Hereford (5-6), exile (7), Amex and today (8), question (9). No side names (Bloom, Foster, helicopter cut)."
+   },
+   "S4": {
+    "score": 2,
+    "evidence": "3+ sourced lesser-known facts: pitch invasion docked two points (Irish Times 10 Dec 1996, Wikipedia, RSSSF); own goal then sub Reinelt (Wikipedia, WeAreBrighton, FFT); better goal difference still relegated on goals scored (RSSSF, Wikipedia, glaucus 1997); about 70 miles to Gillingham (Wikipedia, PL.com, FFT); 12 years at an athletics track (PL.com, Wikipedia)."
+   },
+   "S5": {
+    "score": 2,
+    "evidence": "Line 8 'Today, they're third in the Premier League, with a goal difference of plus twenty-five.' answers the hook's 'worse goal difference' (-17 in line 6's mini table -> +25), and line 9 'Ninety minutes from non-league' closes on the Hereford game the hook opened."
+   },
+   "S6": {
+    "score": 2,
+    "evidence": "'How?' is answered in line 6: level on points, Hereford's better goal difference, goals scored came first."
+   },
+   "S7": {
+    "score": 1,
+    "evidence": "160 written words, 163 spoken (years said in full), above the 120-160 band (918 precedent: 161 spoken scored 1). Timing is fine: about 61-62 s on 918's measured rate (155 spoken words = 59.3 s with the card) against end_src 65, no loop needed."
+   }
+  },
+  "total": 13,
+  "bar": "12 of 14, with S1 and S3 at 2",
+  "pass": true,
+  "hard_rules": "Pass. Every v2 line now has a fact-check row with two sources (rows 1-7 and 8 from the fact-checker with their softened wordings adopted word for word; v2-8 '+25' and v2-9 'ninety minutes from non-league' added by the evaluator 27 Dec). Quote 'And Smith must score' is verbatim apart from capital and stop (BBC archive via Yahoo; Wikipedia), no '!'. No asks. hook: and question: fields match line 0 and line 9 word for word.",
+  "fixes": [
+   "S7 -> 2 (optional, gate already passes at 13): cut 3+ spoken words without losing a fact, e.g. line 8 'with a goal difference of plus twenty-five' -> 'goal difference plus twenty-five' (-3) and line 7 'No ground, though:' -> 'No ground:' (-1): 159 spoken. Projected 14.",
+   "Before 12:00 UTC on 29 Dec: re-check 'third' and '+25' (ESPN or BBC plus one other) and that no fixture was moved before then; if either changed, line 8, the chip and the caption change and the line is re-voiced.",
+   "Gate 3 notes, not gate 2: the closing question is 4 rows at 84 px/930 px (check the card layout renders it cleanly); caption v2 says 'This Christmas they're third' but the voice says 'Today' (both fine on 29 Dec)."
+  ],
+  "projected_after_fixes": "14 with the S7 trim.",
+  "owner_verdict": null,
+  "note": "Scored script v2 (the '## v2' section of drafts/extras-2026-12-29/script-919-brighton.md, hook B) with owner-taste.md and SKILL.md step 1, 27 Dec 2026 about 06:45 UTC. Line 0 and the question measured with PIL Helvetica Neue 84 px in a 930 px column: line 0 4 rows ('Fourteen years after this' 908 px / 'miss, Brighton beat the' 872 / 'drop with a worse goal' 855 / 'difference. How?' 639); question 4 rows (widest 925 px). Words: 160 written, 163 spoken (1983, 1996, 1997 each said as two words). 918 ran 155 spoken words to 59.3 s (final.mp4), so v2 is about 61-62 s against sample 4's end_src 65. Evaluator opened: ESPN standings API and BBC table (Brighton 17 10 3 4 36 11 +25 33, 3rd), BBC Brighton fixtures and ESPN team schedule (next game Tottenham v Brighton 29 Dec 19:30Z), Wikipedia 1996-97 Football League raw ('Brighton need at least a draw to survive'; 'set to go down to the Conference'; Macclesfield replaced Hereford), Wikipedia Goldstone Ground raw, FourFourTwo 2021 ('Homeless, they were heading for non-league'), WeAreBrighton p=3071 ('the 1-1 draw they needed'). Rows v2-8 and v2-9 appended to docs/fact-checks/919.md. Every other v2 line matches a fact-checker row (rows 1-7 with the SOFTENED wordings adopted; row 8 'a new permanent home').",
+  "outcome": "not posted yet (planned Tue 29 Dec 2026 12:00 UTC)."
  }
 ]
