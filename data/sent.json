@@ -1914,6 +1914,31 @@
       "at": "2026-12-27T02:04:00.585Z",
       "detail": "thread 18125877695073489 (cards, Reel in reply, topic Football)",
       "story": "steven-gerrard-two-penalties-then-goodbye"
+    },
+    {
+      "number": 64,
+      "network": "facebook",
+      "status": "posted",
+      "at": "2026-12-28T00:03:54.038Z",
+      "detail": "posted reel 1824681995278007 (music: sports-documentary)",
+      "story": "super-depor-deportivo-champions-2000",
+      "reel": "5ca17b699765f4662e909ecfbc3b579b6c0e1ae1"
+    },
+    {
+      "number": 64,
+      "network": "instagram",
+      "status": "posted",
+      "at": "2026-12-28T00:03:54.038Z",
+      "detail": "reel media 18151725493598136",
+      "story": "super-depor-deportivo-champions-2000"
+    },
+    {
+      "number": 64,
+      "network": "threads",
+      "status": "posted",
+      "at": "2026-12-28T00:03:54.038Z",
+      "detail": "thread 17995939056094433 (cards, Reel in reply, topic Football)",
+      "story": "super-depor-deportivo-champions-2000"
     }
   ]
 }
