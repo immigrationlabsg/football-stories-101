@@ -1944,3 +1944,125 @@ the follower dates and the scoreboard's +10, unlisted verify warnings, the YouTu
 Round 2: ten fixed, two wording points left (the owner's OK line; madeForKids). Round 3 PASS. Not checked: the
 YouTube settings actually applied, the 061 and 056/059 causes (owner's login), the owner's own 18-19 Dec words (none in
 the repo), the evaluator's rho values and gate-gap count, audio beyond 089, three secondary benchmark pages.
+
+## 10-day factor review, 28 Dec 2026
+
+**First factor review since 18 Nov.** The runs of 28 Nov, 8 Dec and 18 Dec were each interrupted soon after they started
+and wrote nothing, so this one also catches up: `data/post-factors.json` gained 43 entries (030-043, 052, 054, 056,
+059-064, 070-080, 089-095, extras 910 and 911) and the 14 older entries had their empty fields filled. Extra 912 has no
+sent record or snapshot row, so it has no entry.
+
+**Method.** Instagram, Facebook and Threads: first daily snapshot at least 48 h after posting (49-86 h in practice). TikTok
+and YouTube views and likes: first `live.json` version at least 48 h after posting (`origin/live-stats` history, 48-73 h).
+YouTube % viewed and stayed-to-watch: Studio, lifetime to 26 Dec, read 28 Dec. No snapshot is missing 21-27 Dec, so no
+Audience report was run. Every Facebook Reel was matched to its local file by sha1 and its 0.3 s frame looked at;
+`sent.json` keeps no sha1 for the other networks (023 and 025 are known to have used a different file there).
+**Last 10** = the last 10 daily posts old enough to score: 059-063 and 089-093 (16-25 Dec). 094, 095 and 064 are too young.
+
+### The last 10, 48 h
+
+| Post | World-known / name in hook / first frame / length / paintings | IG reach, likes, skip | FB plays, likes | Threads | TikTok views, likes | YouTube views, likes | YT % viewed / stayed |
+|---|---|---|---|---|---|---|---|
+| 059 Greaves | no / yes / portrait / 60.7 s / 12 | 108, 0, 45.8% | 203, 1 | 12 | 265, 6 | 6, 0 | 87.9 / 37.5 (11 views) |
+| 060 Parma | no / yes / team photo / 61.0 / 9 | 107, 2, 40.6% | 197, 0 | 26 | 440, 16 | 833, 14 | 47.9 / 57.6 |
+| 061 Trezeguet | yes / yes / portrait / 61.2 / 15 | 109, 1, broken | 118, 0 | 36 | 154, 11 | 636, 9 | 44.2 / 59.6 |
+| 062 Rivaldo | yes / yes / event / 60.9 / 13 | 115, 1, 47.8% | 214, 1 | 4 | 304, 7 (1 share) | 385, 6 | 42.3 / 55.4 |
+| 063 Zlatan | yes / yes / portrait / 61.5 / 11 | 117, 1, 36.8% | 193, 1 | 0 | 693, 20 | 110, 0 | 56.8 / 55.8 |
+| 089 Shearer | no / yes / portrait / 60.9 / 10 | 120, 1, broken | 365, 2 | 0 | 365, 11 | 1,110, 8 | 60.5 / 68.9 |
+| 090 Van Nistelrooy | no / yes / action / 61.0 / 12 | 104, 0, broken | 143, 0 | 0 | 510, 18 | 731, 13 | 56.0 / 64.4 |
+| 091 Lampard | no / yes / portrait / 61.4 / 20 | 111, 1, 36.7% | 101, 0 | 12 | 484, 12 | 906, 13 | 59.0 / 63.3 |
+| 092 Owen | no / yes / portrait / 61.1 / 15 | 115, 1, 33.3% | 606, 0 | 0 | 557, 13 | 282, 7 | 45.0 / 62.9 |
+| 093 Speed | no / yes / two people / 61.0 / 10 | 114, 1, 26.1% | 466, 1 | 0 | 405, 9 | 1,052, 10 | 47.6 / 68.6 |
+| **Median** | | **112.5, 1, 36.8%** (7 posts) | **200, 0.5** | **2** | **422.5, 11.5** | **683.5, 8.5** | |
+
+"Broken": Instagram returned impossible skip or watch figures for 061, 089 and 090, so theirs are left out. Shares: one, on
+TikTok (062). No extras fell in this window. Over 3 times the median: only 092 on Facebook (606 plays against 200, no
+likes); Threads numbers are too small to use.
+
+- **Top 3: 060 Parma, 091 Lampard, 089 Shearer**, with 090 and 093 just behind. **Bottom 3: 059 Greaves, 062 Rivaldo,
+  061 Trezeguet.** Method: views and likes added up over the five networks, each ranked, the two ranks averaged. Ranking
+  inside each network instead gives 089, 060, 093 and 059, 061, 090, so only 060, 089, 059 and 061 hold both ways.
+  Totals are mostly TikTok and YouTube; on Instagram all ten are the same (104-120 reached, 0-2 likes).
+- **Clearest difference: Premier League stories held YouTube viewers better.** All five (089-093) kept 62.9-68.9% past the
+  first seconds, against 37.5-59.6% for the other five, and had more total views (median 1,614 against 1,053). But 060
+  Parma still came first, and the five ran on consecutive days, so timing could also explain it.
+- **No help in telling them apart:** a famous name in the hook (all ten have one), length (all about 61 s), music,
+  question hooks, paintings. A world-known event is in two of the bottom three and none of the top three.
+
+### No factor is "key" yet
+
+The rule is: in the top posts of this review *and* the last. A **world-known event** was in all three top posts last time (and
+in two of the bottom three), and is in none of the top three now. A **famous name in the hook** was in two of the top three
+last time and is in all three now, but it is in every bottom post here too, so it explains nothing.
+
+### All 54 scored posts since 8 Nov (extras included)
+
+This is where a pattern shows. Usual Instagram reach is 118. **Five Reels got past 3 times that: 908 Zidane (1,488), 910
+Henry (1,277), 037 Best v Maradona (1,209), 021 Denmark (1,101) and 034 Giroud (512).** Next were 070 McBurnie (301, but 12
+shares, the most since 021) and 028 Messi (235). What the five share:
+
+| | Broke out with it | Broke out without it | Chance of a gap this big by luck |
+|---|---|---|---|
+| Story about a national team or World Cup / Euros | 5 of 21 | 0 of 33 | 0.6% |
+| World-known event | 5 of 27 | 0 of 27 | 5% |
+| Reel under 60 s (the five ran 45-56 s) | 5 of 30 | 0 of 24 | 6% |
+
+- **The pattern has not worked since 25 Nov.** No Reel has broken out on Instagram since then, and none posted from 3 Dec
+  has passed 161 reached. National-team stories were as common after 2 Dec as before (9 of 23 posts, 12 of 31), yet all
+  nine stalled at 109-124. 054 Beckham and 079 Rossi had all three ingredients and reached 109 and 111.
+- World-known *and* under 60 s did thin out: 15 of the 31 posts to 2 Dec, 2 of the 23 since. Median length went from 55 s
+  to 61 s.
+- **So something other than the story may be holding Instagram back** (an account limit, or how it treats the account now).
+  That is why Account Status comes before any test below.
+- **Holding viewers isn't enough.** Skip improved (median 46.8% to 2 Dec, 42.2% since) while reach fell (124 to 114).
+- **YouTube:** 8 of 24 Reels of 60 s or more got under 400 views at 48 h, against 3 of 27 shorter ones (9% by luck). The
+  near-zeros (056, 059, 071) are all over 60 s, but so are several with about 1,000, so length alone isn't the cause.
+- **Caution:** these patterns were looked for after the results were in, across many factors, and length, subject and date
+  changed together. The labels are judgement, and the 0.6% leans on them: 037 is a two-career comparison that only touches
+  on the World Cup, and counting it as "not national team" makes it 4 of 20 against 1 of 34 (6%); 034 is half a club
+  story, and moving both gives 33%. Reasons to test, not findings.
+- 911 Ronaldo reached only 6 on Instagram with all three ingredients. It counts as "didn't break out", but looks more like a
+  delivery fault.
+- National-team set: 021, 025, 028-030, 034, 037, 038, 054, 056, 061, 063, 073-075, 079, 080, 907, 908, 910, 911.
+
+### How the networks differ
+
+- **Instagram:** stops at about 115 unless a story breaks out; the last ten all stopped.
+- **Facebook:** 101-606 plays, median 200, with next to no likes; the best two are the Newcastle stories (606, 466).
+- **Threads:** 0-36 views, no likes. No signal.
+- **TikTok:** 154-693 views and the most likes per post (median 11.5). It doesn't follow YouTube: 063 was best here and near
+  the bottom there.
+- **YouTube:** from 6 to 1,110 views, six of the ten above 600; Premier League stories held viewers best.
+- **Followers, 18 Nov to now:** Facebook 3 to **17**, Instagram 1 to **5**, Threads 0 to **0**, YouTube 8 to **35**, TikTok 0 to **3**.
+
+### Keep / test / drop (proposals; nothing changed)
+
+- **Keep:** the voiced split-layout style, full hook on frame 0, same-day Facebook posting. No evidence against them.
+- **Before any test: the owner looks at Instagram's Account Status** (below). If recommendations are limited, no story or
+  length test can work.
+- **Test first: Reels of 45-55 s for one week.** The five breakouts ran 45-56 s, and it could help YouTube as well as
+  Instagram. Suggested bar: YouTube median of 1,000 or more at 48 h with at most one Reel under 400, and Instagram skip no
+  worse than 46.7%.
+- **Test second: a national-team or World Cup / Euros moment most fans know, every day for one week,** told from its
+  lesser-known side (sharpens the postponed test 1). Second because nine such stories since 3 Dec did nothing. Suggested
+  bar: at least 2 of 7 Reels past 354 reached on Instagram (3 times usual), or at least 3 shares from at least 2 posts.
+- **Drop:** nothing on this evidence. The Boxing Day countdown is decided on Wed 30 Dec under test 4; here it had no breakout and
+  one share.
+- No Facebook-only test is proposed. Both tests change the Reel on every network, so before-and-after is the comparison.
+
+### Not verified, and routes tried
+
+- **Instagram Account Status (monthly check, due today): not read.** Routes tried: the Account Status address in the owner's
+  Chrome (page not found, and Instagram is signed out there). It needs the owner: Instagram app, Settings, Account Status.
+- **YouTube Studio:** `authuser=2` from the task file, 0 and 3 were refused; `authuser=1` worked. Studio ends 26 Dec, so its figures are
+  lifetime, not 48 h, and 059 rests on 11 views.
+- Snapshot times vary and 30 Nov and 7 Dec have none (known), so "48 h" is anywhere from 49 to 86 h (078 the oldest).
+- Painting counts are by eye, give or take 2. Feeling, shape, hook type and who-would-send-it are judgement.
+
+**Independent check, 28 Dec 2026.** A separate agent recomputed every number with its own scripts and looked at the first
+frame of all 43 new posted files. All recomputed numbers matched (Studio percentages could only be checked against the saved
+read). It found two wrong statements about the 18 Nov review, the missing point that national-team stories have also
+stalled since 25 Nov, over-strong wording, and small label errors in the factor file (022, 023, 033, 061, 092, 907). All are
+fixed above. It counted more paintings than the file for 039 (12, not 9) and 911 (20, not 16); a recount of the frames
+kept 9 and 16, because the extra ones are crops or repeats of the same painting. Its paintings count skipped nine entries
+(042, 056, 064, 071-075, 095).
