@@ -1,0 +1,263 @@
+
+> football-stories-101@0.1.0 scoreboard
+> tsx scripts/scoreboard.ts
+
+# Scoreboard
+
+Read: 2026-12-28T04:44:56.172Z. Snapshots in data/metrics: 47.
+First 2026-11-09, latest 2026-12-27 (read 2026-12-27T11:36:43.959Z).
+MISSING DAYS: 2026-11-30, 2026-12-07 (the report lists only the last 15 posts per network, so a gap must be caught up the next day).
+Scores: likes per post = Instagram likes + Facebook reactions + Threads likes for each story, scored at 48 h; shares per 1,000: Instagram reached, Facebook plays, Threads views (reposts + shares).
+Verdict uses the mean likes per post (as the baseline in the plan is a mean); the median is shown beside it. Followers are reported, never judged on one test week.
+
+## 10-day trial of the voiced style (baseline) [planned; 2026-11-08 to 2026-11-17]
+Change: Narration, music samples 3 and 4, a new picture every 2-3 s, about 45 s, no credits on the Reel (owner, 8 Nov 2026). The trial itself is the baseline for every test.
+Counted: The daily posts of 8-16 Nov 2026 (stories 020-028, 9 posts), at 08:00 Singapore on weekdays and 10:00 at weekends, whatever their format. The 17 Nov post (029) is too young and is not part of the baseline. Extras (stories 900-999, the 20:00 series, including 909) are excluded.
+Scored: 27 posts (9 of 9 counted stories).
+Baseline locked.
+
+| Score | This period |
+| --- | --- |
+| Stories scored | 9 |
+| Likes per post, all networks (mean / median) | 7.78 / 1 |
+| facebook: posts scored | 9 |
+| facebook: likes per post (mean / median) | 0.11 / 0 |
+| facebook: shares (total, posts with a share) | 0, 0 |
+| facebook: shares per 1,000 plays (pooled / median post) | 0 / 0 |
+| facebook: plays, median | 4 |
+| instagram: posts scored | 9 |
+| instagram: likes per post (mean / median) | 7.67 / 1 |
+| instagram: shares (total, posts with a share) | 25, 1 |
+| instagram: shares per 1,000 reached (pooled / median post) | 11.54 / 0 |
+| instagram: reach, median | 118 |
+| instagram: skip rate %, mean | 45.5 |
+| instagram: average watch s, mean | 16.9 |
+| threads: posts scored | 9 |
+| threads: likes per post (mean / median) | 0 / 0 |
+| threads: shares (total, posts with a share) | 0, 0 |
+| threads: shares per 1,000 views (pooled / median post) | 0 / 0 |
+| threads: views, median | 14 |
+
+Followers (reported; judged only on the 4-week trend):
+- facebook: 1 -> 3 (+2) from 2026-11-09 to 2026-11-17; 4-week trend: +8 over 28 days (2026-11-29 to 2026-12-27)
+- instagram: 0 -> 1 (+1) from 2026-11-09 to 2026-11-17; 4-week trend: +4 over 28 days (2026-11-29 to 2026-12-27)
+- threads: 0 -> 0 (+0) from 2026-11-09 to 2026-11-17; 4-week trend: +0 over 28 days (2026-11-29 to 2026-12-27)
+
+Outlier posts (reported always; one post never decides a test alone): story 021 with 49 likes (over 3 times the median of 1); story 025 with 6 likes (over 3 times the median of 1); story 028 with 10 likes (over 3 times the median of 1).
+
+## Share test: quotable shock-line hook + split-verdict closing (share-test) [ended; 2026-11-19 to 2026-11-28]
+Change: Two additions to the narrated-reel skill (SHARE-TEST-2026-11 blocks): (A) the hook is one quotable shock line; (B) the closing question is a split verdict. Topic choice and script structure unchanged.
+Counted: Every Reel posted 19-28 Nov whose script was written or rewritten from 18 Nov. 031, 911 and 032 were built earlier and count as 'before'. Daily stories counted by the scoreboard: 033-040 (21-28 Nov; 033-038 scripted 18-19 Nov, 035 re-picked as Leeds at Chelsea on 22 Nov; 039-040 count only if their Reels are built from the scripts rewritten after 18 Nov, which on 23 Nov were drafts in drafts/reels-2026-11-22 and uncommitted hook/question edits; if either goes out on its older script it counts as 'before' and this range is corrected before it is scored). Extras posted in the window under the same rule (912 Bodo/Glimt, 24 Nov; 913 if posted) are reported beside the daily posts from the snapshots and live.json, because the scoreboard keeps 900-999 out. Story range added at the 23 Nov review (the entry had none, so the scoreboard printed 'Nothing to score'); the rule, the change and the bar are unchanged.
+Scored: 24 posts (8 of 8 counted stories).
+
+| Score | This test | Baseline (trial 8-16 Nov) | before the change (028-032, 16-20 Nov) |
+| --- | --- | --- | --- |
+| Stories scored | 8 | 9 | 5 |
+| Likes per post, all networks (mean / median) | 10.25 / 3.5 | 7.78 / 1 | 6 / 4 |
+| facebook: posts scored | 8 | 9 | 5 |
+| facebook: likes per post (mean / median) | 1.13 / 1 | 0.11 / 0 | 2.40 / 1 |
+| facebook: shares (total, posts with a share) | 1, 1 | 0, 0 | 0, 0 |
+| facebook: shares per 1,000 plays (pooled / median post) | 0.38 / 0 | 0 / 0 | 0 / 0 |
+| facebook: plays, median | 249.5 | 4 | 193 |
+| instagram: posts scored | 8 | 9 | 5 |
+| instagram: likes per post (mean / median) | 9.13 / 2.5 | 7.67 / 1 | 3.60 / 2 |
+| instagram: shares (total, posts with a share) | 1, 1 | 25, 1 | 0, 0 |
+| instagram: shares per 1,000 reached (pooled / median post) | 0.41 / 0 | 11.54 / 0 | 0 / 0 |
+| instagram: reach, median | 127.5 | 118 | 125 |
+| instagram: skip rate %, mean | 44.7 | 45.5 | 41.0 |
+| instagram: average watch s, mean | 13.4 | 16.9 | 13.7 |
+| threads: posts scored | 8 | 9 | 5 |
+| threads: likes per post (mean / median) | 0 / 0 | 0 / 0 | 0 / 0 |
+| threads: shares (total, posts with a share) | 0, 0 | 0, 0 | 0, 0 |
+| threads: shares per 1,000 views (pooled / median post) | 0 / 0 | 0 / 0 | 0 / 0 |
+| threads: views, median | 6.5 | 14 | 58 |
+
+Followers (reported; judged only on the 4-week trend):
+- facebook: 3 -> 7 (+4) from 2026-11-18 to 2026-11-28; 4-week trend: +8 over 28 days (2026-11-29 to 2026-12-27)
+- instagram: 1 -> 1 (+0) from 2026-11-18 to 2026-11-28; 4-week trend: +4 over 28 days (2026-11-29 to 2026-12-27)
+- threads: 0 -> 0 (+0) from 2026-11-18 to 2026-11-28; 4-week trend: +0 over 28 days (2026-11-29 to 2026-12-27)
+
+Split by format (this period):
+| Format | Stories | Likes per post (mean) | Shares (all networks) |
+| --- | --- | --- | --- |
+| comparison | 3 | 22.33 | 1 |
+| legendary-xi | 1 | 4 | 0 |
+| regular | 4 | 2.75 | 1 |
+
+Outlier posts (reported always; one post never decides a test alone): story 034 with 18 likes (over 3 times the median of 3.5); story 037 with 46 likes (over 3 times the median of 3.5).
+
+Bar:
+Early signs (explain, never decide alone): Instagram reach (median) 127.5 vs 118 (better); skip rate % 44.7 vs 45.5 (better); average watch s 13.4 vs 16.9 (worse)
+Verdict (for the master session to confirm; a post over 3 times the median never decides alone): NO MACHINE VERDICT: this bar is written as text, so no part of it was scored here; read it by hand against the figures above.
+
+## Test 1: story pick by feeling (test-1) [postponed; 2026-11-23 to 2026-11-29]
+Change: Every daily post (stories, comparisons, quiz) chosen for awe, outrage or an absurd paradox, with a name fans know. The writer tags each story's feeling.
+Counted: All 7 daily posts of 23-29 Nov (stories 035-041) at 08:00 (10:00 at weekends), whatever their format. Extras (900-999, the 20:00 series; 909 exists since 9 Nov) do not count.
+Scored: 21 posts (7 of 7 counted stories).
+
+| Score | This test | Baseline (trial 8-16 Nov) | the week before (16-22 Nov) |
+| --- | --- | --- | --- |
+| Stories scored | 7 | 9 | 7 |
+| Likes per post, all networks (mean / median) | 9 / 3 | 7.78 / 1 | 7 / 4 |
+| facebook: posts scored | 7 | 9 | 7 |
+| facebook: likes per post (mean / median) | 0.86 / 1 | 0.11 / 0 | 2.14 / 1 |
+| facebook: shares (total, posts with a share) | 1, 1 | 0, 0 | 0, 0 |
+| facebook: shares per 1,000 plays (pooled / median post) | 0.60 / 0 | 0 / 0 | 0 / 0 |
+| facebook: plays, median | 217 | 4 | 206 |
+| instagram: posts scored | 7 | 9 | 7 |
+| instagram: likes per post (mean / median) | 8.14 / 2 | 7.67 / 1 | 4.86 / 2 |
+| instagram: shares (total, posts with a share) | 0, 0 | 25, 1 | 1, 1 |
+| instagram: shares per 1,000 reached (pooled / median post) | 0 / 0 | 11.54 / 0 | 0.73 / 0 |
+| instagram: reach, median | 122 | 118 | 127 |
+| instagram: skip rate %, mean | 48.3 | 45.5 | 40 |
+| instagram: average watch s, mean | 12.7 | 16.9 | 14.1 |
+| threads: posts scored | 7 | 9 | 7 |
+| threads: likes per post (mean / median) | 0 / 0 | 0 / 0 | 0 / 0 |
+| threads: shares (total, posts with a share) | 0, 0 | 0, 0 | 0, 0 |
+| threads: shares per 1,000 views (pooled / median post) | 0 / 0 | 0 / 0 | 0 / 0 |
+| threads: views, median | 7 | 14 | 22 |
+
+Followers (reported; judged only on the 4-week trend):
+- facebook: 4 -> 9 (+5) from 2026-11-22 to 2026-11-29; 4-week trend: +8 over 28 days (2026-11-29 to 2026-12-27)
+- instagram: 1 -> 1 (+0) from 2026-11-22 to 2026-11-29; 4-week trend: +4 over 28 days (2026-11-29 to 2026-12-27)
+- threads: 0 -> 0 (+0) from 2026-11-22 to 2026-11-29; 4-week trend: +0 over 28 days (2026-11-29 to 2026-12-27)
+
+Split by format (this period):
+| Format | Stories | Likes per post (mean) | Shares (all networks) |
+| --- | --- | --- | --- |
+| comparison | 2 | 24.50 | 0 |
+| legendary-xi | 1 | 4 | 0 |
+| regular | 4 | 2.50 | 1 |
+
+Outlier posts (reported always; one post never decides a test alone): story 037 with 46 likes (over 3 times the median of 3).
+
+Bar:
+- likes per post: FAIL: 9 vs 7.78 in the baseline (+16%; bar +30%, needs more than 10.11)
+- shares: FAIL: 1 shares from 1 different stories; per 1,000 facebook 0.60 vs 0, instagram 0 vs 11.54, threads 0 vs 0; the bar needs at least 3 shares from 2+ different stories and there are 1 from 1
+Early signs (explain, never decide alone): Instagram reach (median) 122 vs 118 (better); skip rate % 48.3 vs 45.5 (worse); average watch s 12.7 vs 16.9 (worse)
+Without the outlier post(s) (story 037):
+- likes per post: FAIL: 2.83 vs 7.78 in the baseline (-64%; bar +30%, needs more than 10.11)
+- shares: FAIL: 1 shares from 1 different stories; per 1,000 facebook 0.68 vs 0, instagram 0 vs 11.54, threads 0 vs 0; the bar needs at least 3 shares from 2+ different stories and there are 1 from 1
+Verdict (for the master session to confirm; a post over 3 times the median never decides alone): DROP: misses on every part of the bar.
+
+## Test 2: first 3 seconds (test-2) [postponed; 2026-11-30 to 2026-12-06]
+Change: Test 1's change stays in (per the lag rule) unless dropped on 2 Dec. Rotate the opening line by day: a true 'most/only' fact, the result first, or a question (2-3 days each). Each story carries an `opening` tag.
+Counted: All 7 daily posts of 30 Nov - 6 Dec (stories 042-048), whatever their format. Confirmed at the 16 Nov review against the story files: 042 dated 30 Nov to 048 dated 6 Dec, one a day, no gaps. Extras (900-999, the 20:00 series; 909 exists since 9 Nov) do not count.
+Scored: 6 posts (2 of 7 counted stories; not posted yet (or not in any snapshot): 044, 045, 046, 047, 048).
+
+| Score | This test | Baseline (trial 8-16 Nov) | the week before (23-29 Nov, test 1) |
+| --- | --- | --- | --- |
+| Stories scored | 2 | 9 | 7 |
+| Likes per post, all networks (mean / median) | 3 / 3 | 7.78 / 1 | 9 / 3 |
+| facebook: posts scored | 2 | 9 | 7 |
+| facebook: likes per post (mean / median) | 2.50 / 2.5 | 0.11 / 0 | 0.86 / 1 |
+| facebook: shares (total, posts with a share) | 0, 0 | 0, 0 | 1, 1 |
+| facebook: shares per 1,000 plays (pooled / median post) | 0 / 0 | 0 / 0 | 0.60 / 0 |
+| facebook: plays, median | 204 | 4 | 217 |
+| instagram: posts scored | 2 | 9 | 7 |
+| instagram: likes per post (mean / median) | 0.50 / 0.5 | 7.67 / 1 | 8.14 / 2 |
+| instagram: shares (total, posts with a share) | 0, 0 | 25, 1 | 0, 0 |
+| instagram: shares per 1,000 reached (pooled / median post) | 0 / 0 | 11.54 / 0 | 0 / 0 |
+| instagram: reach, median | 122.5 | 118 | 122 |
+| instagram: skip rate %, mean | 44.0 | 45.5 | 48.3 |
+| instagram: average watch s, mean | 12.1 | 16.9 | 12.7 |
+| threads: posts scored | 2 | 9 | 7 |
+| threads: likes per post (mean / median) | 0 / 0 | 0 / 0 | 0 / 0 |
+| threads: shares (total, posts with a share) | 0, 0 | 0, 0 | 0, 0 |
+| threads: shares per 1,000 views (pooled / median post) | 0 / 0 | 0 / 0 | 0 / 0 |
+| threads: views, median | 47 | 14 | 7 |
+
+Followers (reported; judged only on the 4-week trend):
+- facebook: 9 -> 11 (+2) from 2026-11-29 to 2026-12-06; 4-week trend: +8 over 28 days (2026-11-29 to 2026-12-27)
+- instagram: 1 -> 1 (+0) from 2026-11-29 to 2026-12-06; 4-week trend: +4 over 28 days (2026-11-29 to 2026-12-27)
+- threads: 0 -> 0 (+0) from 2026-11-29 to 2026-12-06; 4-week trend: +0 over 28 days (2026-11-29 to 2026-12-27)
+
+Split by format (this period):
+| Format | Stories | Likes per post (mean) | Shares (all networks) |
+| --- | --- | --- | --- |
+| comparison | 1 | 5 | 0 |
+| regular | 1 | 1 | 0 |
+
+Outlier posts (reported always; one post never decides a test alone): none.
+
+Verdict: NOT ENOUGH DATA (scored 2 of 7 counted stories; not posted yet (or not in any snapshot): 044, 045, 046, 047, 048).
+
+## Test 3: Threads text takes (test-3) [postponed; 2026-12-07 to 2026-12-13]
+Change: Threads only: one short text take a day on that day's football news, one topic tag, each with a fact-check entry; card posts continue. Facebook and Instagram stay as controls.
+Counted: Threads posts of 7-13 Dec: the 7 daily card posts (stories 049-055) and the daily text takes (Threads posts with no story number, posted inside the week). Checked at the 16 Nov review: 049 (7 Dec) to 054 (12 Dec) exist with the right dates; 055 (13 Dec) is not written yet, so confirm it when built and correct this entry before 7 Dec. Instagram and Facebook are shown only as controls.
+Scored: 2 posts (2 of 7 counted stories; not posted yet (or not in any snapshot): 049, 050, 051, 053, 055).
+
+| Score | This test | Baseline (trial 8-16 Nov) | the week before (30 Nov - 6 Dec) |
+| --- | --- | --- | --- |
+| Stories scored | 2 | 9 | 2 |
+| Likes per post, all networks (mean / median) | 0 / 0 | 7.78 / 1 | 0 / 0 |
+| threads: posts scored | 2 | 9 | 2 |
+| threads: likes per post (mean / median) | 0 / 0 | 0 / 0 | 0 / 0 |
+| threads: shares (total, posts with a share) | 0, 0 | 0, 0 | 0, 0 |
+| threads: shares per 1,000 views (pooled / median post) | 0 / 0 | 0 / 0 | 0 / 0 |
+| threads: views, median | 16 | 14 | 47 |
+(previous period: not posted yet (or not in any snapshot): 044, 045, 046, 047, 048)
+
+Followers (reported; judged only on the 4-week trend):
+- facebook: 11 -> 12 (+1) from 2026-12-06 to 2026-12-13; 4-week trend: +8 over 28 days (2026-11-29 to 2026-12-27)
+- instagram: 1 -> 1 (+0) from 2026-12-06 to 2026-12-13; 4-week trend: +4 over 28 days (2026-11-29 to 2026-12-27)
+- threads: 0 -> 0 (+0) from 2026-12-06 to 2026-12-13; 4-week trend: +0 over 28 days (2026-11-29 to 2026-12-27)
+
+Split by format (this period):
+| Format | Stories | Likes per post (mean) | Shares (all networks) |
+| --- | --- | --- | --- |
+| comparison | 1 | 0 | 0 |
+| legendary-xi | 1 | 0 | 0 |
+
+Outlier posts (reported always; one post never decides a test alone): none.
+
+Verdict: NOT ENOUGH DATA (scored 2 of 7 counted stories; not posted yet (or not in any snapshot): 049, 050, 051, 053, 055).
+
+## Test 4: Countdown to Boxing Day (test-4) [running; 2026-12-17 to 2026-12-26]
+Change: 'Day 1/10' to 'Day 10/10' countdown to Boxing Day on the 10 daily stories. Comparisons and the quiz pause for those 10 days. The one 10-day test (an exception to Monday-Sunday).
+Counted: All 10 daily posts of 17-26 Dec, series 'Countdown to Boxing Day', seriesOrder 1-10: 060 (17 Dec), 061 (18), 062 (19), 063 (20), 089 (21), 090 (22), 091 (23), 092 (24), 093 (25), 094 (26). Set at the 21 Dec review, four days into the test and after five of the ten had posted (see correction21Dec). Extras (900-999, the 20:00 series) do not count. History: the first numbers (059-068, then 060-069) and the compare window (049-058) assumed one story a day from 020 with no gaps; corrected on 12 Dec (counted), 14 Dec (compare window) and 21 Dec (counted, after the owner's 18-19 Dec festive change).
+Scored: 27 posts (9 of 10 counted stories; posted but no score at the scoring age yet: 094).
+  not scored: facebook 2636110250149257 (story 94): too young (33.6 h at the latest snapshot)
+  not scored: instagram 18161468632460420 (story 94): too young (33.6 h at the latest snapshot)
+  not scored: threads 17939865756145300 (story 94): too young (33.6 h at the latest snapshot)
+
+| Score | This test | Baseline (trial 8-16 Nov) | the 10 days before (7-16 Dec: 075, 076, 079, 052, 077, 054, 078, 056, 080, 059) |
+| --- | --- | --- | --- |
+| Stories scored | 9 | 9 | 10 |
+| Likes per post, all networks (mean / median) | 1.56 / 2 | 7.78 / 1 | 1.60 / 1 |
+| facebook: posts scored | 9 | 9 | 10 |
+| facebook: likes per post (mean / median) | 0.56 / 0 | 0.11 / 0 | 0.70 / 1 |
+| facebook: shares (total, posts with a share) | 0, 0 | 0, 0 | 0, 0 |
+| facebook: shares per 1,000 plays (pooled / median post) | 0 / 0 | 0 / 0 | 0 / 0 |
+| facebook: plays, median | 197 | 4 | 207 |
+| instagram: posts scored | 9 | 9 | 10 |
+| instagram: likes per post (mean / median) | 1 / 1 | 7.67 / 1 | 0.90 / 1 |
+| instagram: shares (total, posts with a share) | 0, 0 | 25, 1 | 0, 0 |
+| instagram: shares per 1,000 reached (pooled / median post) | 0 / 0 | 11.54 / 0 | 0 / 0 |
+| instagram: reach, median | 114 | 118 | 112 |
+| instagram: skip rate %, mean | 42.6 | 45.5 | 43.2 |
+| instagram: average watch s, mean | 25.9 | 16.9 | 12.9 |
+| threads: posts scored | 9 | 9 | 10 |
+| threads: likes per post (mean / median) | 0 / 0 | 0 / 0 | 0 / 0 |
+| threads: shares (total, posts with a share) | 0, 0 | 0, 0 | 0, 0 |
+| threads: shares per 1,000 views (pooled / median post) | 0 / 0 | 0 / 0 | 0 / 0 |
+| threads: views, median | 0 | 14 | 11 |
+
+Followers (reported; judged only on the 4-week trend):
+- facebook: 13 -> 15 (+2) from 2026-12-16 to 2026-12-26; 4-week trend: +8 over 28 days (2026-11-29 to 2026-12-27)
+- instagram: 3 -> 5 (+2) from 2026-12-16 to 2026-12-26; 4-week trend: +4 over 28 days (2026-11-29 to 2026-12-27)
+- threads: 0 -> 0 (+0) from 2026-12-16 to 2026-12-26; 4-week trend: +0 over 28 days (2026-11-29 to 2026-12-27)
+
+Split by format (this period):
+| Format | Stories | Likes per post (mean) | Shares (all networks) |
+| --- | --- | --- | --- |
+| legendary-xi | 2 | 1.50 | 0 |
+| regular | 7 | 1.57 | 0 |
+
+Outlier posts (reported always; one post never decides a test alone): none.
+
+Verdict: NOT ENOUGH DATA (scored 9 of 10 counted stories; posted but no score at the scoring age yet: 094).
+
+## Test 5: re-test the best kept change (test-5) [planned; dates not set]
+Change: Re-test the best kept change against the newest idea from the weekly research (January 2027). Stops us keeping something that only worked once.
+Not scheduled yet: no counted stories in the register. Nothing to score.

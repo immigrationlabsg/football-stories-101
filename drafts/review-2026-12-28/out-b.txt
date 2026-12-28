@@ -1,0 +1,49 @@
+## extras (story>=900) in snapshots, posted 21-27 Dec, and any post >=900 any time since 14 Dec
+story None posts since 21 Dec: [('facebook', '1419297047928388_122117979225522790', '21 Dec 00:00Z'), ('facebook', '1419297047928388_122118162459522790', '22 Dec 00:00Z'), ('facebook', '1419297047928388_122118490683522790', '23 Dec 00:00Z'), ('facebook', '1419297047928388_122118789135522790', '24 Dec 00:00Z'), ('facebook', '1419297047928388_122119017525522790', '25 Dec 00:00Z'), ('facebook', '1419297047928388_122119204281522790', '26 Dec 02:00Z'), ('facebook', '1419297047928388_122119533669522790', '27 Dec 02:00Z')]
+
+## shares: obs history of posts with any share, and whether the count changed on/after 21 Dec
+instagram 21 18150337945567737 posted 09 Nov first nonzero ('2026-11-10', 25) last ('2026-11-18', 25)
+instagram 910 17980041387177990 posted 18 Nov first nonzero ('2026-11-19', 1) last ('2026-12-02', 1)
+instagram 34 18092125805694389 posted 22 Nov first nonzero ('2026-11-22', 1) last ('2026-12-06', 1)
+facebook 35 1095553326848475 posted 23 Nov first nonzero ('2026-11-23', 1) last ('2026-12-27', 1)
+facebook None 1419297047928388_122112090357522790 posted 23 Nov first nonzero ('2026-11-23', 1) last ('2026-12-08', 1)
+instagram 70 18034025873906268 posted 02 Dec first nonzero ('2026-12-03', 12) last ('2026-12-16', 12)
+facebook 72 1668195904754132 posted 04 Dec first nonzero ('2026-12-04', 1) last ('2026-12-27', 1)
+facebook None 1419297047928388_122114384649522790 posted 04 Dec first nonzero ('2026-12-04', 1) last ('2026-12-18', 1)
+
+## sent.json social entries with story>=900 in detail since 21 Dec: [{'number': 89, 'network': 'facebook', 'status': 'posted', 'at': '2026-12-21T00:03:04.951Z', 'detail': 'posted reel 1227643709935738 (music: cinematic-trailer)', 'story': 'alan-shearer-the-boxing-day-knee', 'reel': 'c124e1227ba70b7ed3c4070b35b3b43880ef0fe3'}, {'number': 89, 'network': 'instagram', 'status': 'posted', 'at': '2026-12-21T00:03:04.951Z', 'detail': 'reel media 17999955252099913', 'story': 'alan-shearer-the-boxing-day-knee'}, {'number': 89, 'network': 'threads', 'status': 'posted', 'at': '2026-12-21T00:03:04.951Z', 'detail': 'thread 18120134267590144 (cards, Reel in reply, topic Football)', 'story': 'alan-shearer-the-boxing-day-knee'}, {'number': 90, 'network': 'instagram', 'status': 'posted', 'at': '2026-12-22T00:03:00.577Z', 'detail': 'reel media 18120385922166517', 'story': 'ruud-van-nistelrooy-christmas-2001-miracle'}, {'number': 91, 'network': 'instagram', 'status': 'posted', 'at': '2026-12-23T00:02:53.311Z', 'detail': 'reel media 18173132425419290', 'story': 'frank-lampard-the-christmas-chelsea-stopped-conceding'}, {'number': 91, 'network': 'threads', 'status': 'posted', 'at': '2026-12-23T00:02:53.311Z', 'detail': 'thread 18094541588276548 (cards, Reel in reply, topic Football)', 'story': 'frank-lampard-the-christmas-chelsea-stopped-conceding'}, {'number': 92, 'network': 'facebook', 'status': 'posted', 'at': '2026-12-24T00:02:47.249Z', 'detail': 'posted reel 2285892438662898 (music: sports-documentary)', 'story': 'michael-owen-newcastle-five-goals-record-signing', 'reel': '4e7d4f9af6279bc22d6085d3a1e5681fb2b57878'}, {'number': 92, 'network': 'instagram', 'status': 'posted', 'at': '2026-12-24T00:02:47.249Z', 'detail': 'reel media 18123398503990660', 'story': 'michael-owen-newcastle-five-goals-record-signing'}, {'number': 92, 'network': 'threads', 'status': 'posted', 'at': '2026-12-24T00:02:47.249Z', 'detail': 'thread 18084948698735787 (cards, Reel in reply, topic Football)', 'story': 'michael-owen-newcastle-five-goals-record-signing'}, {'number': 93, 'network': 'facebook', 'status': 'posted', 'at': '2026-12-25T00:02:34.593Z', 'detail': 'posted reel 2260686251491133 (music: cinematic-trailer)', 'story': 'gary-speed-the-man-newcastle-couldnt-replace', 'reel': '7c8a5529dee3e74bb28dbc24f114103520761ed2'}, {'number': 93, 'network': 'instagram', 'status': 'posted', 'at': '2026-12-25T00:02:34.593Z', 'detail': 'reel media 18079905362751145', 'story': 'gary-speed-the-man-newcastle-couldnt-replace'}, {'number': 93, 'network': 'threads', 'status': 'posted', 'at': '2026-12-25T00:02:34.593Z', 'detail': 'thread 18125086912994259 (cards, Reel in reply, topic Football)', 'story': 'gary-speed-the-man-newcastle-couldnt-replace'}, {'number': 94, 'network': 'facebook', 'status': 'posted', 'at': '2026-12-26T02:02:57.837Z', 'detail': 'posted reel 2636110250149257 (music: sports-documentary)', 'story': 'harry-kewell-leeds-top-of-the-league-2000', 'reel': 'f5d9969b2da9c8aba2587c9f31a499ad1d419c17'}, {'number': 94, 'network': 'threads', 'status': 'posted', 'at': '2026-12-26T02:02:57.837Z', 'detail': 'thread 17939865756145300 (cards, Reel in reply, topic Football)', 'story': 'harry-kewell-leeds-top-of-the-league-2000'}, {'number': 95, 'network': 'facebook', 'status': 'posted', 'at': '2026-12-27T02:04:00.585Z', 'detail': 'posted reel 2086825292244433 (music: cinematic-trailer)', 'story': 'steven-gerrard-two-penalties-then-goodbye', 'reel': '6eb13da4457d6d3cde1bbc19e65fb849f8114aa9'}, {'number': 95, 'network': 'instagram', 'status': 'posted', 'at': '2026-12-27T02:04:00.585Z', 'detail': 'reel media 18114200762298408', 'story': 'steven-gerrard-two-penalties-then-goodbye'}, {'number': 95, 'network': 'threads', 'status': 'posted', 'at': '2026-12-27T02:04:00.585Z', 'detail': 'thread 18125877695073489 (cards, Reel in reply, topic Football)', 'story': 'steven-gerrard-two-penalties-then-goodbye'}, {'number': 64, 'network': 'facebook', 'status': 'posted', 'at': '2026-12-28T00:03:54.038Z', 'detail': 'posted reel 1824681995278007 (music: sports-documentary)', 'story': 'super-depor-deportivo-champions-2000', 'reel': '5ca17b699765f4662e909ecfbc3b579b6c0e1ae1'}, {'number': 64, 'network': 'instagram', 'status': 'posted', 'at': '2026-12-28T00:03:54.038Z', 'detail': 'reel media 18151725493598136', 'story': 'super-depor-deportivo-champions-2000'}, {'number': 64, 'network': 'threads', 'status': 'posted', 'at': '2026-12-28T00:03:54.038Z', 'detail': 'thread 17995939056094433 (cards, Reel in reply, topic Football)', 'story': 'super-depor-deportivo-champions-2000'}]
+
+## watch-time oddity: IG avg watch s for 089,090 and others (mean s) vs reel length
+89 [('2026-12-21', 67.6, 131, 120), ('2026-12-22', 67.6, 131, 120), ('2026-12-23', 67.6, 131, 120), ('2026-12-24', 67.6, 131, 120), ('2026-12-25', 67.6, 131, 120), ('2026-12-26', 67.6, 131, 120), ('2026-12-27', 67.6, 131, 120)]
+90 [('2026-12-22', 83.7, 118, 103), ('2026-12-23', 83.7, 118, 104), ('2026-12-24', 83.7, 118, 104), ('2026-12-25', 83.7, 118, 104), ('2026-12-26', 83.7, 118, 104), ('2026-12-27', 83.7, 118, 104)]
+91 [('2026-12-23', 13.0, 119, 110), ('2026-12-24', 13.0, 119, 111), ('2026-12-25', 13.0, 119, 111), ('2026-12-26', 13.0, 119, 111), ('2026-12-27', 13.0, 119, 111)]
+92 [('2026-12-24', 11.9, 130, 115), ('2026-12-25', 11.9, 130, 115), ('2026-12-26', 11.9, 130, 115), ('2026-12-27', 11.9, 130, 115)]
+93 [('2026-12-25', 20.0, 131, 113), ('2026-12-26', 20.3, 132, 114), ('2026-12-27', 20.3, 132, 114)]
+
+live.json read_at 2026-12-28T04:32:52.017Z
+
+## TikTok / YouTube lifetime (NOT 48h scores)
+story | posted | age h at read | TT views/likes/shares/comments | YT views/likes/comments | YT title
+056 | 2026-12-14T00:06:40.000Z | 340.4 | 256/12/0/0 | 8/0/0 | Cameroon 1 Argentina 0
+080 | 2026-12-15T00:05:56.000Z | 316.4 | 645/12/0/0 | 447/7/0 | Christian Eriksen
+059 | 2026-12-16T00:05:51.000Z | 292.5 | 270/6/0/0 | 12/0/0 | Greaves v Kaká
+060 | 2026-12-17T00:05:35.000Z | 268.5 | 443/16/0/0 | 865/14/0 | Parma
+061 | 2026-12-18T00:06:05.000Z | 244.4 | 157/11/0/0 | 681/9/1 | France
+062 | 2026-12-19T02:05:43.000Z | 218.5 | 310/7/1/0 | 410/6/0 | Rivaldo v Valencia
+063 | 2026-12-20T02:05:26.000Z | 194.5 | 696/20/0/0 | 120/0/0 | Zlatan Ibrahimović
+089 | 2026-12-21T00:05:31.000Z | 172.5 | 370/11/0/0 | 1167/9/0 | Alan Shearer
+090 | 2026-12-22T00:05:08.000Z | 148.5 | 515/18/0/0 | 762/13/0 | Ruud van Nistelrooy
+091 | 2026-12-23T00:05:22.000Z | 124.5 | 486/12/0/0 | 970/13/0 | Frank Lampard
+092 | 2026-12-24T00:05:07.000Z | 100.5 | 557/13/0/0 | 330/7/0 | Michael Owen
+093 | 2026-12-25T00:04:34.000Z | 76.5 | 406/9/0/0 | 1054/10/0 | Gary Speed
+094 | 2026-12-26T02:05:30.000Z | 50.5 | 93/1/0/0 | 743/8/0 | Harry Kewell
+095 | 2026-12-27T02:06:21.000Z | 26.4 | 506/12/0/0 | 546/6/0 | Steven Gerrard
+
+YouTube near-zeros (<=15 views) among posts since 30 Nov:
+56 2026-12-14 8 0 'Cameroon 1 Argentina 0'
+59 2026-12-16 12 0 'Greaves v Kaká'
+64 2026-12-28 11 0 'Super Depor'
+all YT views since 14 Dec: [(56, 8), (59, 12), (60, 865), (61, 681), (62, 410), (63, 120), (64, 11), (80, 447), (89, 1167), (90, 762), (91, 970), (92, 330), (93, 1054), (94, 743), (95, 546)]
+YT titles with "#shorts": []
+any shares>0 live.json: [('tiktok', 62, 1, '2026-12-19'), ('tiktok', 70, 1, '2026-12-02'), ('tiktok', 41, 1, '2026-11-29')]
+TT counts 30 YT 22 tiktok followers 3 yt 35

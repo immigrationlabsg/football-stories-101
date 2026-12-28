@@ -1,0 +1,130 @@
+Snapshots 47 latest 2026-12-27 2026-12-27T11:36:43.959Z
+
+## read times, 20-27 Dec
+2026-12-20 2026-12-20T10:35:52.155Z
+2026-12-21 2026-12-21T12:35:18.154Z
+2026-12-22 2026-12-22T12:25:03.016Z
+2026-12-23 2026-12-23T11:59:33.375Z
+2026-12-24 2026-12-24T12:07:50.392Z
+2026-12-25 2026-12-25T11:56:13.290Z
+2026-12-26 2026-12-26T11:26:43.693Z
+2026-12-27 2026-12-27T11:36:43.959Z
+
+## Per post (first snapshot >=48h)
+### this week
+- 089 instagram posted 21 Dec 00:01Z; SCORED 2026-12-23 age 60.0h: likes 1 shares 0 saves 0 reach/plays/views den 120 (views 131) skip 27.7 watch_s 67.6 | shares/1000 0.0 likes/1000 8.33
+- 089 facebook posted 21 Dec 00:03Z; SCORED 2026-12-23 age 59.9h: likes 2 shares 0 saves None reach/plays/views den 365 (views 365) skip None watch_s 9.5 | shares/1000 0.0 likes/1000 None
+- 089 threads posted 21 Dec 00:02Z; SCORED 2026-12-23 age 60.0h: likes 0 shares 0 saves None reach/plays/views den 0 (views 0) skip None watch_s None | shares/1000 None likes/1000 None
+- 090 instagram posted 22 Dec 00:01Z; SCORED 2026-12-24 age 60.1h: likes 0 shares 0 saves 0 reach/plays/views den 104 (views 118) skip 34.6 watch_s 83.7 | shares/1000 0.0 likes/1000 0.0
+- 090 facebook posted 22 Dec 00:03Z; SCORED 2026-12-24 age 60.1h: likes 0 shares 0 saves None reach/plays/views den 143 (views 143) skip None watch_s 12.6 | shares/1000 0.0 likes/1000 None
+- 090 threads posted 22 Dec 00:01Z; SCORED 2026-12-24 age 60.1h: likes 0 shares 0 saves None reach/plays/views den 0 (views 0) skip None watch_s None | shares/1000 None likes/1000 None
+- 091 instagram posted 23 Dec 00:01Z; SCORED 2026-12-25 age 59.9h: likes 1 shares 0 saves 0 reach/plays/views den 111 (views 119) skip 36.7 watch_s 13.0 | shares/1000 0.0 likes/1000 9.01
+- 091 facebook posted 23 Dec 00:02Z; SCORED 2026-12-25 age 59.9h: likes 0 shares 0 saves None reach/plays/views den 101 (views 101) skip None watch_s 6.7 | shares/1000 0.0 likes/1000 None
+- 091 threads posted 23 Dec 00:01Z; SCORED 2026-12-25 age 59.9h: likes 0 shares 0 saves None reach/plays/views den 12 (views 12) skip None watch_s None | shares/1000 0.0 likes/1000 None
+- 092 instagram posted 24 Dec 00:01Z; SCORED 2026-12-26 age 59.4h: likes 1 shares 0 saves 0 reach/plays/views den 115 (views 130) skip 33.3 watch_s 11.9 | shares/1000 0.0 likes/1000 8.7
+- 092 facebook posted 24 Dec 00:02Z; SCORED 2026-12-26 age 59.4h: likes 0 shares 0 saves None reach/plays/views den 606 (views 606) skip None watch_s 7.6 | shares/1000 0.0 likes/1000 None
+- 092 threads posted 24 Dec 00:02Z; SCORED 2026-12-26 age 59.4h: likes 0 shares 0 saves None reach/plays/views den 0 (views 0) skip None watch_s None | shares/1000 None likes/1000 None
+- 093 instagram posted 25 Dec 00:01Z; SCORED 2026-12-27 age 59.6h: likes 1 shares 0 saves 0 reach/plays/views den 114 (views 132) skip 26.1 watch_s 20.3 | shares/1000 0.0 likes/1000 8.77
+- 093 facebook posted 25 Dec 00:02Z; SCORED 2026-12-27 age 59.6h: likes 1 shares 0 saves None reach/plays/views den 466 (views 466) skip None watch_s 10.5 | shares/1000 0.0 likes/1000 None
+- 093 threads posted 25 Dec 00:01Z; SCORED 2026-12-27 age 59.6h: likes 0 shares 0 saves None reach/plays/views den 0 (views 0) skip None watch_s None | shares/1000 None likes/1000 None
+- 094 instagram posted 26 Dec 02:01Z; TOO YOUNG (33.6h at latest snap 2026-12-27); latest read: likes 1 shares 0 saves 0 reach/plays/views den 112 (views 122) skip 42.9 watch_s 13.5 | shares/1000 0.0 likes/1000 8.93
+- 094 facebook posted 26 Dec 02:02Z; TOO YOUNG (33.6h at latest snap 2026-12-27); latest read: likes 0 shares 0 saves None reach/plays/views den 279 (views 279) skip None watch_s 6.4 | shares/1000 0.0 likes/1000 None
+- 094 threads posted 26 Dec 02:02Z; TOO YOUNG (33.6h at latest snap 2026-12-27); latest read: likes 0 shares 0 saves None reach/plays/views den 2 (views 2) skip None watch_s None | shares/1000 0.0 likes/1000 None
+- 095 instagram posted 27 Dec 02:02Z; TOO YOUNG (9.6h at latest snap 2026-12-27); latest read: likes 0 shares 0 saves 0 reach/plays/views den 113 (views 121) skip 39.3 watch_s 12.1 | shares/1000 0.0 likes/1000 0.0
+- 095 facebook posted 27 Dec 02:04Z; TOO YOUNG (9.5h at latest snap 2026-12-27); latest read: likes 0 shares 0 saves None reach/plays/views den 201 (views 201) skip None watch_s 7.2 | shares/1000 0.0 likes/1000 None
+- 095 threads posted 27 Dec 02:03Z; TOO YOUNG (9.6h at latest snap 2026-12-27); latest read: likes 0 shares 0 saves None reach/plays/views den 0 (views 0) skip None watch_s None | shares/1000 None likes/1000 None
+### last week
+- 056 instagram posted 14 Dec 00:02Z; SCORED 2026-12-16 age 63.8h: likes 4 shares 0 saves 0 reach/plays/views den 124 (views 134) skip 36.6 watch_s 13.8 | shares/1000 0.0 likes/1000 32.26
+- 056 facebook posted 14 Dec 00:03Z; SCORED 2026-12-16 age 63.7h: likes 1 shares 0 saves None reach/plays/views den 201 (views 201) skip None watch_s 6.0 | shares/1000 0.0 likes/1000 None
+- 056 threads posted 14 Dec 00:03Z; SCORED 2026-12-16 age 63.8h: likes 0 shares 0 saves None reach/plays/views den 1 (views 1) skip None watch_s None | shares/1000 0.0 likes/1000 None
+- 080 instagram posted 15 Dec 00:02Z; SCORED 2026-12-17 age 59.4h: likes 0 shares 0 saves 0 reach/plays/views den 109 (views 120) skip 37.6 watch_s 13.2 | shares/1000 0.0 likes/1000 0.0
+- 080 facebook posted 15 Dec 00:03Z; SCORED 2026-12-17 age 59.4h: likes 1 shares 0 saves None reach/plays/views den 205 (views 205) skip None watch_s 11.7 | shares/1000 0.0 likes/1000 None
+- 080 threads posted 15 Dec 00:02Z; SCORED 2026-12-17 age 59.4h: likes 0 shares 0 saves None reach/plays/views den 10 (views 10) skip None watch_s None | shares/1000 0.0 likes/1000 None
+- 059 instagram posted 16 Dec 00:01Z; SCORED 2026-12-18 age 58.9h: likes 0 shares 0 saves 0 reach/plays/views den 108 (views 116) skip 45.8 watch_s 12.7 | shares/1000 0.0 likes/1000 0.0
+- 059 facebook posted 16 Dec 00:03Z; SCORED 2026-12-18 age 58.9h: likes 1 shares 0 saves None reach/plays/views den 203 (views 203) skip None watch_s 6.3 | shares/1000 0.0 likes/1000 None
+- 059 threads posted 16 Dec 00:02Z; SCORED 2026-12-18 age 58.9h: likes 0 shares 0 saves None reach/plays/views den 12 (views 12) skip None watch_s None | shares/1000 0.0 likes/1000 None
+- 060 instagram posted 17 Dec 00:01Z; SCORED 2026-12-19 age 58.4h: likes 2 shares 0 saves 0 reach/plays/views den 107 (views 117) skip 40.6 watch_s 12.1 | shares/1000 0.0 likes/1000 18.69
+- 060 facebook posted 17 Dec 00:03Z; SCORED 2026-12-19 age 58.4h: likes 0 shares 0 saves None reach/plays/views den 197 (views 197) skip None watch_s 4.2 | shares/1000 0.0 likes/1000 None
+- 060 threads posted 17 Dec 00:02Z; SCORED 2026-12-19 age 58.4h: likes 0 shares 0 saves None reach/plays/views den 26 (views 26) skip None watch_s None | shares/1000 0.0 likes/1000 None
+- 061 instagram posted 18 Dec 00:01Z; SCORED 2026-12-20 age 58.6h: likes 1 shares 0 saves 0 reach/plays/views den 109 (views 2) skip 100 watch_s 1.1 | shares/1000 0.0 likes/1000 9.17
+- 061 facebook posted 18 Dec 00:03Z; SCORED 2026-12-20 age 58.5h: likes 0 shares 0 saves None reach/plays/views den 118 (views 118) skip None watch_s 3.9 | shares/1000 0.0 likes/1000 None
+- 061 threads posted 18 Dec 00:02Z; SCORED 2026-12-20 age 58.6h: likes 0 shares 0 saves None reach/plays/views den 36 (views 36) skip None watch_s None | shares/1000 0.0 likes/1000 None
+- 062 instagram posted 19 Dec 02:02Z; SCORED 2026-12-21 age 58.5h: likes 1 shares 0 saves 1 reach/plays/views den 115 (views 129) skip 47.8 watch_s 13.7 | shares/1000 0.0 likes/1000 8.7
+- 062 facebook posted 19 Dec 02:03Z; SCORED 2026-12-21 age 58.5h: likes 1 shares 0 saves None reach/plays/views den 214 (views 214) skip None watch_s 5.0 | shares/1000 0.0 likes/1000 None
+- 062 threads posted 19 Dec 02:03Z; SCORED 2026-12-21 age 58.5h: likes 0 shares 0 saves None reach/plays/views den 4 (views 4) skip None watch_s None | shares/1000 0.0 likes/1000 None
+- 063 instagram posted 20 Dec 02:01Z; SCORED 2026-12-22 age 58.4h: likes 1 shares 0 saves 0 reach/plays/views den 117 (views 122) skip 36.8 watch_s 10.0 | shares/1000 0.0 likes/1000 8.55
+- 063 facebook posted 20 Dec 02:03Z; SCORED 2026-12-22 age 58.4h: likes 1 shares 0 saves None reach/plays/views den 193 (views 193) skip None watch_s 7.4 | shares/1000 0.0 likes/1000 None
+- 063 threads posted 20 Dec 02:02Z; SCORED 2026-12-22 age 58.4h: likes 0 shares 0 saves None reach/plays/views den 0 (views 0) skip None watch_s None | shares/1000 None likes/1000 None
+
+### Weeks vs baseline
+
+| Metric | this wk 21-27 Dec scored | wk before 14-20 Dec scored | baseline 020-028 (latest <18 Nov) |
+|---|---|---|---|
+| Stories scored | 5 (089,090,091,092,093) | 7 (056,059,060,061,062,063,080) | 9 (020,021,022,023,024,025,026,027,028) |
+| Likes per post, 3 networks summed (mean / median) | 1.40 / 1 | 2 / 2 | 7.78 / 1 |
+| IG likes per post (mean) | 0.80 | 1.29 | 7.67 |
+| FB reactions per post (mean) | 0.60 | 0.71 | 0.11 |
+| Threads likes per post (mean) | 0 | 0 | 0 |
+| IG shares total / per 1,000 reached (pooled) | 0 / 0 | 0 / 0 | 25 / 11.54 |
+| IG likes per 1,000 reached (pooled) | 7.09 | 11.41 | 31.84 |
+| IG saves total | 0 | 1 | 5 |
+| FB shares total / per 1,000 plays (pooled) | 0 / 0 | 0 / 0 | 0 / 0 |
+| Threads reposts+shares total / per 1,000 views | 0 / 0 | 0 / 0 | 0 / 0 |
+| IG reach median | 114 | 109 | 118 |
+| IG skip rate % mean | 31.68 | 49.31 | 45.47 |
+| IG avg watch s mean | 39.29 | 10.95 | 16.94 |
+| FB plays median | 365 | 201 | 4 |
+| Threads views median | 0 | 10 | 14 |
+
+### By format
+
+| Metric | this wk regular (090,091,092,093,094? scored only) | this wk 089 (cd5 Shearer) | cd 1-4 (060-063) | cd 5-10 (089-094) | prev wk non-countdown (056,080,059) | baseline regular | baseline on-this-day | baseline quiz |
+|---|---|---|---|---|---|---|---|---|
+| Stories scored | 4 (090,091,092,093) | 1 (089) | 4 (060,061,062,063) | 5 (089,090,091,092,093) | 3 (056,059,080) | 6 (020,021,023,024,027,028) | 2 (022,025) | 1 (026) |
+| Likes per post, 3 networks summed (mean / median) | 1 / 1 | 3 / 3 | 1.75 / 2 | 1.40 / 1 | 2.33 / 1 | 10.67 / 1.50 | 3 / 3 | 0 / 0 |
+| IG likes per post (mean) | 0.75 | 1 | 1.25 | 0.80 | 1.33 | 10.50 | 3 | 0 |
+| FB reactions per post (mean) | 0.25 | 2 | 0.50 | 0.60 | 1 | 0.17 | 0 | 0 |
+| Threads likes per post (mean) | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |
+| IG shares total / per 1,000 reached (pooled) | 0 / 0 | 0 / 0 | 0 / 0 | 0 / 0 | 0 / 0 | 25 / 13.71 | 0 / 0 | 0 / 0 |
+| IG likes per 1,000 reached (pooled) | 6.76 | 8.33 | 11.16 | 7.09 | 11.73 | 34.54 | 25.75 | 0 |
+| IG saves total | 0 | 0 | 1 | 0 | 0 | 5 | 0 | 0 |
+| FB shares total / per 1,000 plays (pooled) | 0 / 0 | 0 / 0 | 0 / 0 | 0 / 0 | 0 / 0 | 0 / 0 | 0 / 0 | 0 / 0 |
+| Threads reposts+shares total / per 1,000 views | 0 / 0 | 0 / - | 0 / 0 | 0 / 0 | 0 / 0 | 0 / 0 | 0 / 0 | 0 / 0 |
+| IG reach median | 112.50 | 120 | 112 | 114 | 109 | 126.50 | 116.50 | 110 |
+| IG skip rate % mean | 32.67 | 27.70 | 56.30 | 31.68 | 40 | 42.52 | 48.30 | 57.50 |
+| IG avg watch s mean | 32.20 | 67.64 | 9.22 | 39.29 | 13.25 | 20.38 | 9.86 | 10.44 |
+| FB plays median | 304.50 | 365 | 195 | 365 | 203 | 4.50 | 2.50 | 199 |
+| Threads views median | 0 | 0 | 15 | 0 | 10 | 13 | 15 | 3 |
+
+### Test 4 counted vs compare
+
+| Metric | counted 060-063,089-094 | compare 075,076,079,052,077,054,078,056,080,059 |
+|---|---|---|
+| Stories scored | 9 (060,061,062,063,089,090,091,092,093) | 10 (052,054,056,059,075,076,077,078,079,080) |
+| Likes per post, 3 networks summed (mean / median) | 1.56 / 2 | 1.60 / 1 |
+| IG likes per post (mean) | 1 | 0.90 |
+| FB reactions per post (mean) | 0.56 | 0.70 |
+| Threads likes per post (mean) | 0 | 0 |
+| IG shares total / per 1,000 reached (pooled) | 0 / 0 | 0 / 0 |
+| IG likes per 1,000 reached (pooled) | 8.89 | 7.97 |
+| IG saves total | 1 | 1 |
+| FB shares total / per 1,000 plays (pooled) | 0 / 0 | 0 / 0 |
+| Threads reposts+shares total / per 1,000 views | 0 / 0 | 0 / 0 |
+| IG reach median | 114 | 112 |
+| IG skip rate % mean | 42.62 | 43.18 |
+| IG avg watch s mean | 25.93 | 12.88 |
+| FB plays median | 197 | 207 |
+| Threads views median | 0 | 11 |
+
+## outliers (likes summed over 3 networks, scored)
+this week {89: 3, 90: 0, 91: 1, 92: 1, 93: 2} median 1 3x 3 >3x: []
+last week {56: 5, 59: 1, 80: 1, 60: 2, 61: 1, 62: 2, 63: 2} median 2 3x 6 >3x: []
+test4 {60: 2, 61: 1, 62: 2, 63: 2, 89: 3, 90: 0, 91: 1, 92: 1, 93: 2} median 2 3x 6 >3x: []
+
+## shares on any network (latest read, all obs)
+facebook 35 1095553326848475 max shares 1 latest 1
+instagram 70 18034025873906268 max shares 12 latest 12
+facebook 72 1668195904754132 max shares 1 latest 1
+facebook None 1419297047928388_122114384649522790 max shares 1 latest 1
+
+## format check: stories 0-95 with formats from frontmatter

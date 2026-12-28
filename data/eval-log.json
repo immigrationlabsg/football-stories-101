@@ -3871,10 +3871,10 @@
   "logged_note": "Added at the 21 Dec 2026 review so that every posted Reel has a row. No reel-evaluator wrote a gate row for this Reel before it was installed. Scores found elsewhere are listed in gate_evidence_outside_log; they are not this row's scores and none scores the posted words independently.",
   "gate_evidence_outside_log": "Writer self-score 14/14 (story-062-v2/script.md line 78); independent checker 'PASS' with no rubric total. check_reel.py: 1 measured failure (every word survives the music; check.log). No gate 1, no gate 3. Installed 12 Dec.",
   "outcome": {
-   "status": "PROVISIONAL (younger than 48 h at the newest snapshot; final at the next review)",
+   "status": "final (48 h)",
    "posted_as": "story 062 rivaldo-overhead-kick-valencia-2001: Facebook reel 2101526880547684, Instagram media 17913657147606604, Instagram and Threads 2026-12-19T02:03Z (data/sent.json)",
    "mapping_evidence": "sent.json reel sha1 6dfb42d10db6e12da28777dffad86644d925612b = sha1 of ~/Developer/football-stories-samples/story-062-v2/final.mp4 (checked 21 Dec 2026).",
-   "snapshot": "data/metrics/2026-12-20.json (read 2026-12-20T10:35Z, 32.5 h after the Instagram post)",
+   "snapshot": "data/metrics/2026-12-21.json (read 2026-12-21T12:35Z, 58.5 h after the Instagram post)",
    "instagram": {
     "reach": 115,
     "views": 129,
@@ -3886,12 +3886,12 @@
     "avg_watch_s": 13.7
    },
    "facebook": {
-    "plays": 213,
+    "plays": 214,
     "reactions": 1,
     "shares": 0
    },
    "threads": {
-    "views": 3,
+    "views": 4,
     "likes": 0,
     "reposts": 0,
     "shares": 0
@@ -3902,7 +3902,15 @@
     "shares": 1,
     "read_at": "2026-12-21T02:07:19.691Z",
     "age_h": 48.0,
-    "source": "live.json, local reflog of origin/live-stats"
+    "source": "live.json, local reflog of origin/live-stats (first read >=48 h)",
+    "lifetime_latest": {
+     "views": 310,
+     "likes": 7,
+     "shares": 1,
+     "read_at": "2026-12-28T04:32:52.017Z",
+     "age_h": 218.5,
+     "note": "lifetime count at the newest read, not a 48 h figure"
+    }
    },
    "youtube": {
     "views": 385,
@@ -3910,13 +3918,21 @@
     "shares": 0,
     "read_at": "2026-12-21T02:07:19.691Z",
     "age_h": 48.0,
-    "source": "live.json, local reflog of origin/live-stats"
+    "source": "live.json, local reflog of origin/live-stats (first read >=48 h)",
+    "lifetime_latest": {
+     "views": 410,
+     "likes": 6,
+     "shares": 0,
+     "read_at": "2026-12-28T04:32:52.017Z",
+     "age_h": 218.4,
+     "note": "lifetime count at the newest read, not a 48 h figure"
+    }
    },
-   "method": "First daily snapshot at least 48 h after the Instagram post (sent.json time), by the snapshot's own read_at (from 16 Dec the runs land about 10:30-15:50 UTC). Facebook plays = snapshot views, reactions = likes. TikTok/YouTube from the first live.json read at least 48 h after that network's own post time (183 versions in the local reflog of origin/live-stats). Computed by script (/tmp/evalrev3/outcomes.py, whose TikTok/YouTube 48 h reads for 054 equal those logged on 14 Dec), not by hand. Filled at the 21 Dec review.",
+   "method": "First daily snapshot at least 48 h after the Instagram post (sent.json time), by the snapshot's own read_at (21-27 Dec runs landed 11:26-12:35 UTC, so posts are scored at 58-60 h). Facebook plays = snapshot reel views, reactions = likes. TikTok/YouTube: '48h' = first live.json read at least 48 h after that network's own post time (214 versions in the local reflog of origin/live-stats, newest read 2026-12-28T04:32Z); 'lifetime_latest' = the newest live.json read (lifetime counts, not 48 h). Computed by script (/tmp/evalrev4/outcomes.py), not by hand. Filled at the 28 Dec 2026 review.",
    "instagram_shares_per_1000_reached": 0.0,
    "all_networks_shares_per_1000": 0.98,
-   "all_networks_note": "1 shares+reposts / 1020 (IG reach + FB plays + Threads views + TikTok views + YouTube views)",
-   "note": "Pending: Instagram, Facebook and Threads from the newest snapshot (32.5 h). Score them from data/metrics/2026-12-21.json at the next review. TikTok and YouTube are already 48 h figures; the TikTok share is the first share on any network since 070-072 (2 Dec)."
+   "all_networks_note": "1 shares+reposts / 1022 (IG reach + FB plays + Threads views + TikTok views + YouTube views; TikTok/YouTube at their 48 h read where one exists, else the newest read)",
+   "note": "Final at the 28 Dec review from data/metrics/2026-12-21.json. Instagram, Facebook and Threads barely moved from the provisional 32.5 h read (FB plays 213 -> 214, Threads views 3 -> 4). TikTok/YouTube 48 h figures unchanged from the 21 Dec fill; the one TikTok share is still the only share on any network for this Reel. Earlier note (21 Dec): Pending: Instagram, Facebook and Threads from the newest snapshot (32.5 h). Score them from data/metrics/2026-12-21.json at the next review. TikTok and YouTube are already 48 h figures; the TikTok share is the first share on any network since 070-072 (2 Dec)."
   }
  },
  {
@@ -3933,22 +3949,22 @@
   "logged_note": "Added at the 21 Dec 2026 review so that every posted Reel has a row. No reel-evaluator wrote a gate row for this Reel before it was installed. Scores found elsewhere are listed in gate_evidence_outside_log; they are not this row's scores and none scores the posted words independently.",
   "gate_evidence_outside_log": "Writer self-score 13/14 (story-063-v2/script.md line 71); independent checker made changes, no score. check_reel.py: 1 measured failure (every word survives the music; check.txt), including 'knocked' vs 'not': the reviewer transcribed 6-20 s of the posted Reel with faster-whisper small.en on 21 Dec and it says 'knocked', so that difference is transcriber noise. No gate 1, no gate 3. Installed 12 Dec.",
   "outcome": {
-   "status": "PROVISIONAL (younger than 48 h at the newest snapshot; final at the next review)",
+   "status": "final (48 h)",
    "posted_as": "story 063 zlatan-rosengard-bicycle-kick: Facebook reel 1758446899345724, Instagram media 18366804607247707, Instagram and Threads 2026-12-20T02:03Z (data/sent.json)",
    "mapping_evidence": "sent.json reel sha1 e9c984b25bafed82c1fbe5e12bc2252ddde6cccc = sha1 of ~/Developer/football-stories-samples/story-063-v2/final.mp4 (checked 21 Dec 2026).",
-   "snapshot": "data/metrics/2026-12-20.json (read 2026-12-20T10:35Z, 8.5 h after the Instagram post)",
+   "snapshot": "data/metrics/2026-12-22.json (read 2026-12-22T12:25Z, 58.4 h after the Instagram post)",
    "instagram": {
-    "reach": 116,
-    "views": 121,
+    "reach": 117,
+    "views": 122,
     "likes": 1,
     "comments": 0,
     "shares": 0,
     "saves": 0,
-    "skip_rate_pct": 36.2,
-    "avg_watch_s": 10.1
+    "skip_rate_pct": 36.8,
+    "avg_watch_s": 10.0
    },
    "facebook": {
-    "plays": 191,
+    "plays": 193,
     "reactions": 1,
     "shares": 0
    },
@@ -3959,26 +3975,42 @@
     "shares": 0
    },
    "tiktok": {
-    "views": 687,
+    "views": 693,
     "likes": 20,
     "shares": 0,
-    "read_at": "2026-12-21T04:40:56.782Z",
-    "age_h": 26.6,
-    "source": "live.json, local reflog of origin/live-stats (younger than 48 h: early read)"
+    "read_at": "2026-12-22T02:10:13.464Z",
+    "age_h": 48.1,
+    "source": "live.json, local reflog of origin/live-stats (first read >=48 h)",
+    "lifetime_latest": {
+     "views": 696,
+     "likes": 20,
+     "shares": 0,
+     "read_at": "2026-12-28T04:32:52.017Z",
+     "age_h": 194.5,
+     "note": "lifetime count at the newest read, not a 48 h figure"
+    }
    },
    "youtube": {
-    "views": 91,
+    "views": 110,
     "likes": 0,
     "shares": 0,
-    "read_at": "2026-12-21T04:40:56.782Z",
-    "age_h": 26.6,
-    "source": "live.json, local reflog of origin/live-stats (younger than 48 h: early read)"
+    "read_at": "2026-12-22T02:10:13.464Z",
+    "age_h": 48.1,
+    "source": "live.json, local reflog of origin/live-stats (first read >=48 h)",
+    "lifetime_latest": {
+     "views": 120,
+     "likes": 0,
+     "shares": 0,
+     "read_at": "2026-12-28T04:32:52.017Z",
+     "age_h": 194.4,
+     "note": "lifetime count at the newest read, not a 48 h figure"
+    }
    },
-   "method": "First daily snapshot at least 48 h after the Instagram post (sent.json time), by the snapshot's own read_at (from 16 Dec the runs land about 10:30-15:50 UTC). Facebook plays = snapshot views, reactions = likes. TikTok/YouTube from the first live.json read at least 48 h after that network's own post time (183 versions in the local reflog of origin/live-stats). Computed by script (/tmp/evalrev3/outcomes.py, whose TikTok/YouTube 48 h reads for 054 equal those logged on 14 Dec), not by hand. Filled at the 21 Dec review.",
+   "method": "First daily snapshot at least 48 h after the Instagram post (sent.json time), by the snapshot's own read_at (21-27 Dec runs landed 11:26-12:35 UTC, so posts are scored at 58-60 h). Facebook plays = snapshot reel views, reactions = likes. TikTok/YouTube: '48h' = first live.json read at least 48 h after that network's own post time (214 versions in the local reflog of origin/live-stats, newest read 2026-12-28T04:32Z); 'lifetime_latest' = the newest live.json read (lifetime counts, not 48 h). Computed by script (/tmp/evalrev4/outcomes.py), not by hand. Filled at the 28 Dec 2026 review.",
    "instagram_shares_per_1000_reached": 0.0,
    "all_networks_shares_per_1000": 0.0,
-   "all_networks_note": "0 shares+reposts / 1085 (IG reach + FB plays + Threads views + TikTok views + YouTube views)",
-   "note": "Pending: Instagram, Facebook and Threads from the newest snapshot (8.5 h). Score them from data/metrics/2026-12-22.json at the next review. TikTok and YouTube are 26.6 h early reads."
+   "all_networks_note": "0 shares+reposts / 1113 (IG reach + FB plays + Threads views + TikTok views + YouTube views; TikTok/YouTube at their 48 h read where one exists, else the newest read)",
+   "note": "Final at the 28 Dec review from data/metrics/2026-12-22.json. YouTube 110 views at 48 h is low for the period (median of the 48 h reads 2-27 Dec is about 700) but above the 1/20-of-median outlier line, so it stays in. Earlier note (21 Dec): Pending: Instagram, Facebook and Threads from the newest snapshot (8.5 h). Score them from data/metrics/2026-12-22.json at the next review. TikTok and YouTube are 26.6 h early reads."
   }
  },
  {
@@ -3994,7 +4026,70 @@
   "flag": "no gate score before install",
   "logged_note": "Added at the 21 Dec 2026 review so that every posted Reel has a row. No reel-evaluator wrote a gate row for this Reel before it was installed. Scores found elsewhere are listed in gate_evidence_outside_log; they are not this row's scores and none scores the posted words independently.",
   "gate_evidence_outside_log": "Writer self-score 12/14 (story-089/script.md line 107), with the writer's own caveat that S1 could be 1. Independent script check (batch-21dec/verify-081-084.md, section '081 Shearer' under the earlier numbering): PASS, no rubric total. check_reel.py: 1 measured failure (every word survives the music; story-089-fix/chk/check.txt) listing 'newly'/'Mule'; a real misread ('Newly' voiced as 'Muley') was fixed on 20 Dec (story-089/PROVENANCE.md line 54). The reviewer transcribed 0-14 s of the posted file (sha1 c124e122...) with faster-whisper small.en on 21 Dec: it says 'Newly promoted Blackburn'. No gate 1, no gate 3. Installed 20 Dec 10:13Z (reels release), the day before posting.",
-  "outcome": "pending: posted 2026-12-21T00:03Z (Facebook reel 1227643709935738, Instagram media 17999955252099913). sent.json reel sha1 c124e1227ba70b7ed3c4070b35b3b43880ef0fe3 = sha1 of ~/Developer/football-stories-samples/story-089/final.mp4 (checked 21 Dec 2026). First snapshot at least 48 h old will be data/metrics/2026-12-23.json. Early read (live.json 2026-12-21T04:40Z): TikTok 308 views, 10 likes, 0 shares at 4.6 h; YouTube 55 views, 1 like at 4.6 h."
+  "outcome": {
+   "status": "final (48 h)",
+   "posted_as": "story 089 alan-shearer-the-boxing-day-knee: Facebook reel 1227643709935738, Instagram media 17999955252099913, Instagram and Threads 2026-12-21T00:03Z (data/sent.json)",
+   "mapping_evidence": "sent.json reel sha1 c124e1227ba70b7ed3c4070b35b3b43880ef0fe3 = sha1 of ~/Developer/football-stories-samples/story-089/final.mp4 (checked 28 Dec 2026).",
+   "snapshot": "data/metrics/2026-12-23.json (read 2026-12-23T11:59Z, 59.9 h after the Instagram post)",
+   "instagram": {
+    "reach": 120,
+    "views": 131,
+    "likes": 1,
+    "comments": 0,
+    "shares": 0,
+    "saves": 0,
+    "skip_rate_pct": 27.7,
+    "avg_watch_s": 67.6
+   },
+   "facebook": {
+    "plays": 365,
+    "reactions": 2,
+    "shares": 0
+   },
+   "threads": {
+    "views": 0,
+    "likes": 0,
+    "reposts": 0,
+    "shares": 0
+   },
+   "tiktok": {
+    "views": 365,
+    "likes": 11,
+    "shares": 0,
+    "read_at": "2026-12-23T00:59:49.705Z",
+    "age_h": 48.9,
+    "source": "live.json, local reflog of origin/live-stats (first read >=48 h)",
+    "lifetime_latest": {
+     "views": 370,
+     "likes": 11,
+     "shares": 0,
+     "read_at": "2026-12-28T04:32:52.017Z",
+     "age_h": 172.5,
+     "note": "lifetime count at the newest read, not a 48 h figure"
+    }
+   },
+   "youtube": {
+    "views": 1110,
+    "likes": 8,
+    "shares": 0,
+    "read_at": "2026-12-23T00:59:49.705Z",
+    "age_h": 48.9,
+    "source": "live.json, local reflog of origin/live-stats (first read >=48 h)",
+    "lifetime_latest": {
+     "views": 1167,
+     "likes": 9,
+     "shares": 0,
+     "read_at": "2026-12-28T04:32:52.017Z",
+     "age_h": 172.4,
+     "note": "lifetime count at the newest read, not a 48 h figure"
+    }
+   },
+   "method": "First daily snapshot at least 48 h after the Instagram post (sent.json time), by the snapshot's own read_at (21-27 Dec runs landed 11:26-12:35 UTC, so posts are scored at 58-60 h). Facebook plays = snapshot reel views, reactions = likes. TikTok/YouTube: '48h' = first live.json read at least 48 h after that network's own post time (214 versions in the local reflog of origin/live-stats, newest read 2026-12-28T04:32Z); 'lifetime_latest' = the newest live.json read (lifetime counts, not 48 h). Computed by script (/tmp/evalrev4/outcomes.py), not by hand. Filled at the 28 Dec 2026 review.",
+   "instagram_shares_per_1000_reached": 0.0,
+   "all_networks_shares_per_1000": 0.0,
+   "all_networks_note": "0 shares+reposts / 1960 (IG reach + FB plays + Threads views + TikTok views + YouTube views; TikTok/YouTube at their 48 h read where one exists, else the newest read)",
+   "note": "Instagram insights look broken: reach, views, average watch and skip are identical in every snapshot from the first read (about 12 h old) onwards, and the average watch (67.6 s) is longer than the 61 s Reel. Leave this post's IG skip and watch out of calibration, as with 061. Final at the 28 Dec review. Earlier note (21 Dec, pending): pending: posted 2026-12-21T00:03Z (Facebook reel 1227643709935738, Instagram media 17999955252099913). sent.json reel sha1 c124e1227ba70b7ed3c4070b35b3b43880ef0fe3 = sha1 of ~/Developer/football-stories-samples/story-089/final.mp4 (checked 21 Dec 2026). First snapshot at least 48 h old will be data/metrics/2026-12-23.json. Early read (live.json 2026-12-21T04:40Z): TikTok 308 views, 10 likes, 0 shares at 4.6 h; YouTube 55 views, 1 like at 4.6 h."
+  }
  },
  {
   "story": "921 (extra-921-city-spurs-var, City v Spurs VAR twice, Sun 3 Jan 2027)",
@@ -4612,5 +4707,484 @@
   "owner_verdict": null,
   "note": "Scored script v2 (the '## v2' section of drafts/extras-2026-12-29/script-919-brighton.md, hook B) with owner-taste.md and SKILL.md step 1, 27 Dec 2026 about 06:45 UTC. Line 0 and the question measured with PIL Helvetica Neue 84 px in a 930 px column: line 0 4 rows ('Fourteen years after this' 908 px / 'miss, Brighton beat the' 872 / 'drop with a worse goal' 855 / 'difference. How?' 639); question 4 rows (widest 925 px). Words: 160 written, 163 spoken (1983, 1996, 1997 each said as two words). 918 ran 155 spoken words to 59.3 s (final.mp4), so v2 is about 61-62 s against sample 4's end_src 65. Evaluator opened: ESPN standings API and BBC table (Brighton 17 10 3 4 36 11 +25 33, 3rd), BBC Brighton fixtures and ESPN team schedule (next game Tottenham v Brighton 29 Dec 19:30Z), Wikipedia 1996-97 Football League raw ('Brighton need at least a draw to survive'; 'set to go down to the Conference'; Macclesfield replaced Hereford), Wikipedia Goldstone Ground raw, FourFourTwo 2021 ('Homeless, they were heading for non-league'), WeAreBrighton p=3071 ('the 1-1 draw they needed'). Rows v2-8 and v2-9 appended to docs/fact-checks/919.md. Every other v2 line matches a fact-checker row (rows 1-7 with the SOFTENED wordings adopted; row 8 'a new permanent home').",
   "outcome": "not posted yet (planned Tue 29 Dec 2026 12:00 UTC)."
+ },
+ {
+  "story": "090 (Ruud van Nistelrooy, Christmas 2001; festive countdown day 6)",
+  "gate": "none: no gate score before install",
+  "date": "2026-12-28",
+  "scores": {},
+  "total": null,
+  "bar": null,
+  "pass": null,
+  "fixes": [],
+  "owner_verdict": "Owner picked the festive subjects (batch-21dec/list-A.md) and approved the script on 19 Dec 2026 (story-090/script.md line 30); owner approved two paid voice retakes for line 5 on 20 Dec (PROVENANCE.md line 44). No finished-Reel confirmation recorded (data/new-style.json unchanged since 2 Dec).",
+  "flag": "no gate score before install",
+  "logged_note": "Added at the 28 Dec 2026 review so that every posted Reel has a row. No reel-evaluator wrote a gate row for this Reel before it was installed (20 Dec, reels release). Scores found elsewhere are listed in gate_evidence_outside_log; they are not this row's scores and none scores the posted words independently.",
+  "gate_evidence_outside_log": "Writer self-score 14/14 (story-090/script.md line 85). Independent script check: batch-21dec/verify-081-084.md, part 082 (earlier numbering): FIX (minor), no rubric total; voice-copy and page fixes. check_reel.py: 1 measured failure (every word survives the music; story-090/check.log, 19:07 on 20 Dec), but the installed final.mp4 is from 20:16, after the 'Scholes' line-5 splice (story-090/PROVENANCE.md lines 36-44): no word check exists on the installed file. PROVENANCE line 44 records that both owner-approved retakes still read as 'scores' to the transcriber, so 'Scholes' was a known flagged risk (F6 at most 1). No gate 1, no gate 3. Installed 20 Dec 2026.",
+  "outcome": {
+   "status": "final (48 h)",
+   "posted_as": "story 090 ruud-van-nistelrooy-christmas-2001-miracle: Facebook reel 1486166483621472, Instagram media 18120385922166517, Instagram and Threads 2026-12-22T00:03Z (data/sent.json)",
+   "mapping_evidence": "sent.json reel sha1 2c329a040f9fa342f2c24c4896467d83c26aa439 = sha1 of ~/Developer/football-stories-samples/story-090 (= story-090-fix, same sha1)/final.mp4 (checked 28 Dec 2026).",
+   "snapshot": "data/metrics/2026-12-24.json (read 2026-12-24T12:07Z, 60.1 h after the Instagram post)",
+   "instagram": {
+    "reach": 104,
+    "views": 118,
+    "likes": 0,
+    "comments": 0,
+    "shares": 0,
+    "saves": 0,
+    "skip_rate_pct": 34.6,
+    "avg_watch_s": 83.7
+   },
+   "facebook": {
+    "plays": 143,
+    "reactions": 0,
+    "shares": 0
+   },
+   "threads": {
+    "views": 0,
+    "likes": 0,
+    "reposts": 0,
+    "shares": 0
+   },
+   "tiktok": {
+    "views": 510,
+    "likes": 18,
+    "shares": 0,
+    "read_at": "2026-12-24T00:58:06.249Z",
+    "age_h": 48.9,
+    "source": "live.json, local reflog of origin/live-stats (first read >=48 h)",
+    "lifetime_latest": {
+     "views": 515,
+     "likes": 18,
+     "shares": 0,
+     "read_at": "2026-12-28T04:32:52.017Z",
+     "age_h": 148.5,
+     "note": "lifetime count at the newest read, not a 48 h figure"
+    }
+   },
+   "youtube": {
+    "views": 731,
+    "likes": 13,
+    "shares": 0,
+    "read_at": "2026-12-24T00:58:06.249Z",
+    "age_h": 48.9,
+    "source": "live.json, local reflog of origin/live-stats (first read >=48 h)",
+    "lifetime_latest": {
+     "views": 762,
+     "likes": 13,
+     "shares": 0,
+     "read_at": "2026-12-28T04:32:52.017Z",
+     "age_h": 148.4,
+     "note": "lifetime count at the newest read, not a 48 h figure"
+    }
+   },
+   "method": "First daily snapshot at least 48 h after the Instagram post (sent.json time), by the snapshot's own read_at (21-27 Dec runs landed 11:26-12:35 UTC, so posts are scored at 58-60 h). Facebook plays = snapshot reel views, reactions = likes. TikTok/YouTube: '48h' = first live.json read at least 48 h after that network's own post time (214 versions in the local reflog of origin/live-stats, newest read 2026-12-28T04:32Z); 'lifetime_latest' = the newest live.json read (lifetime counts, not 48 h). Computed by script (/tmp/evalrev4/outcomes.py), not by hand. Filled at the 28 Dec 2026 review.",
+   "instagram_shares_per_1000_reached": 0.0,
+   "all_networks_shares_per_1000": 0.0,
+   "all_networks_note": "0 shares+reposts / 1488 (IG reach + FB plays + Threads views + TikTok views + YouTube views; TikTok/YouTube at their 48 h read where one exists, else the newest read)",
+   "note": "Instagram insights look broken: reach, views, average watch and skip are identical in every snapshot from the first read (about 12 h old) onwards, and the average watch (83.7 s) is longer than the 61 s Reel. Leave this post's IG skip and watch out of calibration, as with 061."
+  }
+ },
+ {
+  "story": "091 (Frank Lampard, the Christmas Chelsea stopped conceding; day 7)",
+  "gate": "none: no gate score before install",
+  "date": "2026-12-28",
+  "scores": {},
+  "total": null,
+  "bar": null,
+  "pass": null,
+  "fixes": [],
+  "owner_verdict": "Owner approved the script on 19 Dec 2026, with added clauses (story-091/script.md lines 3 and 88). No finished-Reel confirmation recorded.",
+  "flag": "no gate score before install",
+  "logged_note": "Added at the 28 Dec 2026 review so that every posted Reel has a row. No reel-evaluator wrote a gate row for this Reel before it was installed (20 Dec, reels release). Scores found elsewhere are listed in gate_evidence_outside_log; they are not this row's scores and none scores the posted words independently.",
+  "gate_evidence_outside_log": "Writer self-score 13/14 (S7=1: 181 words) (story-091/script.md line 89). Independent script check: batch-21dec/verify-081-084.md, part 083: FIX, no rubric total (line 7 wording, hook wording, length). No check_reel log found in story-091 for any build (searched the folder for 'every word survives'). No gate 1, no gate 3. Installed 20 Dec 2026.",
+  "outcome": {
+   "status": "final (48 h)",
+   "posted_as": "story 091 frank-lampard-the-christmas-chelsea-stopped-conceding: Facebook reel 1827460218307142, Instagram media 18173132425419290, Instagram and Threads 2026-12-23T00:02Z (data/sent.json)",
+   "mapping_evidence": "sent.json reel sha1 a030c24aa19a7e831fb261aa51bf567f8e08520e = sha1 of ~/Developer/football-stories-samples/story-091/final.mp4 (checked 28 Dec 2026).",
+   "snapshot": "data/metrics/2026-12-25.json (read 2026-12-25T11:56Z, 59.9 h after the Instagram post)",
+   "instagram": {
+    "reach": 111,
+    "views": 119,
+    "likes": 1,
+    "comments": 0,
+    "shares": 0,
+    "saves": 0,
+    "skip_rate_pct": 36.7,
+    "avg_watch_s": 13.0
+   },
+   "facebook": {
+    "plays": 101,
+    "reactions": 0,
+    "shares": 0
+   },
+   "threads": {
+    "views": 12,
+    "likes": 0,
+    "reposts": 0,
+    "shares": 0
+   },
+   "tiktok": {
+    "views": 484,
+    "likes": 12,
+    "shares": 0,
+    "read_at": "2026-12-25T01:00:01.651Z",
+    "age_h": 48.9,
+    "source": "live.json, local reflog of origin/live-stats (first read >=48 h)",
+    "lifetime_latest": {
+     "views": 486,
+     "likes": 12,
+     "shares": 0,
+     "read_at": "2026-12-28T04:32:52.017Z",
+     "age_h": 124.5,
+     "note": "lifetime count at the newest read, not a 48 h figure"
+    }
+   },
+   "youtube": {
+    "views": 906,
+    "likes": 13,
+    "shares": 0,
+    "read_at": "2026-12-25T01:00:01.651Z",
+    "age_h": 48.9,
+    "source": "live.json, local reflog of origin/live-stats (first read >=48 h)",
+    "lifetime_latest": {
+     "views": 970,
+     "likes": 13,
+     "shares": 0,
+     "read_at": "2026-12-28T04:32:52.017Z",
+     "age_h": 124.4,
+     "note": "lifetime count at the newest read, not a 48 h figure"
+    }
+   },
+   "method": "First daily snapshot at least 48 h after the Instagram post (sent.json time), by the snapshot's own read_at (21-27 Dec runs landed 11:26-12:35 UTC, so posts are scored at 58-60 h). Facebook plays = snapshot reel views, reactions = likes. TikTok/YouTube: '48h' = first live.json read at least 48 h after that network's own post time (214 versions in the local reflog of origin/live-stats, newest read 2026-12-28T04:32Z); 'lifetime_latest' = the newest live.json read (lifetime counts, not 48 h). Computed by script (/tmp/evalrev4/outcomes.py), not by hand. Filled at the 28 Dec 2026 review.",
+   "instagram_shares_per_1000_reached": 0.0,
+   "all_networks_shares_per_1000": 0.0,
+   "all_networks_note": "0 shares+reposts / 1614 (IG reach + FB plays + Threads views + TikTok views + YouTube views; TikTok/YouTube at their 48 h read where one exists, else the newest read)",
+   "note": "0 shares on every network."
+  }
+ },
+ {
+  "story": "092 (Michael Owen, Newcastle's five and the record signing; day 8)",
+  "gate": "none: no gate score before install",
+  "date": "2026-12-28",
+  "scores": {},
+  "total": null,
+  "bar": null,
+  "pass": null,
+  "fixes": [],
+  "owner_verdict": "Owner approved the script on 19 Dec 2026, adding 'club' in line 9 (story-092/script.md lines 8 and 26). No finished-Reel confirmation recorded.",
+  "flag": "no gate score before install",
+  "logged_note": "Added at the 28 Dec 2026 review so that every posted Reel has a row. No reel-evaluator wrote a gate row for this Reel before it was installed (20 Dec, reels release). Scores found elsewhere are listed in gate_evidence_outside_log; they are not this row's scores and none scores the posted words independently.",
+  "gate_evidence_outside_log": "Writer self-score 13/14 (story-092/script.md line 83). Independent script check: batch-21dec/verify-081-084.md, part 084: FIX, no rubric total (line 8 timing, line 3 wording). check_reel.py: 1 measured failure (every word survives the music; story-092/check.log, on the installed build: log 18:23:37, final 18:23:03). No gate 1, no gate 3. Installed 20 Dec 2026.",
+  "outcome": {
+   "status": "final (48 h)",
+   "posted_as": "story 092 michael-owen-newcastle-five-goals-record-signing: Facebook reel 2285892438662898, Instagram media 18123398503990660, Instagram and Threads 2026-12-24T00:02Z (data/sent.json)",
+   "mapping_evidence": "sent.json reel sha1 4e7d4f9af6279bc22d6085d3a1e5681fb2b57878 = sha1 of ~/Developer/football-stories-samples/story-092/final.mp4 (checked 28 Dec 2026).",
+   "snapshot": "data/metrics/2026-12-26.json (read 2026-12-26T11:26Z, 59.4 h after the Instagram post)",
+   "instagram": {
+    "reach": 115,
+    "views": 130,
+    "likes": 1,
+    "comments": 0,
+    "shares": 0,
+    "saves": 0,
+    "skip_rate_pct": 33.3,
+    "avg_watch_s": 11.9
+   },
+   "facebook": {
+    "plays": 606,
+    "reactions": 0,
+    "shares": 0
+   },
+   "threads": {
+    "views": 0,
+    "likes": 0,
+    "reposts": 0,
+    "shares": 0
+   },
+   "tiktok": {
+    "views": 557,
+    "likes": 13,
+    "shares": 0,
+    "read_at": "2026-12-26T01:48:25.316Z",
+    "age_h": 49.7,
+    "source": "live.json, local reflog of origin/live-stats (first read >=48 h)",
+    "lifetime_latest": {
+     "views": 557,
+     "likes": 13,
+     "shares": 0,
+     "read_at": "2026-12-28T04:32:52.017Z",
+     "age_h": 100.5,
+     "note": "lifetime count at the newest read, not a 48 h figure"
+    }
+   },
+   "youtube": {
+    "views": 282,
+    "likes": 7,
+    "shares": 0,
+    "read_at": "2026-12-26T01:48:25.316Z",
+    "age_h": 49.7,
+    "source": "live.json, local reflog of origin/live-stats (first read >=48 h)",
+    "lifetime_latest": {
+     "views": 330,
+     "likes": 7,
+     "shares": 0,
+     "read_at": "2026-12-28T04:32:52.017Z",
+     "age_h": 100.4,
+     "note": "lifetime count at the newest read, not a 48 h figure"
+    }
+   },
+   "method": "First daily snapshot at least 48 h after the Instagram post (sent.json time), by the snapshot's own read_at (21-27 Dec runs landed 11:26-12:35 UTC, so posts are scored at 58-60 h). Facebook plays = snapshot reel views, reactions = likes. TikTok/YouTube: '48h' = first live.json read at least 48 h after that network's own post time (214 versions in the local reflog of origin/live-stats, newest read 2026-12-28T04:32Z); 'lifetime_latest' = the newest live.json read (lifetime counts, not 48 h). Computed by script (/tmp/evalrev4/outcomes.py), not by hand. Filled at the 28 Dec 2026 review.",
+   "instagram_shares_per_1000_reached": 0.0,
+   "all_networks_shares_per_1000": 0.0,
+   "all_networks_note": "0 shares+reposts / 1560 (IG reach + FB plays + Threads views + TikTok views + YouTube views; TikTok/YouTube at their 48 h read where one exists, else the newest read)",
+   "note": "0 shares on every network."
+  }
+ },
+ {
+  "story": "093 (Gary Speed, the man Newcastle couldn't replace; day 9)",
+  "gate": "none: no gate score before install",
+  "date": "2026-12-28",
+  "scores": {},
+  "total": null,
+  "bar": null,
+  "pass": null,
+  "fixes": [],
+  "owner_verdict": "Script put to the owner in batch-21dec/SCRIPTS-for-owner.md (18 Dec); the 21 Dec review recorded the owner's approval of the festive scripts on 19 Dec, but story-093/script.md and docs/fact-checks/093.md don't record it themselves. No finished-Reel confirmation recorded.",
+  "flag": "no gate score before install",
+  "logged_note": "Added at the 28 Dec 2026 review so that every posted Reel has a row. No reel-evaluator wrote a gate row for this Reel before it was installed (20 Dec, reels release). Scores found elsewhere are listed in gate_evidence_outside_log; they are not this row's scores and none scores the posted words independently.",
+  "gate_evidence_outside_log": "Writer self-score 12/14 (story-093/script.md line 61). Independent script check: batch-21dec/verify-085-088.md, 085 Speed: PASS (add one source to the page), no rubric total. No check_reel log found in story-093 (chk1/ holds frames only). No gate 1, no gate 3. Installed 20 Dec 2026.",
+  "outcome": {
+   "status": "final (48 h)",
+   "posted_as": "story 093 gary-speed-the-man-newcastle-couldnt-replace: Facebook reel 2260686251491133, Instagram media 18079905362751145, Instagram and Threads 2026-12-25T00:02Z (data/sent.json)",
+   "mapping_evidence": "sent.json reel sha1 7c8a5529dee3e74bb28dbc24f114103520761ed2 = sha1 of ~/Developer/football-stories-samples/story-093/final.mp4 (checked 28 Dec 2026).",
+   "snapshot": "data/metrics/2026-12-27.json (read 2026-12-27T11:36Z, 59.6 h after the Instagram post)",
+   "instagram": {
+    "reach": 114,
+    "views": 132,
+    "likes": 1,
+    "comments": 0,
+    "shares": 0,
+    "saves": 0,
+    "skip_rate_pct": 26.1,
+    "avg_watch_s": 20.3
+   },
+   "facebook": {
+    "plays": 466,
+    "reactions": 1,
+    "shares": 0
+   },
+   "threads": {
+    "views": 0,
+    "likes": 0,
+    "reposts": 0,
+    "shares": 0
+   },
+   "tiktok": {
+    "views": 405,
+    "likes": 9,
+    "shares": 0,
+    "read_at": "2026-12-27T00:09:06.375Z",
+    "age_h": 48.1,
+    "source": "live.json, local reflog of origin/live-stats (first read >=48 h)",
+    "lifetime_latest": {
+     "views": 406,
+     "likes": 9,
+     "shares": 0,
+     "read_at": "2026-12-28T04:32:52.017Z",
+     "age_h": 76.5,
+     "note": "lifetime count at the newest read, not a 48 h figure"
+    }
+   },
+   "youtube": {
+    "views": 1052,
+    "likes": 10,
+    "shares": 0,
+    "read_at": "2026-12-27T00:09:06.375Z",
+    "age_h": 48.1,
+    "source": "live.json, local reflog of origin/live-stats (first read >=48 h)",
+    "lifetime_latest": {
+     "views": 1054,
+     "likes": 10,
+     "shares": 0,
+     "read_at": "2026-12-28T04:32:52.017Z",
+     "age_h": 76.5,
+     "note": "lifetime count at the newest read, not a 48 h figure"
+    }
+   },
+   "method": "First daily snapshot at least 48 h after the Instagram post (sent.json time), by the snapshot's own read_at (21-27 Dec runs landed 11:26-12:35 UTC, so posts are scored at 58-60 h). Facebook plays = snapshot reel views, reactions = likes. TikTok/YouTube: '48h' = first live.json read at least 48 h after that network's own post time (214 versions in the local reflog of origin/live-stats, newest read 2026-12-28T04:32Z); 'lifetime_latest' = the newest live.json read (lifetime counts, not 48 h). Computed by script (/tmp/evalrev4/outcomes.py), not by hand. Filled at the 28 Dec 2026 review.",
+   "instagram_shares_per_1000_reached": 0.0,
+   "all_networks_shares_per_1000": 0.0,
+   "all_networks_note": "0 shares+reposts / 2037 (IG reach + FB plays + Threads views + TikTok views + YouTube views; TikTok/YouTube at their 48 h read where one exists, else the newest read)",
+   "note": "Best Instagram skip (26.1%) and average watch (20.3 s) of the week, and the figures moved between snapshots, so they look real. 0 shares on every network."
+  }
+ },
+ {
+  "story": "094 (Harry Kewell, Leeds top of the league 2000; day 10)",
+  "gate": "none: no gate score before install",
+  "date": "2026-12-28",
+  "scores": {},
+  "total": null,
+  "bar": null,
+  "pass": null,
+  "fixes": [],
+  "owner_verdict": "Owner replaced the hook on 19 Dec 2026 (story-094/script.md line 30) and kept open a swap of lines 8-10 for a 2006 World Cup ending (line 32). The posted Reel keeps the Leeds ending ('Kewell's Leeds: unlucky, or reckless?'). The changed hook was never re-scored (proposal 7). No finished-Reel confirmation recorded.",
+  "flag": "no gate score before install",
+  "logged_note": "Added at the 28 Dec 2026 review so that every posted Reel has a row. No reel-evaluator wrote a gate row for this Reel before it was installed (20 Dec, reels release). Scores found elsewhere are listed in gate_evidence_outside_log; they are not this row's scores and none scores the posted words independently.",
+  "gate_evidence_outside_log": "Writer self-score 12/14 (writer: \"Self-score; an independent evaluator should re-score\") (story-094/script.md line 81). Independent script check: batch-21dec/verify-085-088.md, 086 Kewell: FIX, no rubric total (hook gave the answer away; lines 8-9 repeat story 035; one painting invents faces). check_reel.py: 1 measured failure (every word survives the music; story-094/check.log on the installed build: log 18:27:27, final 18:26:43). No gate 1, no gate 3. Installed 20 Dec 2026.",
+  "outcome": {
+   "status": "PROVISIONAL (younger than 48 h at the newest snapshot; final at the next review)",
+   "posted_as": "story 094 harry-kewell-leeds-top-of-the-league-2000: Facebook reel 2636110250149257, Instagram media 18161468632460420, Instagram and Threads 2026-12-26T02:02Z (data/sent.json)",
+   "mapping_evidence": "sent.json reel sha1 f5d9969b2da9c8aba2587c9f31a499ad1d419c17 = sha1 of ~/Developer/football-stories-samples/story-094/final.mp4 (checked 28 Dec 2026).",
+   "snapshot": "data/metrics/2026-12-27.json (read 2026-12-27T11:36Z, 33.6 h after the Instagram post)",
+   "instagram": {
+    "reach": 112,
+    "views": 122,
+    "likes": 1,
+    "comments": 0,
+    "shares": 0,
+    "saves": 0,
+    "skip_rate_pct": 42.9,
+    "avg_watch_s": 13.5
+   },
+   "facebook": {
+    "plays": 279,
+    "reactions": 0,
+    "shares": 0
+   },
+   "threads": {
+    "views": 2,
+    "likes": 0,
+    "reposts": 0,
+    "shares": 0
+   },
+   "tiktok": {
+    "views": 92,
+    "likes": 1,
+    "shares": 0,
+    "read_at": "2026-12-28T02:07:52.048Z",
+    "age_h": 48.0,
+    "source": "live.json, local reflog of origin/live-stats (first read >=48 h)",
+    "lifetime_latest": {
+     "views": 93,
+     "likes": 1,
+     "shares": 0,
+     "read_at": "2026-12-28T04:32:52.017Z",
+     "age_h": 50.5,
+     "note": "lifetime count at the newest read, not a 48 h figure"
+    }
+   },
+   "youtube": {
+    "views": 727,
+    "likes": 8,
+    "shares": 0,
+    "read_at": "2026-12-28T02:07:52.048Z",
+    "age_h": 48.0,
+    "source": "live.json, local reflog of origin/live-stats (first read >=48 h)",
+    "lifetime_latest": {
+     "views": 743,
+     "likes": 8,
+     "shares": 0,
+     "read_at": "2026-12-28T04:32:52.017Z",
+     "age_h": 50.4,
+     "note": "lifetime count at the newest read, not a 48 h figure"
+    }
+   },
+   "method": "First daily snapshot at least 48 h after the Instagram post (sent.json time), by the snapshot's own read_at (21-27 Dec runs landed 11:26-12:35 UTC, so posts are scored at 58-60 h). Facebook plays = snapshot reel views, reactions = likes. TikTok/YouTube: '48h' = first live.json read at least 48 h after that network's own post time (214 versions in the local reflog of origin/live-stats, newest read 2026-12-28T04:32Z); 'lifetime_latest' = the newest live.json read (lifetime counts, not 48 h). Computed by script (/tmp/evalrev4/outcomes.py), not by hand. Filled at the 28 Dec 2026 review.",
+   "instagram_shares_per_1000_reached": 0.0,
+   "all_networks_shares_per_1000": 0.0,
+   "all_networks_note": "0 shares+reposts / 1212 (IG reach + FB plays + Threads views + TikTok views + YouTube views; TikTok/YouTube at their 48 h read where one exists, else the newest read)",
+   "note": "Provisional: Instagram, Facebook and Threads from the 33.6 h read; final from data/metrics/2026-12-28.json at the next review. TikTok (92 views at 48 h, the lowest of the week) and YouTube are already 48 h figures."
+  }
+ },
+ {
+  "story": "095 (Steven Gerrard, two penalties then goodbye (after the countdown))",
+  "gate": "none: no gate score before install",
+  "date": "2026-12-28",
+  "scores": {},
+  "total": null,
+  "bar": null,
+  "pass": null,
+  "fixes": [],
+  "owner_verdict": "Script put to the owner in batch-21dec/SCRIPTS-for-owner.md (18 Dec); approval recorded only in the 21 Dec review's summary of the festive set, not in story-095/script.md or docs/fact-checks/095.md. No finished-Reel confirmation recorded.",
+  "flag": "no gate score before install",
+  "logged_note": "Added at the 28 Dec 2026 review so that every posted Reel has a row. No reel-evaluator wrote a gate row for this Reel before it was installed (20 Dec, reels release). Scores found elsewhere are listed in gate_evidence_outside_log; they are not this row's scores and none scores the posted words independently.",
+  "gate_evidence_outside_log": "Writer self-score 13/14 (story-095/script.md line 89). Independent script check: batch-21dec/verify-085-088.md, 087 Gerrard: FIX, no rubric total (two local repaints, one wording fix). check_reel.py: 1 measured failure (every word survives the music; story-095/build/check.txt on the installed build: 18:37:48 vs final 18:37:31). No gate 1, no gate 3. Installed 20 Dec 2026.",
+  "outcome": {
+   "status": "PROVISIONAL (younger than 48 h at the newest snapshot; final at the next review)",
+   "posted_as": "story 095 steven-gerrard-two-penalties-then-goodbye: Facebook reel 2086825292244433, Instagram media 18114200762298408, Instagram and Threads 2026-12-27T02:04Z (data/sent.json)",
+   "mapping_evidence": "sent.json reel sha1 6eb13da4457d6d3cde1bbc19e65fb849f8114aa9 = sha1 of ~/Developer/football-stories-samples/story-095/final.mp4 (checked 28 Dec 2026).",
+   "snapshot": "data/metrics/2026-12-27.json (read 2026-12-27T11:36Z, 9.5 h after the Instagram post)",
+   "instagram": {
+    "reach": 113,
+    "views": 121,
+    "likes": 0,
+    "comments": 0,
+    "shares": 0,
+    "saves": 0,
+    "skip_rate_pct": 39.3,
+    "avg_watch_s": 12.1
+   },
+   "facebook": {
+    "plays": 201,
+    "reactions": 0,
+    "shares": 0
+   },
+   "threads": {
+    "views": 0,
+    "likes": 0,
+    "reposts": 0,
+    "shares": 0
+   },
+   "tiktok": {
+    "views": null,
+    "likes": null,
+    "shares": null,
+    "note": "no live.json read 48 h after posting yet",
+    "lifetime_latest": {
+     "views": 506,
+     "likes": 12,
+     "shares": 0,
+     "read_at": "2026-12-28T04:32:52.017Z",
+     "age_h": 26.4,
+     "note": "lifetime count at the newest read, not a 48 h figure"
+    }
+   },
+   "youtube": {
+    "views": null,
+    "likes": null,
+    "shares": null,
+    "note": "no live.json read 48 h after posting yet",
+    "lifetime_latest": {
+     "views": 546,
+     "likes": 6,
+     "shares": 0,
+     "read_at": "2026-12-28T04:32:52.017Z",
+     "age_h": 26.4,
+     "note": "lifetime count at the newest read, not a 48 h figure"
+    }
+   },
+   "method": "First daily snapshot at least 48 h after the Instagram post (sent.json time), by the snapshot's own read_at (21-27 Dec runs landed 11:26-12:35 UTC, so posts are scored at 58-60 h). Facebook plays = snapshot reel views, reactions = likes. TikTok/YouTube: '48h' = first live.json read at least 48 h after that network's own post time (214 versions in the local reflog of origin/live-stats, newest read 2026-12-28T04:32Z); 'lifetime_latest' = the newest live.json read (lifetime counts, not 48 h). Computed by script (/tmp/evalrev4/outcomes.py), not by hand. Filled at the 28 Dec 2026 review.",
+   "instagram_shares_per_1000_reached": 0.0,
+   "all_networks_shares_per_1000": 0.0,
+   "all_networks_note": "0 shares+reposts / 1366 (IG reach + FB plays + Threads views + TikTok views + YouTube views; TikTok/YouTube at their 48 h read where one exists, else the newest read)",
+   "note": "Provisional: 9.5 h read. Final from data/metrics/2026-12-29.json; TikTok/YouTube 48 h from live.json after 29 Dec 02:06Z."
+  }
+ },
+ {
+  "story": "064 (Super Depor, Deportivo 1988-2000; moved from countdown day 5 to 28 Dec)",
+  "gate": "none: no gate score before install",
+  "date": "2026-12-28",
+  "scores": {},
+  "total": null,
+  "bar": null,
+  "pass": null,
+  "fixes": [],
+  "owner_verdict": "Owner kept 064 Super Depor for 28 Dec (owner, 18 Dec; commit 44733b6 and drafts/weekly-2026-12-26/BRIEF-COMMON.md). No recorded owner verdict on the script or the finished Reel (docs/fact-checks/064.md records none; data/new-style.json unchanged since 2 Dec).",
+  "flag": "no gate score before install",
+  "logged_note": "Added at the 28 Dec 2026 review so that every posted Reel has a row. 064 was already counted in the gap (re-uploaded 18 Dec). Scores found elsewhere are listed in gate_evidence_outside_log; they are not this row's scores.",
+  "gate_evidence_outside_log": "Writer self-score 13/14 (story-064/script.md line 79), with S7=2 on an estimate of 'about 61 to 62 s ... under end_src 62.5 (measure after voicing)'. Measured: the installed final.mp4 is 65.4 s on sample 3 (end_src 62.5), so reel.py applies the 8-bar music repeat (reel.py line 380): by the rubric S7 is 1 ('fits only with a music loop'), so the measured self-score would be 12/14. check.log is dated 14 Dec but final.mp4 18 Dec; the reviewer re-ran check_reel.py on the installed final.mp4 on 28 Dec (output /tmp/evalrev4/chk064/check.txt): same result, every sound and picture measure PASS, 1 measured failure (every word survives the music: respellings such as 'Ryazor', 'trussing', 'Miraslav Dukic', plus 'debt' heard as 'that' and 'they're one win' as 'there won win'). No gate 1, no gate 3.",
+  "outcome": "pending: posted 2026-12-28T00:03Z (Facebook reel 1824681995278007, Instagram media 18151725493598136). sent.json reel sha1 5ca17b699765f4662e909ecfbc3b579b6c0e1ae1 = sha1 of ~/Developer/football-stories-samples/story-064/final.mp4 (checked 28 Dec 2026). First snapshot at least 48 h old will be data/metrics/2026-12-30.json. Early read (live.json 2026-12-28T04:32Z): TikTok 95 views, 0 likes, 0 shares at 4.4 h; YouTube 11 views at 4.4 h."
  }
 ]

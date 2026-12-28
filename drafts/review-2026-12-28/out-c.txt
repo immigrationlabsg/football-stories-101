@@ -1,0 +1,44 @@
+## flags
+this week scored instagram den [(89, 120), (90, 104), (91, 111), (92, 115), (93, 114)] median 114 >3x: []
+this week scored facebook den [(89, 365), (90, 143), (91, 101), (92, 606), (93, 466)] median 365 >3x: []
+last week instagram den [(56, 124), (59, 108), (80, 109), (60, 107), (61, 109), (62, 115), (63, 117)] median 109 >3x: []
+last week facebook den [(56, 201), (59, 203), (80, 205), (60, 197), (61, 118), (62, 214), (63, 193)] median 201 >3x: []
+IG watch/skip 089-093 [(89, 67.6, 27.7), (90, 83.7, 34.6), (91, 13.0, 36.7), (92, 11.9, 33.3), (93, 20.3, 26.1)]
+IG watch mean excl 089,090: 15.07 skip mean excl 32.03
+IG watch median all 5: 20.3
+061 IG obs [('2026-12-18', 2, 100, 1.142), ('2026-12-19', 2, 100, 1.142), ('2026-12-20', 2, 100, 1.142), ('2026-12-21', 2, 100, 1.142), ('2026-12-22', 2, 100, 1.142), ('2026-12-23', 2, 100, 1.142)]
+
+## followers: snapshots (FB,IG,Threads) at weekly marks, Singapore-day files
+2026-11-16 2026-11-16T13:21:16.323Z FB 3 IG 1 Threads 0
+2026-11-23 2026-11-23T15:41:10.030Z FB 6 IG 1 Threads 0
+2026-11-30 no file (gap)
+2026-12-07 no file (gap)
+2026-12-14 2026-12-13T19:43:29.092Z FB 12 IG 1 Threads 0
+2026-12-21 2026-12-21T12:35:18.154Z FB 14 IG 4 Threads 0
+2026-12-27 2026-12-27T11:36:43.959Z FB 17 IG 5 Threads 0
+
+## followers, all days 12-14..12-27
+2026-12-14 FB 12 IG 1 Th 0
+2026-12-15 FB 12 IG 2 Th 0
+2026-12-16 FB 13 IG 3 Th 0
+2026-12-17 FB 13 IG 3 Th 0
+2026-12-18 FB 13 IG 3 Th 0
+2026-12-19 FB 13 IG 3 Th 0
+2026-12-20 FB 14 IG 4 Th 0
+2026-12-21 FB 14 IG 4 Th 0
+2026-12-22 FB 14 IG 4 Th 0
+2026-12-23 FB 14 IG 4 Th 0
+2026-12-24 FB 14 IG 4 Th 0
+2026-12-25 FB 14 IG 4 Th 0
+2026-12-26 FB 15 IG 5 Th 0
+2026-12-27 FB 17 IG 5 Th 0
+
+## YouTube/TikTok followers from live.json reflog (nearest read to 05:00Z of date)
+2026-11-16 ('2026-11-16T04:38:09.350Z', {'instagram': '1', 'tiktok': '0', 'youtube': '6', 'threads': '0'})
+2026-11-23 ('2026-11-23T04:47:48.254Z', {'instagram': '1', 'tiktok': '0', 'youtube': '16', 'threads': '0'})
+2026-11-30 ('2026-11-30T04:53:08.613Z', {'instagram': '1', 'tiktok': '0', 'youtube': '23', 'threads': '0'})
+2026-12-07 ('2026-12-07T05:01:12.688Z', {'instagram': '1', 'tiktok': '0', 'youtube': '24', 'threads': '0'})
+2026-12-14 ('2026-12-14T04:57:14.006Z', {'instagram': '2', 'tiktok': '2', 'youtube': '29', 'threads': '0'})
+2026-12-21 ('2026-12-21T04:51:58.247Z', {'instagram': '4', 'tiktok': '2', 'youtube': '31', 'threads': '0'})
+2026-12-28 ('2026-12-28T04:32:52.017Z', {'instagram': '5', 'tiktok': '3', 'youtube': '35', 'threads': '0'})
+earliest/latest reflog entries 2026-11-11T12:39:00.943Z 2026-12-28T04:32:52.017Z 214
