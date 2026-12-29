@@ -1939,6 +1939,31 @@
       "at": "2026-12-28T00:03:54.038Z",
       "detail": "thread 17995939056094433 (cards, Reel in reply, topic Football)",
       "story": "super-depor-deportivo-champions-2000"
+    },
+    {
+      "number": 65,
+      "network": "facebook",
+      "status": "posted",
+      "at": "2026-12-29T00:03:33.516Z",
+      "detail": "posted reel 2118541878831178 (music: cinematic-trailer)",
+      "story": "manchester-united-class-of-92",
+      "reel": "c3c65380330545f6ec065dc27fc96d1ab50fb90b"
+    },
+    {
+      "number": 65,
+      "network": "instagram",
+      "status": "posted",
+      "at": "2026-12-29T00:03:33.516Z",
+      "detail": "reel media 17974686108232626",
+      "story": "manchester-united-class-of-92"
+    },
+    {
+      "number": 65,
+      "network": "threads",
+      "status": "posted",
+      "at": "2026-12-29T00:03:33.517Z",
+      "detail": "thread 18141788692784855 (cards, Reel in reply, topic Football)",
+      "story": "manchester-united-class-of-92"
     }
   ]
 }
