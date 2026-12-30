@@ -1964,6 +1964,31 @@
       "at": "2026-12-29T00:03:33.517Z",
       "detail": "thread 18141788692784855 (cards, Reel in reply, topic Football)",
       "story": "manchester-united-class-of-92"
+    },
+    {
+      "number": 96,
+      "network": "facebook",
+      "status": "posted",
+      "at": "2026-12-30T00:03:30.593Z",
+      "detail": "posted reel 1451122833471859 (music: sports-documentary)",
+      "story": "gareth-bale-then-came-christmas",
+      "reel": "12be8a7e62da5911c7d9caaeed5d00e3deeac203"
+    },
+    {
+      "number": 96,
+      "network": "instagram",
+      "status": "posted",
+      "at": "2026-12-30T00:03:30.593Z",
+      "detail": "reel media 18137312449688138",
+      "story": "gareth-bale-then-came-christmas"
+    },
+    {
+      "number": 96,
+      "network": "threads",
+      "status": "posted",
+      "at": "2026-12-30T00:03:30.593Z",
+      "detail": "thread 18193106761424636 (cards, Reel in reply, topic Football)",
+      "story": "gareth-bale-then-came-christmas"
     }
   ]
 }
