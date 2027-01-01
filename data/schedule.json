@@ -17,6 +17,16 @@
     "2026-12-11",
     "2026-12-15"
   ],
+  "owner_holds": {
+    "2027-01-01": "Raphinha (repost today, replaces 098 Galatasaray)",
+    "2027-01-02": "Clyde Best",
+    "2027-01-03": "Geronimo Rulli",
+    "2027-01-04": "Luis de la Fuente",
+    "2027-01-05": "Christos Tzolis",
+    "2027-01-06": "Axel Disasi",
+    "2027-01-07": "Marcus Rashford"
+  },
+  "_owner_holds_help": "Dates and trending stories the owner approved on 1 Jan 2027. These dates are NOT free: no automatic run may fill them. 099-103 were set to draft the same day to make room; do not put them back or date them without the owner.",
   "_open_slots_help": "Singapore dates left free on purpose (owner, 18 Nov 2026: the cancelled Guess the legend days, to fill with trending stories). Verify warns, not errors, while one is still empty.",
   "_guess_the_legend_stopped": "Owner, 18 Nov 2026: cancel Guess the legend; quizzes 035, 044 and 053 set to draft. Was 2026-11-05.",
   "guess_the_legend_every": 9,
