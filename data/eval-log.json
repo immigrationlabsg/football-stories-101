@@ -5289,5 +5289,215 @@
   "pass": true,
   "fixes": [],
   "owner_verdict": "Owner approved posting, 1 Jan 2027: 'Let's go ahead for Raphina story ... post Raphina' (final.mp4 sha1 2bf113781cb1)"
+ },
+ {
+  "story": "Clyde Best (2 Jan 2027)",
+  "gate": "Gate 1 (pitch)",
+  "date": "2027-01-01",
+  "scores": {},
+  "total": 9,
+  "bar": null,
+  "pass": true,
+  "fixes": [],
+  "owner_verdict": "Owner approved the line-up and hook, 1 Jan 2027"
+ },
+ {
+  "story": "Clyde Best (2 Jan 2027)",
+  "gate": "Gate 2 (script, first scored)",
+  "date": "2027-01-01",
+  "scores": {},
+  "total": 12,
+  "bar": 12,
+  "pass": false,
+  "fixes": [],
+  "owner_verdict": null
+ },
+ {
+  "story": "Clyde Best (2 Jan 2027)",
+  "gate": "Gate 2 (script v3)",
+  "date": "2027-01-01",
+  "scores": {},
+  "total": 13,
+  "bar": 12,
+  "pass": true,
+  "fixes": [
+   "airport detour and goal total cut; 'he says' on line 4; 160 words"
+  ],
+  "owner_verdict": null
+ },
+ {
+  "story": "Geronimo Rulli (3 Jan 2027)",
+  "gate": "Gate 1 (pitch)",
+  "date": "2027-01-01",
+  "scores": {},
+  "total": 9,
+  "bar": null,
+  "pass": true,
+  "fixes": [],
+  "owner_verdict": "Owner approved the line-up and hook, 1 Jan 2027"
+ },
+ {
+  "story": "Geronimo Rulli (3 Jan 2027)",
+  "gate": "Gate 2 (script, first scored)",
+  "date": "2027-01-01",
+  "scores": {},
+  "total": 12,
+  "bar": 12,
+  "pass": true,
+  "fixes": [],
+  "owner_verdict": null
+ },
+ {
+  "story": "Geronimo Rulli (3 Jan 2027)",
+  "gate": "Gate 2 (script v2)",
+  "date": "2027-01-01",
+  "scores": {},
+  "total": 13,
+  "bar": 12,
+  "pass": true,
+  "fixes": [
+   "clubs filled in; payoff rewritten; 'benched'"
+  ],
+  "owner_verdict": null
+ },
+ {
+  "story": "Luis de la Fuente (4 Jan 2027)",
+  "gate": "Gate 1 (pitch)",
+  "date": "2027-01-01",
+  "scores": {},
+  "total": 9,
+  "bar": null,
+  "pass": true,
+  "fixes": [],
+  "owner_verdict": "Owner approved the line-up and hook, 1 Jan 2027"
+ },
+ {
+  "story": "Luis de la Fuente (4 Jan 2027)",
+  "gate": "Gate 2 (script, first scored)",
+  "date": "2027-01-01",
+  "scores": {},
+  "total": 13,
+  "bar": 12,
+  "pass": true,
+  "fixes": [],
+  "owner_verdict": null
+ },
+ {
+  "story": "Luis de la Fuente (4 Jan 2027)",
+  "gate": "Gate 2 (script v2)",
+  "date": "2027-01-01",
+  "scores": {},
+  "total": 14,
+  "bar": 12,
+  "pass": true,
+  "fixes": [
+   "payoff returns to the newspaper advert; Morientes line cut to what two sources say"
+  ],
+  "owner_verdict": null
+ },
+ {
+  "story": "Christos Tzolis (5 Jan 2027)",
+  "gate": "Gate 1 (pitch)",
+  "date": "2027-01-01",
+  "scores": {},
+  "total": 8,
+  "bar": null,
+  "pass": true,
+  "fixes": [],
+  "owner_verdict": "Owner approved the line-up and hook, 1 Jan 2027"
+ },
+ {
+  "story": "Christos Tzolis (5 Jan 2027)",
+  "gate": "Gate 2 (script, first scored)",
+  "date": "2027-01-01",
+  "scores": {},
+  "total": 12,
+  "bar": 12,
+  "pass": false,
+  "fixes": [],
+  "owner_verdict": null
+ },
+ {
+  "story": "Christos Tzolis (5 Jan 2027)",
+  "gate": "Gate 2 (script v2)",
+  "date": "2027-01-01",
+  "scores": {},
+  "total": 14,
+  "bar": 12,
+  "pass": true,
+  "fixes": [
+   "'a winner'; Jans named as the coach; exact quote; 'moved', not 'dropped'"
+  ],
+  "owner_verdict": null
+ },
+ {
+  "story": "Axel Disasi (6 Jan 2027)",
+  "gate": "Gate 1 (pitch)",
+  "date": "2027-01-01",
+  "scores": {},
+  "total": 7,
+  "bar": null,
+  "pass": false,
+  "fixes": [],
+  "owner_verdict": "Owner approved the line-up and hook, 1 Jan 2027"
+ },
+ {
+  "story": "Axel Disasi (6 Jan 2027)",
+  "gate": "Gate 2 (script, first scored)",
+  "date": "2027-01-01",
+  "scores": {},
+  "total": 13,
+  "bar": 12,
+  "pass": true,
+  "fixes": [],
+  "owner_verdict": null
+ },
+ {
+  "story": "Axel Disasi (6 Jan 2027)",
+  "gate": "Gate 2 (script v2)",
+  "date": "2027-01-01",
+  "scores": {},
+  "total": 14,
+  "bar": 12,
+  "pass": true,
+  "fixes": [
+   "hook ends 'against Chelsea'"
+  ],
+  "owner_verdict": null
+ },
+ {
+  "story": "Marcus Rashford (7 Jan 2027)",
+  "gate": "Gate 1 (pitch)",
+  "date": "2027-01-01",
+  "scores": {},
+  "total": 9,
+  "bar": null,
+  "pass": false,
+  "fixes": [],
+  "owner_verdict": "Owner approved the line-up and hook, 1 Jan 2027"
+ },
+ {
+  "story": "Marcus Rashford (7 Jan 2027)",
+  "gate": "Gate 2 (script, first scored)",
+  "date": "2027-01-01",
+  "scores": {},
+  "total": 12,
+  "bar": 12,
+  "pass": true,
+  "fixes": [],
+  "owner_verdict": null
+ },
+ {
+  "story": "Marcus Rashford (7 Jan 2027)",
+  "gate": "Gate 2 (script v2)",
+  "date": "2027-01-01",
+  "scores": {},
+  "total": 13,
+  "bar": 12,
+  "pass": true,
+  "fixes": [
+   "hook reworded to what Amorim said; night out and single-source sprint count cut; line 9 then replaced as the evaluator asked, not re-scored"
+  ],
+  "owner_verdict": null
  }
 ]
