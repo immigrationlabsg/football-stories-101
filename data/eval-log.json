@@ -5186,5 +5186,108 @@
   "logged_note": "Added at the 28 Dec 2026 review so that every posted Reel has a row. 064 was already counted in the gap (re-uploaded 18 Dec). Scores found elsewhere are listed in gate_evidence_outside_log; they are not this row's scores.",
   "gate_evidence_outside_log": "Writer self-score 13/14 (story-064/script.md line 79), with S7=2 on an estimate of 'about 61 to 62 s ... under end_src 62.5 (measure after voicing)'. Measured: the installed final.mp4 is 65.4 s on sample 3 (end_src 62.5), so reel.py applies the 8-bar music repeat (reel.py line 380): by the rubric S7 is 1 ('fits only with a music loop'), so the measured self-score would be 12/14. check.log is dated 14 Dec but final.mp4 18 Dec; the reviewer re-ran check_reel.py on the installed final.mp4 on 28 Dec (output /tmp/evalrev4/chk064/check.txt): same result, every sound and picture measure PASS, 1 measured failure (every word survives the music: respellings such as 'Ryazor', 'trussing', 'Miraslav Dukic', plus 'debt' heard as 'that' and 'they're one win' as 'there won win'). No gate 1, no gate 3.",
   "outcome": "pending: posted 2026-12-28T00:03Z (Facebook reel 1824681995278007, Instagram media 18151725493598136). sent.json reel sha1 5ca17b699765f4662e909ecfbc3b579b6c0e1ae1 = sha1 of ~/Developer/football-stories-samples/story-064/final.mp4 (checked 28 Dec 2026). First snapshot at least 48 h old will be data/metrics/2026-12-30.json. Early read (live.json 2026-12-28T04:32Z): TikTok 95 views, 0 likes, 0 shares at 4.4 h; YouTube 11 views at 4.4 h."
+ },
+ {
+  "story": "104 (Raphinha, the call home; posted in place of 098 Hagi, 1 Jan 2027)",
+  "gate": "Gate 1 (pitch)",
+  "date": "2027-01-01",
+  "scores": {},
+  "total": 9,
+  "bar": null,
+  "pass": true,
+  "fixes": [
+   "hook reworded"
+  ],
+  "owner_verdict": "Owner approved the line-up and hook, 1 Jan 2027"
+ },
+ {
+  "story": "104 (Raphinha, the call home; posted in place of 098 Hagi, 1 Jan 2027)",
+  "gate": "Gate 2 (script v1)",
+  "date": "2027-01-01",
+  "scores": {},
+  "total": 13,
+  "bar": 12,
+  "pass": false,
+  "fixes": [
+   "attribute his own account"
+  ],
+  "owner_verdict": null
+ },
+ {
+  "story": "104 (Raphinha, the call home; posted in place of 098 Hagi, 1 Jan 2027)",
+  "gate": "Gate 2 (script v2)",
+  "date": "2027-01-01",
+  "scores": {},
+  "total": 13,
+  "bar": 12,
+  "pass": false,
+  "fixes": [
+   "attribution",
+   "'That summer' read as 2022, was 2024"
+  ],
+  "owner_verdict": null
+ },
+ {
+  "story": "104 (Raphinha, the call home; posted in place of 098 Hagi, 1 Jan 2027)",
+  "gate": "Gate 2 (script v3, final)",
+  "date": "2027-01-01",
+  "scores": {
+   "S1": 2,
+   "S2": 1,
+   "S3": 2,
+   "S4": 2,
+   "S5": 2,
+   "S6": 2,
+   "S7": 1
+  },
+  "total": 12,
+  "bar": 12,
+  "pass": true,
+  "fixes": [],
+  "owner_verdict": "Owner approved, 1 Jan 2027: 'Yes let's go ahead with Raphina story'"
+ },
+ {
+  "story": "104 (Raphinha, the call home; posted in place of 098 Hagi, 1 Jan 2027)",
+  "gate": "Gate 3 (cut 2)",
+  "date": "2027-01-01",
+  "scores": {
+   "F1": 2,
+   "F2": 1,
+   "F3": 1,
+   "F4": 1,
+   "F5": 2,
+   "F6": 2,
+   "F7": 0
+  },
+  "total": 9,
+  "bar": 12,
+  "pass": false,
+  "fixes": [
+   "wrong maker's logo on the Avai shirt (s04), repainted",
+   "Brentford and 43 GOALS labels covered his head, moved",
+   "zoom cut his face under the mum quote, held wider",
+   "Avai label now names the city",
+   "F7 scored 0 because the evaluator did not see the page, which was in a separate clone"
+  ],
+  "owner_verdict": null
+ },
+ {
+  "story": "104 (Raphinha, the call home; posted in place of 098 Hagi, 1 Jan 2027)",
+  "gate": "Gate 3 (cut 3, final)",
+  "date": "2027-01-01",
+  "scores": {
+   "F1": 2,
+   "F2": 1,
+   "F3": 1,
+   "F4": 2,
+   "F5": 2,
+   "F6": 2,
+   "F7": 2
+  },
+  "total": 12,
+  "bar": 12,
+  "pass": true,
+  "fixes": [],
+  "owner_verdict": "Owner approved posting, 1 Jan 2027: 'Let's go ahead for Raphina story ... post Raphina' (final.mp4 sha1 2bf113781cb1)"
  }
 ]
