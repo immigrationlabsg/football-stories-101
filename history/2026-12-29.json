@@ -1,0 +1,1108 @@
+{
+ "schema": 1,
+ "day": "2026-12-29",
+ "read_at": "2026-12-29T04:00:03.423Z",
+ "counts": {
+  "bbc": 81,
+  "guardian": 59,
+  "espn": 17,
+  "google-trends": 30,
+  "wikipedia": 52
+ },
+ "errors": [],
+ "hooks": [
+  {
+   "type": "new",
+   "score": 6.5,
+   "names": [
+    "Marcus Rashford"
+   ],
+   "why": [
+    "BBC: Rashford scores stunner as Man Utd beat Forest",
+    "BBC: How Rashford gave Man Utd something different in number nine role",
+    "BBC: Rashford ends two-year wait for Man Utd goal - but no corner turned yet",
+    "GUARDIAN: Freedom and desire: Pochettino instils new belief in Manchester United attack | Will Unwin"
+   ],
+   "headline": "Marcus Rashford is trending: pitch a lesser-known story about them, opened with today's news."
+  },
+  {
+   "type": "anniversary",
+   "score": 4.01,
+   "anniversary": {
+    "date": "01-03",
+    "year": 2023,
+    "title": "Ronaldo unveiled by Al Nassr in Riyadh",
+    "people": [
+     "Cristiano Ronaldo"
+    ],
+    "clubs": [
+     "Al Nassr FC"
+    ],
+    "countries": [
+     "Portugal",
+     "Saudi Arabia"
+    ],
+    "angle": "The deal was agreed on 30 December 2022, he was presented at 25,000-capacity Mrsool Park on 3 January, and debuted on 22 January 2023 in a 1-0 win over Al-Ettifaq.",
+    "round": false,
+    "sources": [
+     "https://en.wikipedia.org/wiki/Cristiano_Ronaldo",
+     "https://global.espn.com/football/story/_/id/37635233/cristiano-ronaldo-unveiled-saudi-pro-league-club-al-nassr"
+    ],
+    "yearsAgo": 4,
+    "inDays": 5
+   },
+   "names": [
+    "Cristiano Ronaldo",
+    "Portugal",
+    "Saudi Arabia"
+   ],
+   "headline": "In 5 days (01-03): 4 years since Ronaldo unveiled by Al Nassr in Riyadh. Angle: The deal was agreed on 30 December 2022, he was presented at 25,000-capacity Mrsool Park on 3 January, and debuted on 22 January 2023 in a 1-0 win over Al-Ettifaq.",
+   "why": [
+    "BBC: Scoring 1,000 goals would top winning Ballon d'Or - Ronaldo",
+    "ESPN: Ronaldo: Scoring 1,000 goals will be bigger than first Ballon d'Or",
+    "Wikipedia en: 20,308 reads of \"Cristiano Ronaldo\""
+   ],
+   "coveredIn": [
+    10,
+    13,
+    29,
+    43,
+    71,
+    900,
+    911
+   ]
+  },
+  {
+   "type": "bank",
+   "score": 3.89,
+   "story": {
+    "number": 97,
+    "title": "Cruyff v Cristiano Ronaldo / A Ballon d'Or and a double on 31 December",
+    "date": "2026-12-31"
+   },
+   "names": [
+    "Cristiano Ronaldo",
+    "Wayne Rooney",
+    "Manchester United",
+    "Liverpool",
+    "Barcelona",
+    "Bayern Munich",
+    "Portugal"
+   ],
+   "headline": "Story 097 \"Cruyff v Cristiano Ronaldo / A Ballon d'Or and a double on 31 December\" (due 2026-12-31) features Cristiano Ronaldo, Wayne Rooney, trending now: move it up or open with today's news.",
+   "why": [
+    "BBC: Scoring 1,000 goals would top winning Ballon d'Or - Ronaldo",
+    "ESPN: Ronaldo: Scoring 1,000 goals will be bigger than first Ballon d'Or",
+    "Wikipedia en: 20,308 reads of \"Cristiano Ronaldo\"",
+    "Wikipedia es: 3,487 reads of \"Cristiano Ronaldo\""
+   ]
+  },
+  {
+   "type": "anniversary",
+   "score": 3.83,
+   "anniversary": {
+    "date": "01-09",
+    "year": 2017,
+    "title": "Ronaldo wins the first Best FIFA Men's Player award",
+    "people": [
+     "Cristiano Ronaldo",
+     "Claudio Ranieri"
+    ],
+    "clubs": [
+     "Real Madrid CF",
+     "Leicester City F.C."
+    ],
+    "countries": [
+     "Portugal",
+     "Switzerland"
+    ],
+    "angle": "The Puskas Award that night went to Mohd Faiz Subri for a goal in a 2016 Malaysia Super League match between Penang and Pahang.",
+    "round": true,
+    "sources": [
+     "https://en.wikipedia.org/wiki/2016_The_Best_FIFA_Football_Awards",
+     "https://www.rte.ie/sport/soccer/2017/0109/843744-cristiano-ronaldo"
+    ],
+    "yearsAgo": 10,
+    "inDays": 11
+   },
+   "names": [
+    "Cristiano Ronaldo",
+    "Portugal"
+   ],
+   "headline": "In 11 days (01-09): 10 years since Ronaldo wins the first Best FIFA Men's Player award (round anniversary). Angle: The Puskas Award that night went to Mohd Faiz Subri for a goal in a 2016 Malaysia Super League match between Penang and Pahang.",
+   "why": [
+    "BBC: Scoring 1,000 goals would top winning Ballon d'Or - Ronaldo",
+    "ESPN: Ronaldo: Scoring 1,000 goals will be bigger than first Ballon d'Or",
+    "Wikipedia en: 20,308 reads of \"Cristiano Ronaldo\""
+   ],
+   "coveredIn": [
+    10,
+    13,
+    29,
+    42,
+    43,
+    71,
+    900,
+    911
+   ]
+  },
+  {
+   "type": "new",
+   "score": 3.6,
+   "names": [
+    "Mauricio Pochettino"
+   ],
+   "why": [
+    "BBC: Man Utd transfer stance could open door to Amad exit",
+    "BBC: Pochettino 'so happy' with win over Forest",
+    "GUARDIAN: Freedom and desire: Pochettino instils new belief in Manchester United attack | Will Unwin",
+    "ESPN: Poch: 'Not on the table' for Rashford to leave amid Bayern interest"
+   ],
+   "headline": "Mauricio Pochettino is trending: pitch a lesser-known story about them, opened with today's news.",
+   "coveredIn": [
+    32
+   ]
+  },
+  {
+   "type": "new",
+   "score": 3.6,
+   "names": [
+    "Harry Kane"
+   ],
+   "why": [
+    "BBC: 73 goals from dropping deep - we ask Kane to break down how he did it",
+    "GUARDIAN: The 100 best male footballers in the world 2026",
+    "GUARDIAN: Harry Kane and the gamble that paid off to make him the best in the world",
+    "GUARDIAN: Errant shooting, most fouls and supersubs: the alternative Premier League awards for 2026"
+   ],
+   "headline": "Harry Kane is trending: pitch a lesser-known story about them, opened with today's news.",
+   "coveredIn": [
+    32,
+    59
+   ]
+  },
+  {
+   "type": "anniversary",
+   "score": 3.4,
+   "anniversary": {
+    "date": "12-29",
+    "year": 2022,
+    "title": "Pele dies aged 82",
+    "people": [
+     "Pelé"
+    ],
+    "clubs": [
+     "Santos FC"
+    ],
+    "countries": [
+     "Brazil"
+    ],
+    "angle": "Pele died at Sao Paulo's Albert Einstein hospital at 3:27pm local time; he is the only player to win three World Cups and Brazil's all-time top scorer with 77 goals in 92 games.",
+    "round": false,
+    "sources": [
+     "https://en.wikipedia.org/wiki/Pel%C3%A9",
+     "https://www.aljazeera.com/amp/news/2022/12/29/brazilian-football-legend-pele-dies-aged-82"
+    ],
+    "yearsAgo": 4,
+    "inDays": 0
+   },
+   "names": [
+    "Brazil"
+   ],
+   "headline": "Today (12-29): 4 years since Pele dies aged 82. Angle: Pele died at Sao Paulo's Albert Einstein hospital at 3:27pm local time; he is the only player to win three World Cups and Brazil's all-time top scorer with 77 goals in 92 games.",
+   "why": [],
+   "coveredIn": [
+    6
+   ]
+  },
+  {
+   "type": "anniversary",
+   "score": 2.86,
+   "anniversary": {
+    "date": "01-09",
+    "year": 2012,
+    "title": "Thierry Henry scores winner on second Arsenal debut",
+    "people": [
+     "Thierry Henry"
+    ],
+    "clubs": [
+     "Arsenal F.C.",
+     "New York Red Bulls"
+    ],
+    "countries": [
+     "France",
+     "England"
+    ],
+    "angle": "Coming off the bench on a two-month loan from New York Red Bulls, he scored in the 78th minute against Leeds in the FA Cup, extending his Arsenal club record to 227 goals.",
+    "round": true,
+    "sources": [
+     "https://www.foxsports.com/stories/soccer/henry-caps-arsenal-return-with-goal-vs-leeds",
+     "https://www.eurosport.com/football/fa-cup/2011-2012/henry-sinks-leeds_sto3091745/story.shtml"
+    ],
+    "yearsAgo": 15,
+    "inDays": 11
+   },
+   "names": [
+    "Thierry Henry",
+    "England"
+   ],
+   "headline": "In 11 days (01-09): 15 years since Thierry Henry scores winner on second Arsenal debut (round anniversary). Angle: Coming off the bench on a two-month loan from New York Red Bulls, he scored in the 78th minute against Leeds in the FA Cup, extending his Arsenal club record to 227 goals.",
+   "why": [
+    "ESPN: Arsenal's boring attack making for forgettable Premier League title bid"
+   ],
+   "coveredIn": [
+    13,
+    34,
+    61,
+    910
+   ]
+  },
+  {
+   "type": "anniversary",
+   "score": 2.85,
+   "anniversary": {
+    "date": "01-01",
+    "year": 1965,
+    "title": "Stanley Matthews is knighted while still playing",
+    "people": [
+     "Stanley Matthews"
+    ],
+    "clubs": [
+     "Stoke City"
+    ],
+    "countries": [
+     "England"
+    ],
+    "angle": "He was knighted in the 1965 New Year Honours and played his last League game on 6 February 1965, five days after turning 50, the oldest player in England's top flight.",
+    "round": false,
+    "sources": [
+     "https://en.wikipedia.org/wiki/Stanley_Matthews",
+     "https://essential.football/on-this-day-in-football-1st-january/",
+     "https://www.uefa.com/news-media/news/021e-0f8a84ac44d9-bf9f306f255c-1000--the-wizard-of-dribble-sir-stanley-matthews/"
+    ],
+    "yearsAgo": 62,
+    "inDays": 3
+   },
+   "names": [
+    "Stoke City",
+    "England"
+   ],
+   "headline": "In 3 days (01-01): 62 years since Stanley Matthews is knighted while still playing. Angle: He was knighted in the 1965 New Year Honours and played his last League game on 6 February 1965, five days after turning 50, the oldest player in England's top flight.",
+   "why": []
+  },
+  {
+   "type": "new",
+   "score": 2.7,
+   "names": [
+    "João Pedro (futebolista)"
+   ],
+   "why": [
+    "BBC: Joao Pedro scores hat-trick as Chelsea win at Coventry",
+    "BBC: 'Lethal' Joao Pedro returns in style - did Rogers predict it with FPL reveal?",
+    "GUARDIAN: João Pedro hits hat-trick but succumbs to injury again as Chelsea beat Coventry"
+   ],
+   "headline": "João Pedro (futebolista) is trending: pitch a lesser-known story about them, opened with today's news."
+  },
+  {
+   "type": "new",
+   "score": 2.61,
+   "names": [
+    "Globe Soccer Awards"
+   ],
+   "why": [
+    "GUARDIAN: The Football Daily Christmas Awards 2026",
+    "Wikipedia en: 17,865 reads of \"Globe Soccer Awards\"",
+    "Wikipedia es: 3,465 reads of \"Globe Soccer Awards\"",
+    "Wikipedia pt: 1,286 reads of \"Globe Soccer Awards\""
+   ],
+   "headline": "Globe Soccer Awards is trending: pitch a lesser-known story about them, opened with today's news."
+  },
+  {
+   "type": "anniversary",
+   "score": 2.51,
+   "anniversary": {
+    "date": "01-11",
+    "year": 2007,
+    "title": "Beckham announces move to LA Galaxy",
+    "people": [
+     "David Beckham"
+    ],
+    "clubs": [
+     "LA Galaxy",
+     "Real Madrid CF"
+    ],
+    "countries": [
+     "England",
+     "United States"
+    ],
+    "angle": "The widely reported 250 million dollar value was a publicity figure for his total earnings; the Galaxy contract itself was 32.5 million dollars over five years.",
+    "round": true,
+    "sources": [
+     "https://en.wikipedia.org/wiki/David_Beckham",
+     "https://mg.co.za/article/2007-01-11-becks-says-goodbye-to-real"
+    ],
+    "yearsAgo": 20,
+    "inDays": 13
+   },
+   "names": [
+    "England"
+   ],
+   "headline": "In 13 days (01-11): 20 years since Beckham announces move to LA Galaxy (round anniversary). Angle: The widely reported 250 million dollar value was a publicity figure for his total earnings; the Galaxy contract itself was 32.5 million dollars over five years.",
+   "why": [],
+   "coveredIn": [
+    16,
+    31,
+    41,
+    54,
+    65,
+    909
+   ]
+  },
+  {
+   "type": "bank",
+   "score": 2.34,
+   "story": {
+    "number": 102,
+    "title": "Ronaldo / The ovation at Old Trafford, and the trophy he never won",
+    "date": "2027-01-05"
+   },
+   "names": [
+    "Kylian Mbappé",
+    "Manchester United",
+    "Real Madrid",
+    "Spain",
+    "England",
+    "Milan",
+    "Brazil"
+   ],
+   "headline": "Story 102 \"Ronaldo / The ovation at Old Trafford, and the trophy he never won\" (due 2027-01-05) features Kylian Mbappé, trending now: move it up or open with today's news.",
+   "why": [
+    "GUARDIAN: The 100 best male footballers in the world 2026",
+    "GUARDIAN: Harry Kane and the gamble that paid off to make him the best in the world",
+    "Wikipedia es: 3,405 reads of \"Kylian Mbappé\""
+   ]
+  },
+  {
+   "type": "anniversary",
+   "score": 2.33,
+   "anniversary": {
+    "date": "01-12",
+    "year": 2015,
+    "title": "Ronaldo wins third Ballon d'Or",
+    "people": [
+     "Cristiano Ronaldo"
+    ],
+    "clubs": [
+     "Real Madrid CF"
+    ],
+    "countries": [
+     "Portugal"
+    ],
+    "angle": "Messi finished second by just 0.04 percentage points over Manuel Neuer (15.76% to 15.72%), behind Ronaldo's 37.66%.",
+    "round": false,
+    "sources": [
+     "https://en.wikipedia.org/wiki/2014_FIFA_Ballon_d%27Or",
+     "https://www.aljazeera.com/amp/sports/2015/1/12/ronaldo-wins-fifa-ballon-dor-award-for-2014"
+    ],
+    "yearsAgo": 12,
+    "inDays": 14
+   },
+   "names": [
+    "Cristiano Ronaldo",
+    "Portugal"
+   ],
+   "headline": "In 14 days (01-12): 12 years since Ronaldo wins third Ballon d'Or. Angle: Messi finished second by just 0.04 percentage points over Manuel Neuer (15.76% to 15.72%), behind Ronaldo's 37.66%.",
+   "why": [
+    "BBC: Scoring 1,000 goals would top winning Ballon d'Or - Ronaldo",
+    "ESPN: Ronaldo: Scoring 1,000 goals will be bigger than first Ballon d'Or",
+    "Wikipedia en: 20,308 reads of \"Cristiano Ronaldo\""
+   ],
+   "coveredIn": [
+    10,
+    13,
+    29,
+    43,
+    71,
+    900,
+    911
+   ]
+  },
+  {
+   "type": "new",
+   "score": 2.03,
+   "names": [
+    "Bobby Kerr (footballer, born 1947)"
+   ],
+   "why": [
+    "BBC: Sunderland great Kerr dies aged 79",
+    "Wikipedia en: 18,032 reads of \"Bobby Kerr (footballer, born 1947)\""
+   ],
+   "headline": "Bobby Kerr (footballer, born 1947) is trending: pitch a lesser-known story about them, opened with today's news."
+  },
+  {
+   "type": "bank",
+   "score": 2,
+   "story": {
+    "number": 103,
+    "title": "Beckham v Henry / Two January loans, one date, and only one fairytale",
+    "date": "2027-01-06"
+   },
+   "names": [
+    "Thierry Henry",
+    "Arsenal",
+    "Sunderland",
+    "England",
+    "AC Milan",
+    "Leeds United"
+   ],
+   "headline": "Story 103 \"Beckham v Henry / Two January loans, one date, and only one fairytale\" (due 2027-01-06) features Thierry Henry, trending now: move it up or open with today's news.",
+   "why": [
+    "ESPN: Arsenal's boring attack making for forgettable Premier League title bid"
+   ]
+  },
+  {
+   "type": "bank",
+   "score": 1.87,
+   "story": {
+    "number": 100,
+    "title": "Iniesta v Torres / Two comebacks on 3 January, and the World Cup goal they shared",
+    "date": "2027-01-03"
+   },
+   "names": [
+    "Cesc Fàbregas",
+    "David Villa",
+    "Liverpool",
+    "Barcelona",
+    "Spain",
+    "Germany"
+   ],
+   "headline": "Story 100 \"Iniesta v Torres / Two comebacks on 3 January, and the World Cup goal they shared\" (due 2027-01-03) features Cesc Fàbregas, David Villa, trending now: move it up or open with today's news.",
+   "why": [
+    "BBC: 'Totally obsessed' Fabregas tipped for top as coach",
+    "BBC: 'Absolute calamity' - where does Gruev rank in list of shocking own goals?"
+   ]
+  },
+  {
+   "type": "new",
+   "score": 1.8,
+   "names": [
+    "Pep Guardiola"
+   ],
+   "why": [
+    "BBC: The part-timers who won three Wembley finals in a row",
+    "GUARDIAN: Premier League is tighter than ever but Guardiola’s perpetual revolution is missed | Jonathan Wilson"
+   ],
+   "headline": "Pep Guardiola is trending: pitch a lesser-known story about them, opened with today's news.",
+   "coveredIn": [
+    20
+   ]
+  },
+  {
+   "type": "new",
+   "score": 1.8,
+   "names": [
+    "Emiliano Martínez"
+   ],
+   "why": [
+    "GUARDIAN: Roberto Martínez is polite, pleasant and an uninspiring choice to lead the USMNT",
+    "ESPN: Hiring Martínez as USMNT coach is a big risk for these three reasons"
+   ],
+   "headline": "Emiliano Martínez is trending: pitch a lesser-known story about them, opened with today's news."
+  },
+  {
+   "type": "anniversary",
+   "score": 1.77,
+   "anniversary": {
+    "date": "01-02",
+    "year": 1971,
+    "title": "Ibrox disaster at the Old Firm match",
+    "people": [],
+    "clubs": [
+     "Rangers F.C.",
+     "Celtic F.C."
+    ],
+    "countries": [
+     "Scotland"
+    ],
+    "angle": "A 1974 Glasgow sheriff court ruling found Rangers at fault for the crush that killed 66 people, and Rangers did not dispute the finding, only the damages.",
+    "round": false,
+    "sources": [
+     "https://en.wikipedia.org/wiki/1971_Ibrox_disaster",
+     "https://www.workingwithcrowds.com/ibrox-disaster-1971/"
+    ],
+    "yearsAgo": 56,
+    "inDays": 4
+   },
+   "names": [
+    "Rangers F.C.",
+    "Scotland"
+   ],
+   "headline": "In 4 days (01-02): 56 years since Ibrox disaster at the Old Firm match. Angle: A 1974 Glasgow sheriff court ruling found Rangers at fault for the crush that killed 66 people, and Rangers did not dispute the finding, only the damages.",
+   "why": []
+  },
+  {
+   "type": "anniversary",
+   "score": 1.56,
+   "anniversary": {
+    "date": "01-05",
+    "year": 2014,
+    "title": "Eusebio dies in Lisbon",
+    "people": [
+     "Eusébio"
+    ],
+    "clubs": [
+     "S.L. Benfica"
+    ],
+    "countries": [
+     "Portugal",
+     "Mozambique"
+    ],
+    "angle": "Before he played a game for Benfica in 1961 he was sent to Lagos in the Algarve, reportedly for fear of Sporting CP interfering, while the clubs disputed his transfer.",
+    "round": false,
+    "sources": [
+     "https://en.wikipedia.org/wiki/Eus%C3%A9bio",
+     "https://www.dailymaverick.co.za/article/2014-01-05-soccereternal-eusebio-dies-from-heart-attack-aged-71.md"
+    ],
+    "yearsAgo": 13,
+    "inDays": 7
+   },
+   "names": [
+    "Portugal"
+   ],
+   "headline": "In 7 days (01-05): 13 years since Eusebio dies in Lisbon. Angle: Before he played a game for Benfica in 1961 he was sent to Lagos in the Algarve, reportedly for fear of Sporting CP interfering, while the clubs disputed his transfer.",
+   "why": [],
+   "coveredIn": [
+    18
+   ]
+  },
+  {
+   "type": "anniversary",
+   "score": 1.56,
+   "anniversary": {
+    "date": "01-05",
+    "year": 2024,
+    "title": "Mario Zagallo dies aged 92",
+    "people": [
+     "Mário Zagallo"
+    ],
+    "clubs": [],
+    "countries": [
+     "Brazil"
+    ],
+    "angle": "In 1970 he became the first person to win the World Cup as both player and manager, a feat later matched by Beckenbauer and Deschamps.",
+    "round": false,
+    "sources": [
+     "https://en.wikipedia.org/wiki/M%C3%A1rio_Zagallo",
+     "https://global.espn.com/football/story/_/id/39250676/mario-zagallo-world-cup-winning-player-coach-brazil-dies-age-92"
+    ],
+    "yearsAgo": 3,
+    "inDays": 7
+   },
+   "names": [
+    "Brazil"
+   ],
+   "headline": "In 7 days (01-05): 3 years since Mario Zagallo dies aged 92. Angle: In 1970 he became the first person to win the World Cup as both player and manager, a feat later matched by Beckenbauer and Deschamps.",
+   "why": []
+  },
+  {
+   "type": "anniversary",
+   "score": 1.42,
+   "anniversary": {
+    "date": "01-07",
+    "year": 2013,
+    "title": "Messi wins fourth straight Ballon d'Or",
+    "people": [
+     "Lionel Messi"
+    ],
+    "clubs": [
+     "FC Barcelona"
+    ],
+    "countries": [
+     "Argentina"
+    ],
+    "angle": "He took 41.60% of the vote to Ronaldo's 23.68%, becoming the first player to win four Ballon d'Ors, and four in a row.",
+    "round": false,
+    "sources": [
+     "https://en.wikipedia.org/wiki/2012_FIFA_Ballon_d%27Or",
+     "https://www.aljazeera.com/sport/football/2013/01/201317193454630225.html"
+    ],
+    "yearsAgo": 14,
+    "inDays": 9
+   },
+   "names": [
+    "Lionel Messi",
+    "Argentina"
+   ],
+   "headline": "In 9 days (01-07): 14 years since Messi wins fourth straight Ballon d'Or. Angle: He took 41.60% of the vote to Ronaldo's 23.68%, becoming the first player to win four Ballon d'Ors, and four in a row.",
+   "why": [
+    "BBC: Chasing Messi and solving No 9 issue - inside Raphinha's brilliant season",
+    "Wikipedia es: 2,372 reads of \"Lionel Messi\""
+   ],
+   "coveredIn": [
+    10,
+    13,
+    19,
+    20,
+    28,
+    43,
+    71,
+    911
+   ]
+  },
+  {
+   "type": "anniversary",
+   "score": 1.42,
+   "anniversary": {
+    "date": "01-11",
+    "year": 2016,
+    "title": "Messi wins fifth Ballon d'Or",
+    "people": [
+     "Lionel Messi"
+    ],
+    "clubs": [
+     "FC Barcelona"
+    ],
+    "countries": [
+     "Argentina"
+    ],
+    "angle": "It was the last edition of the joint France Football and FIFA Ballon d'Or; Messi took 41.33%, Ronaldo 27.76%, Neymar 7.86%.",
+    "round": false,
+    "sources": [
+     "https://en.wikipedia.org/wiki/2015_FIFA_Ballon_d%27Or",
+     "https://www.rte.ie/sport/soccer/2016/0111/759276-ballon-dor"
+    ],
+    "yearsAgo": 11,
+    "inDays": 13
+   },
+   "names": [
+    "Lionel Messi",
+    "Argentina"
+   ],
+   "headline": "In 13 days (01-11): 11 years since Messi wins fifth Ballon d'Or. Angle: It was the last edition of the joint France Football and FIFA Ballon d'Or; Messi took 41.33%, Ronaldo 27.76%, Neymar 7.86%.",
+   "why": [
+    "BBC: Chasing Messi and solving No 9 issue - inside Raphinha's brilliant season",
+    "Wikipedia es: 2,372 reads of \"Lionel Messi\""
+   ],
+   "coveredIn": [
+    10,
+    13,
+    19,
+    20,
+    28,
+    43,
+    71,
+    911
+   ]
+  },
+  {
+   "type": "new",
+   "score": 1.24,
+   "names": [
+    "Lionel Messi"
+   ],
+   "why": [
+    "BBC: Chasing Messi and solving No 9 issue - inside Raphinha's brilliant season",
+    "Wikipedia es: 2,372 reads of \"Lionel Messi\""
+   ],
+   "headline": "Lionel Messi is trending: pitch a lesser-known story about them, opened with today's news.",
+   "coveredIn": [
+    10,
+    13,
+    19,
+    20,
+    28,
+    43,
+    71,
+    911
+   ]
+  }
+ ],
+ "heat": [
+  {
+   "name": "Manchester United",
+   "kind": "club",
+   "heat": 9,
+   "why": [
+    "BBC: Man Utd transfer stance could open door to Amad exit",
+    "BBC: Liverpool & Chelsea eye Carreras - Tuesday's gossip",
+    "BBC: Rashford scores stunner as Man Utd beat Forest",
+    "GUARDIAN: United in struggle: how Lausanne, another Ineos club, also sit rock bottom"
+   ]
+  },
+  {
+   "name": "Arsenal",
+   "kind": "club",
+   "heat": 9,
+   "why": [
+    "BBC: Disasi header earns Palace deserved draw against Arsenal",
+    "BBC: Should Arsenal's goal have been ruled out for handball?",
+    "BBC: Two wins and no clean sheets in nine - Arsenal keep giving other clubs hope",
+    "GUARDIAN: David Raya feels Premier League is harder after latest hit to Arsenal’s title defence"
+   ]
+  },
+  {
+   "name": "Marcus Rashford",
+   "kind": "person",
+   "heat": 7.22,
+   "why": [
+    "BBC: Rashford scores stunner as Man Utd beat Forest",
+    "BBC: How Rashford gave Man Utd something different in number nine role",
+    "BBC: Rashford ends two-year wait for Man Utd goal - but no corner turned yet",
+    "GUARDIAN: Freedom and desire: Pochettino instils new belief in Manchester United attack | Will Unwin"
+   ]
+  },
+  {
+   "name": "Chelsea",
+   "kind": "club",
+   "heat": 7,
+   "why": [
+    "BBC: Liverpool & Chelsea eye Carreras - Tuesday's gossip",
+    "BBC: Joao Pedro scores hat-trick as Chelsea win at Coventry",
+    "BBC: 'Lethal' Joao Pedro returns in style - did Rogers predict it with FPL reveal?",
+    "GUARDIAN: João Pedro hits hat-trick but succumbs to injury again as Chelsea beat Coventry"
+   ]
+  },
+  {
+   "name": "Australia",
+   "kind": "country",
+   "heat": 6.08,
+   "why": [
+    "BBC: Kerr to rejoin Chelsea - just six months after leaving",
+    "GUARDIAN: Tony Popovic steps down to leave FA scrambling to find new Socceroos coach",
+    "GUARDIAN: Chelsea decide the best option to replace Sam Kerr … is to sign Sam Kerr",
+    "ESPN: Popovic steps down as Socceroos boss: 'Greatest honor of my coaching career'"
+   ]
+  },
+  {
+   "name": "Manchester City",
+   "kind": "club",
+   "heat": 6,
+   "why": [
+    "BBC: Donnarumma needs to be taken out of Man City team - Rooney",
+    "BBC: Another 'huge mistake' - even Maresca says Donnarumma may need rest",
+    "BBC: 'You have to think to change something' - Maresca on Donnarumma error",
+    "GUARDIAN: Why does the Premier League season so far feel like a mess? | Jonathan Wilson"
+   ]
+  },
+  {
+   "name": "Crystal Palace",
+   "kind": "club",
+   "heat": 5,
+   "why": [
+    "BBC: Disasi header earns Palace deserved draw against Arsenal",
+    "BBC: Should Arsenal's goal have been ruled out for handball?",
+    "BBC: 'VAR needs more cameras' - Frank unhappy but was Havertz goal handball?",
+    "ESPN: Frank miffed after VAR allows Arsenal goal: 'No doubt' Havertz got advantage"
+   ]
+  },
+  {
+   "name": "Nottingham Forest",
+   "kind": "club",
+   "heat": 5,
+   "why": [
+    "BBC: Rashford scores stunner as Man Utd beat Forest",
+    "BBC: 'I hate myself today' - Glasner 'upset' at Man Utd goals",
+    "BBC: Pochettino 'so happy' with win over Forest",
+    "GUARDIAN: Freedom and desire: Pochettino instils new belief in Manchester United attack | Will Unwin"
+   ]
+  },
+  {
+   "name": "Mauricio Pochettino",
+   "kind": "person",
+   "heat": 4,
+   "why": [
+    "BBC: Man Utd transfer stance could open door to Amad exit",
+    "BBC: Pochettino 'so happy' with win over Forest",
+    "GUARDIAN: Freedom and desire: Pochettino instils new belief in Manchester United attack | Will Unwin",
+    "ESPN: Poch: 'Not on the table' for Rashford to leave amid Bayern interest"
+   ]
+  },
+  {
+   "name": "Liverpool",
+   "kind": "club",
+   "heat": 4,
+   "why": [
+    "BBC: Liverpool & Chelsea eye Carreras - Tuesday's gossip",
+    "BBC: Referee made 'lot of mistakes in a row' - Liverpool angry at Hull goal",
+    "BBC: Is the injury time out law flawed?",
+    "ESPN: Transfer rumors, news: Tottenham to sign Liverpool's Gakpo?"
+   ]
+  },
+  {
+   "name": "Harry Kane",
+   "kind": "person",
+   "heat": 4,
+   "why": [
+    "BBC: 73 goals from dropping deep - we ask Kane to break down how he did it",
+    "GUARDIAN: The 100 best male footballers in the world 2026",
+    "GUARDIAN: Harry Kane and the gamble that paid off to make him the best in the world",
+    "GUARDIAN: Errant shooting, most fouls and supersubs: the alternative Premier League awards for 2026"
+   ]
+  },
+  {
+   "name": "Spain",
+   "kind": "country",
+   "heat": 4,
+   "why": [
+    "BBC: Spain's Supreme Court upholds Luis Rubiales conviction over World Cup kiss",
+    "GUARDIAN: Spain’s Luis de la Fuente: ‘I don’t believe in luck – that’s a word the mediocre use’ | Sid Lowe",
+    "GUARDIAN: Luis Rubiales loses appeal against sexual assault conviction for kissing Jennifer Hermoso",
+    "GUARDIAN: Brilliant Barça, Lazio’s lead and Bayern in fourth: Football Weekly – podcast"
+   ]
+  },
+  {
+   "name": "Cristiano Ronaldo",
+   "kind": "person",
+   "heat": 3.98,
+   "why": [
+    "BBC: Scoring 1,000 goals would top winning Ballon d'Or - Ronaldo",
+    "ESPN: Ronaldo: Scoring 1,000 goals will be bigger than first Ballon d'Or",
+    "Wikipedia en: 20,308 reads of \"Cristiano Ronaldo\"",
+    "Wikipedia es: 3,487 reads of \"Cristiano Ronaldo\""
+   ]
+  },
+  {
+   "name": "Everton",
+   "kind": "club",
+   "heat": 3,
+   "why": [
+    "BBC: Everton owners at heart of crisis - but Moyes must also take blame",
+    "BBC: Football Daily",
+    "BBC: Everton need to find way out of run we're in - Moyes"
+   ]
+  },
+  {
+   "name": "João Pedro (futebolista)",
+   "kind": "person",
+   "heat": 3,
+   "why": [
+    "BBC: Joao Pedro scores hat-trick as Chelsea win at Coventry",
+    "BBC: 'Lethal' Joao Pedro returns in style - did Rogers predict it with FPL reveal?",
+    "GUARDIAN: João Pedro hits hat-trick but succumbs to injury again as Chelsea beat Coventry"
+   ]
+  },
+  {
+   "name": "Newcastle United",
+   "kind": "club",
+   "heat": 3,
+   "why": [
+    "BBC: Donnarumma needs to be taken out of Man City team - Rooney",
+    "BBC: 'You have to think to change something' - Maresca on Donnarumma error",
+    "BBC: Fascinated by the human brain - now working as a psychologist at a Premier League club"
+   ]
+  },
+  {
+   "name": "England",
+   "kind": "country",
+   "heat": 3,
+   "why": [
+    "BBC: Referee made 'lot of mistakes in a row' - Liverpool angry at Hull goal",
+    "GUARDIAN: In the US, the 2026 World Cup already feels like little more than a moment in time | Alexander Abnos",
+    "GUARDIAN: WSL talking points: Mead back among goals as Earps saves another penalty"
+   ]
+  },
+  {
+   "name": "Barcelona",
+   "kind": "club",
+   "heat": 3,
+   "why": [
+    "BBC: Chasing Messi and solving No 9 issue - inside Raphinha's brilliant season",
+    "GUARDIAN: Brilliant Barça, Lazio’s lead and Bayern in fourth: Football Weekly – podcast",
+    "ESPN: Real Madrid's Vinícius Júnior to join Barcelona? Why story isn't all it seems"
+   ]
+  },
+  {
+   "name": "Globe Soccer Awards",
+   "kind": "person",
+   "heat": 2.9,
+   "why": [
+    "GUARDIAN: The Football Daily Christmas Awards 2026",
+    "Wikipedia en: 17,865 reads of \"Globe Soccer Awards\"",
+    "Wikipedia es: 3,465 reads of \"Globe Soccer Awards\"",
+    "Wikipedia pt: 1,286 reads of \"Globe Soccer Awards\""
+   ]
+  },
+  {
+   "name": "Kylian Mbappé",
+   "kind": "person",
+   "heat": 2.53,
+   "why": [
+    "GUARDIAN: The 100 best male footballers in the world 2026",
+    "GUARDIAN: Harry Kane and the gamble that paid off to make him the best in the world",
+    "Wikipedia es: 3,405 reads of \"Kylian Mbappé\""
+   ]
+  },
+  {
+   "name": "Bobby Kerr (footballer, born 1947)",
+   "kind": "person",
+   "heat": 2.26,
+   "why": [
+    "BBC: Sunderland great Kerr dies aged 79",
+    "Wikipedia en: 18,032 reads of \"Bobby Kerr (footballer, born 1947)\""
+   ]
+  },
+  {
+   "name": "Roma",
+   "kind": "club",
+   "heat": 2.25,
+   "why": [
+    "Google Trends GB: \"roma\" (1,000+ searches) - Matías Soulé Needs to Break His Six-Month Curse at Roma"
+   ]
+  },
+  {
+   "name": "Sunderland",
+   "kind": "club",
+   "heat": 2,
+   "why": [
+    "BBC: Sunderland great Kerr dies aged 79",
+    "BBC: Everton need to find way out of run we're in - Moyes"
+   ]
+  },
+  {
+   "name": "Real Madrid",
+   "kind": "club",
+   "heat": 2,
+   "why": [
+    "BBC: Liverpool & Chelsea eye Carreras - Tuesday's gossip",
+    "ESPN: Real Madrid's Vinícius Júnior to join Barcelona? Why story isn't all it seems"
+   ]
+  },
+  {
+   "name": "Scotland",
+   "kind": "country",
+   "heat": 2,
+   "why": [
+    "BBC: From the sublime to the ridiculous - the A to Z of Scottish football in 2026",
+    "BBC: Scotland forward Davidson to join Tottenham"
+   ]
+  },
+  {
+   "name": "Como",
+   "kind": "club",
+   "heat": 2,
+   "why": [
+    "BBC: 'Totally obsessed' Fabregas tipped for top as coach",
+    "BBC: 'Kuhn among Celtic wing targets' - gossip"
+   ]
+  },
+  {
+   "name": "Wayne Rooney",
+   "kind": "person",
+   "heat": 2,
+   "why": [
+    "BBC: Donnarumma needs to be taken out of Man City team - Rooney",
+    "BBC: Is the injury time out law flawed?"
+   ]
+  },
+  {
+   "name": "Pep Guardiola",
+   "kind": "person",
+   "heat": 2,
+   "why": [
+    "BBC: The part-timers who won three Wembley finals in a row",
+    "GUARDIAN: Premier League is tighter than ever but Guardiola’s perpetual revolution is missed | Jonathan Wilson"
+   ]
+  },
+  {
+   "name": "Bayern Munich",
+   "kind": "club",
+   "heat": 2,
+   "why": [
+    "GUARDIAN: Harry Kane and the gamble that paid off to make him the best in the world",
+    "ESPN: Poch: 'Not on the table' for Rashford to leave amid Bayern interest"
+   ]
+  },
+  {
+   "name": "Lazio",
+   "kind": "club",
+   "heat": 2,
+   "why": [
+    "GUARDIAN: ‘Shut up and start pedalling’: Gattuso’s Lazio cast-offs ride to Supercoppa glory | Nicky Bandini",
+    "GUARDIAN: Brilliant Barça, Lazio’s lead and Bayern in fourth: Football Weekly – podcast"
+   ]
+  },
+  {
+   "name": "Emiliano Martínez",
+   "kind": "person",
+   "heat": 2,
+   "why": [
+    "GUARDIAN: Roberto Martínez is polite, pleasant and an uninspiring choice to lead the USMNT",
+    "ESPN: Hiring Martínez as USMNT coach is a big risk for these three reasons"
+   ]
+  },
+  {
+   "name": "Lionel Messi",
+   "kind": "person",
+   "heat": 1.38,
+   "why": [
+    "BBC: Chasing Messi and solving No 9 issue - inside Raphinha's brilliant season",
+    "Wikipedia es: 2,372 reads of \"Lionel Messi\""
+   ]
+  },
+  {
+   "name": "Julián Andrés Quiñones",
+   "kind": "person",
+   "heat": 1.26,
+   "why": [
+    "Wikipedia es: 18,331 reads of \"Julián Andrés Quiñones\""
+   ]
+  },
+  {
+   "name": "Matías Catalán",
+   "kind": "person",
+   "heat": 1.2,
+   "why": [
+    "ESPN: Real Madrid's Vinícius Júnior to join Barcelona? Why story isn't all it seems",
+    "Wikipedia es: 1,575 reads of \"Matías Catalán\""
+   ]
+  },
+  {
+   "name": "AC Milan",
+   "kind": "club",
+   "heat": 1,
+   "why": [
+    "BBC: Liverpool & Chelsea eye Carreras - Tuesday's gossip"
+   ]
+  },
+  {
+   "name": "Atlético Madrid",
+   "kind": "club",
+   "heat": 1,
+   "why": [
+    "BBC: Liverpool & Chelsea eye Carreras - Tuesday's gossip"
+   ]
+  },
+  {
+   "name": "Milan",
+   "kind": "club",
+   "heat": 1,
+   "why": [
+    "BBC: Liverpool & Chelsea eye Carreras - Tuesday's gossip"
+   ]
+  },
+  {
+   "name": "Paul Clement",
+   "kind": "person",
+   "heat": 1,
+   "why": [
+    "BBC: Tomasson will not 'throw away' Clement's Norwich work"
+   ]
+  },
+  {
+   "name": "Norwich City",
+   "kind": "club",
+   "heat": 1,
+   "why": [
+    "BBC: Tomasson will not 'throw away' Clement's Norwich work"
+   ]
+  },
+  {
+   "name": "Cesc Fàbregas",
+   "kind": "person",
+   "heat": 1,
+   "why": [
+    "BBC: 'Totally obsessed' Fabregas tipped for top as coach"
+   ]
+  }
+ ]
+}

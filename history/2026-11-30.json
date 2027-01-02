@@ -1,0 +1,1005 @@
+{
+ "schema": 1,
+ "day": "2026-11-30",
+ "read_at": "2026-11-30T02:58:01.967Z",
+ "counts": {
+  "bbc": 76,
+  "guardian": 58,
+  "google-trends": 30,
+  "onthisday": 1,
+  "wikipedia": 165
+ },
+ "errors": [
+  "espn: answered but sent 0 items"
+ ],
+ "hooks": [
+  {
+   "type": "new",
+   "score": 6.41,
+   "names": [
+    "Mauricio Pochettino"
+   ],
+   "why": [
+    "BBC: A defence fit for relegation - no Man Utd honeymoon for Pochettino",
+    "BBC: Pochettino's Man Utd in crisis after Brentford battering",
+    "GUARDIAN: Manchester United mauled by Brentford in Pochettino’s ugly Old Trafford debut",
+    "GUARDIAN: Manchester United need it to be their darkest hour on the pitch to avoid unthinkable | Jonathan Wilson"
+   ],
+   "headline": "Mauricio Pochettino is trending: pitch a lesser-known story about them, opened with today's news.",
+   "coveredIn": [
+    32
+   ]
+  },
+  {
+   "type": "anniversary",
+   "score": 5.32,
+   "anniversary": {
+    "date": "12-03",
+    "year": 2018,
+    "title": "Luka Modrić wins the Ballon d'Or, ending the Messi-Ronaldo run",
+    "people": [
+     "Luka Modrić",
+     "Lionel Messi",
+     "Cristiano Ronaldo"
+    ],
+    "clubs": [
+     "Real Madrid"
+    ],
+    "countries": [
+     "Croatia"
+    ],
+    "angle": "Messi finished only fifth, his first finish outside the top three since 2006, and Kaká in 2007 was the last winner before Modrić who was not Messi or Ronaldo.",
+    "round": false,
+    "sources": [
+     "https://en.wikipedia.org/wiki/2018_Ballon_d%27Or",
+     "https://www.theweek.in/news/sports/2018/12/04/luka-modric-wins-2018-ballon-d-or-ends-messi-ronaldo-reign.html"
+    ],
+    "yearsAgo": 8,
+    "inDays": 3
+   },
+   "names": [
+    "Luka Modrić",
+    "Lionel Messi",
+    "Cristiano Ronaldo",
+    "Real Madrid"
+   ],
+   "headline": "In 3 days (12-03): 8 years since Luka Modrić wins the Ballon d'Or, ending the Messi-Ronaldo run. Angle: Messi finished only fifth, his first finish outside the top three since 2006, and Kaká in 2007 was the last winner before Modrić who was not Messi or Ronaldo.",
+   "why": [
+    "GUARDIAN: Danny Kelly loved football and never forgot the absurdity of earning a living talking about it | Max Rushden",
+    "Wikipedia es: 2,653 reads of \"Lionel Messi\"",
+    "Wikipedia en: 17,288 reads of \"Cristiano Ronaldo\""
+   ],
+   "coveredIn": [
+    10,
+    13,
+    19,
+    20,
+    28,
+    29,
+    900,
+    911
+   ]
+  },
+  {
+   "type": "anniversary",
+   "score": 4.4,
+   "anniversary": {
+    "date": "11-30",
+    "year": 1872,
+    "title": "Scotland and England play the first international",
+    "people": [
+     "Charles Alcock"
+    ],
+    "clubs": [
+     "Queen's Park F.C."
+    ],
+    "countries": [
+     "Scotland",
+     "England"
+    ],
+    "angle": "The 0-0 draw at Hamilton Crescent used tape as the crossbar and all eleven Scotland players came from Queen's Park.",
+    "round": false,
+    "sources": [
+     "https://en.wikipedia.org/wiki/1872_Scotland_v_England_football_match",
+     "https://www.scottishfa.co.uk/news/scottish-fa-marks-150-years-since-first-international-football-game/"
+    ],
+    "yearsAgo": 154,
+    "inDays": 0
+   },
+   "names": [
+    "Scotland",
+    "England"
+   ],
+   "headline": "Today (11-30): 154 years since Scotland and England play the first international. Angle: The 0-0 draw at Hamilton Crescent used tape as the crossbar and all eleven Scotland players came from Queen's Park.",
+   "why": []
+  },
+  {
+   "type": "new",
+   "score": 4.11,
+   "names": [
+    "Deportivo Alavés"
+   ],
+   "why": [
+    "BBC: '100% sure there was contact' - Bellingham denies diving",
+    "BBC: Raphinha scores hat-trick in five-star Barcelona win",
+    "GUARDIAN: Brillliant Bournemouth make it 11 wins in a row after Kluivert strikes at Fulham",
+    "GUARDIAN: Jude Bellingham sent off for diving as Real Madrid slip to shock loss against Alavés"
+   ],
+   "headline": "Deportivo Alavés is trending: pitch a lesser-known story about them, opened with today's news."
+  },
+  {
+   "type": "anniversary",
+   "score": 3.57,
+   "anniversary": {
+    "date": "12-01",
+    "year": 2009,
+    "title": "Lionel Messi wins his first Ballon d'Or",
+    "people": [
+     "Lionel Messi",
+     "Cristiano Ronaldo",
+     "Xavi"
+    ],
+    "clubs": [
+     "FC Barcelona"
+    ],
+    "countries": [
+     "Argentina"
+    ],
+    "angle": "Messi took 473 points to Ronaldo's 233, a record 240-point margin at the time.",
+    "round": false,
+    "sources": [
+     "https://en.wikipedia.org/wiki/2009_Ballon_d%27Or",
+     "https://www.uefa.com/uefachampionsleague/news/newsid=927070.html"
+    ],
+    "yearsAgo": 17,
+    "inDays": 1
+   },
+   "names": [
+    "Lionel Messi",
+    "Cristiano Ronaldo"
+   ],
+   "headline": "In 1 day (12-01): 17 years since Lionel Messi wins his first Ballon d'Or. Angle: Messi took 473 points to Ronaldo's 233, a record 240-point margin at the time.",
+   "why": [
+    "Wikipedia es: 2,653 reads of \"Lionel Messi\"",
+    "Wikipedia en: 17,288 reads of \"Cristiano Ronaldo\"",
+    "Wikipedia es: 2,811 reads of \"Cristiano Ronaldo\""
+   ],
+   "coveredIn": [
+    10,
+    13,
+    19,
+    20,
+    28,
+    29,
+    900,
+    911
+   ]
+  },
+  {
+   "type": "anniversary",
+   "score": 3.29,
+   "anniversary": {
+    "date": "12-02",
+    "year": 2019,
+    "title": "Messi wins a record sixth Ballon d'Or",
+    "people": [
+     "Lionel Messi",
+     "Virgil van Dijk",
+     "Cristiano Ronaldo"
+    ],
+    "clubs": [
+     "FC Barcelona",
+     "Liverpool F.C."
+    ],
+    "countries": [
+     "Argentina",
+     "Netherlands"
+    ],
+    "angle": "Messi beat Virgil van Dijk by just 7 points (686 to 679), with Ronaldo third on 476.",
+    "round": false,
+    "sources": [
+     "https://en.wikipedia.org/wiki/2019_Ballon_d%27Or",
+     "https://www.thescore.com/uefa/news/1895668"
+    ],
+    "yearsAgo": 7,
+    "inDays": 2
+   },
+   "names": [
+    "Lionel Messi",
+    "Cristiano Ronaldo"
+   ],
+   "headline": "In 2 days (12-02): 7 years since Messi wins a record sixth Ballon d'Or. Angle: Messi beat Virgil van Dijk by just 7 points (686 to 679), with Ronaldo third on 476.",
+   "why": [
+    "Wikipedia es: 2,653 reads of \"Lionel Messi\"",
+    "Wikipedia en: 17,288 reads of \"Cristiano Ronaldo\"",
+    "Wikipedia es: 2,811 reads of \"Cristiano Ronaldo\""
+   ],
+   "coveredIn": [
+    10,
+    13,
+    19,
+    20,
+    28,
+    29,
+    900,
+    911
+   ]
+  },
+  {
+   "type": "new",
+   "score": 3,
+   "names": [
+    "Jude Bellingham"
+   ],
+   "why": [
+    "BBC: '100% sure there was contact' - Bellingham denies diving",
+    "BBC: 'Best midfielder in the world' - where does Bellingham rank?",
+    "GUARDIAN: Jude Bellingham sent off for diving as Real Madrid slip to shock loss against Alavés",
+    "Wikipedia es: 2,182 reads of \"Jude Bellingham\""
+   ],
+   "headline": "Jude Bellingham is trending: pitch a lesser-known story about them, opened with today's news."
+  },
+  {
+   "type": "anniversary",
+   "score": 2.44,
+   "anniversary": {
+    "date": "12-14",
+    "year": 1986,
+    "title": "River Plate beat Steaua Bucharest 1-0 to win the Intercontinental Cup",
+    "people": [
+     "Antonio Alzamendi",
+     "Norberto Alonso",
+     "Anghel Iordănescu"
+    ],
+    "clubs": [
+     "Club Atlético River Plate",
+     "FC Steaua București"
+    ],
+    "countries": [
+     "Argentina",
+     "Romania",
+     "Japan"
+    ],
+    "angle": "The Tokyo final kicked off at 4 a.m. Romanian time so it was not shown live in Romania, and Norberto Alonso retired after it, his last match as a player.",
+    "round": true,
+    "sources": [
+     "https://en.wikipedia.org/wiki/1986_Intercontinental_Cup",
+     "https://rsssf.org/tablest/toyota86.html"
+    ],
+    "yearsAgo": 40,
+    "inDays": 14
+   },
+   "names": [
+    "Japan"
+   ],
+   "headline": "In 14 days (12-14): 40 years since River Plate beat Steaua Bucharest 1-0 to win the Intercontinental Cup (round anniversary). Angle: The Tokyo final kicked off at 4 a.m. Romanian time so it was not shown live in Romania, and Norberto Alonso retired after it, his last match as a player.",
+   "why": []
+  },
+  {
+   "type": "new",
+   "score": 2.29,
+   "names": [
+    "Callum Wilson"
+   ],
+   "why": [
+    "GUARDIAN: Manchester United mauled by Brentford in Pochettino’s ugly Old Trafford debut",
+    "Wikipedia en: 35,016 reads of \"Callum Wilson\""
+   ],
+   "headline": "Callum Wilson is trending: pitch a lesser-known story about them, opened with today's news."
+  },
+  {
+   "type": "bank",
+   "score": 2.24,
+   "story": {
+    "number": 43,
+    "title": "Raúl v Messi / A winner in Tokyo and a record Ballon d'Or on 1 December",
+    "date": "2026-12-01"
+   },
+   "names": [
+    "Cristiano Ronaldo",
+    "Lionel Messi",
+    "Clarence Seedorf",
+    "Manchester United",
+    "Liverpool",
+    "Real Madrid",
+    "Barcelona",
+    "Spain",
+    "Japan"
+   ],
+   "headline": "Story 043 \"Raúl v Messi / A winner in Tokyo and a record Ballon d'Or on 1 December\" (due 2026-12-01) features Cristiano Ronaldo, Lionel Messi, Clarence Seedorf, trending now: move it up or open with today's news.",
+   "why": [
+    "Wikipedia en: 17,288 reads of \"Cristiano Ronaldo\"",
+    "Wikipedia es: 2,811 reads of \"Cristiano Ronaldo\"",
+    "Wikipedia es: 2,653 reads of \"Lionel Messi\"",
+    "Wikipedia pt: 3,858 reads of \"Clarence Seedorf\""
+   ]
+  },
+  {
+   "type": "new",
+   "score": 2.2,
+   "names": [
+    "Quique Sánchez Flores"
+   ],
+   "why": [
+    "GUARDIAN: Football Daily | Watford, the Pozzos and the hottest managerial seat in the game",
+    "Wikipedia es: 28,012 reads of \"Quique Sánchez Flores\""
+   ],
+   "headline": "Quique Sánchez Flores is trending: pitch a lesser-known story about them, opened with today's news."
+  },
+  {
+   "type": "bank",
+   "score": 2.11,
+   "story": {
+    "number": 51,
+    "title": "Ronaldinho / The night Real Madrid's fans stood up for a Barcelona player",
+    "date": "2026-12-09"
+   },
+   "names": [
+    "Diego Maradona",
+    "Lionel Messi",
+    "Manchester United",
+    "Real Madrid",
+    "Barcelona",
+    "Spain"
+   ],
+   "headline": "Story 051 \"Ronaldinho / The night Real Madrid's fans stood up for a Barcelona player\" (due 2026-12-09) features Diego Maradona, Lionel Messi, trending now: move it up or open with today's news.",
+   "why": [
+    "GUARDIAN: The story of how Pelé and Maradona went from friends to bitter rivals",
+    "Wikipedia es: 2,653 reads of \"Lionel Messi\""
+   ]
+  },
+  {
+   "type": "new",
+   "score": 2.07,
+   "names": [
+    "Abel Ferreira"
+   ],
+   "why": [
+    "Wikipedia es: 12,978 reads of \"Abel Ferreira\"",
+    "Wikipedia pt: 15,269 reads of \"Abel Ferreira\""
+   ],
+   "headline": "Abel Ferreira is trending: pitch a lesser-known story about them, opened with today's news."
+  },
+  {
+   "type": "new",
+   "score": 2.06,
+   "names": [
+    "Ramón Sosa"
+   ],
+   "why": [
+    "Wikipedia es: 29,419 reads of \"Ramón Sosa\"",
+    "Wikipedia pt: 6,625 reads of \"Ramón Sosa\""
+   ],
+   "headline": "Ramón Sosa is trending: pitch a lesser-known story about them, opened with today's news."
+  },
+  {
+   "type": "new",
+   "score": 1.91,
+   "names": [
+    "Raphinha"
+   ],
+   "why": [
+    "BBC: Raphinha scores hat-trick in five-star Barcelona win",
+    "GUARDIAN: European football: Barcelona thrash Deportivo, Dortmund slip to Leverkusen loss",
+    "Wikipedia pt: 1,323 reads of \"Raphinha\""
+   ],
+   "headline": "Raphinha is trending: pitch a lesser-known story about them, opened with today's news.",
+   "coveredIn": [
+    30
+   ]
+  },
+  {
+   "type": "new",
+   "score": 1.8,
+   "names": [
+    "David Villa"
+   ],
+   "why": [
+    "BBC: Richarlison on Man Utd's radar for January - Monday's gossip",
+    "GUARDIAN: Davis earns Ipswich vital point as they recover twice to draw with Aston Villa"
+   ],
+   "headline": "David Villa is trending: pitch a lesser-known story about them, opened with today's news."
+  },
+  {
+   "type": "new",
+   "score": 1.8,
+   "names": [
+    "Emiliano Martínez"
+   ],
+   "why": [
+    "GUARDIAN: Jude Bellingham sent off for diving as Real Madrid slip to shock loss against Alavés",
+    "GUARDIAN: Manchester United mauled by Brentford in Pochettino’s ugly Old Trafford debut"
+   ],
+   "headline": "Emiliano Martínez is trending: pitch a lesser-known story about them, opened with today's news."
+  },
+  {
+   "type": "bank",
+   "score": 1.79,
+   "story": {
+    "number": 49,
+    "title": "Son Heung-min v Scholes / Two runs on 7 December: one ended a record, one won the Puskás",
+    "date": "2026-12-07"
+   },
+   "names": [
+    "Juan Sebastián Verón",
+    "José Mourinho",
+    "Manchester United",
+    "Arsenal",
+    "England",
+    "Barcelona"
+   ],
+   "headline": "Story 049 \"Son Heung-min v Scholes / Two runs on 7 December: one ended a record, one won the Puskás\" (due 2026-12-07) features Juan Sebastián Verón, José Mourinho, trending now: move it up or open with today's news.",
+   "why": [
+    "Wikipedia es: 3,356 reads of \"Juan Sebastián Verón\"",
+    "BBC: 'Best midfielder in the world' - where does Bellingham rank?"
+   ]
+  },
+  {
+   "type": "bank",
+   "score": 1.6,
+   "story": {
+    "number": 48,
+    "title": "Diego Maradona / Four minutes against England",
+    "date": "2026-12-06"
+   },
+   "names": [
+    "Diego Maradona",
+    "England"
+   ],
+   "headline": "Story 048 \"Diego Maradona / Four minutes against England\" (due 2026-12-06) features Diego Maradona, trending now: move it up or open with today's news.",
+   "why": [
+    "GUARDIAN: The story of how Pelé and Maradona went from friends to bitter rivals"
+   ]
+  },
+  {
+   "type": "anniversary",
+   "score": 1.56,
+   "anniversary": {
+    "date": "12-06",
+    "year": 2022,
+    "title": "Morocco beat Spain on penalties in the World Cup round of 16",
+    "people": [
+     "Yassine Bounou",
+     "Achraf Hakimi",
+     "Hakim Ziyech"
+    ],
+    "clubs": [],
+    "countries": [
+     "Morocco",
+     "Spain"
+    ],
+    "angle": "Spain scored none of their three shootout penalties (Morocco won 3-0), and Morocco's goalkeeper Yassine Bounou had made just one save in open play over 120 minutes.",
+    "round": false,
+    "sources": [
+     "https://en.wikipedia.org/wiki/2022_FIFA_World_Cup_knockout_stage",
+     "https://www.nbcsports.com/soccer/news/morocco-vs-spain-score-recap-analysis-video-highlights-yassine-bounou"
+    ],
+    "yearsAgo": 4,
+    "inDays": 6
+   },
+   "names": [
+    "Spain"
+   ],
+   "headline": "In 6 days (12-06): 4 years since Morocco beat Spain on penalties in the World Cup round of 16. Angle: Spain scored none of their three shootout penalties (Morocco won 3-0), and Morocco's goalkeeper Yassine Bounou had made just one save in open play over 120 minutes.",
+   "why": []
+  },
+  {
+   "type": "new",
+   "score": 1.55,
+   "names": [
+    "Alexander Barboza"
+   ],
+   "why": [
+    "Wikipedia es: 21,904 reads of \"Alexander Barboza\"",
+    "Wikipedia pt: 2,393 reads of \"Alexander Barboza\""
+   ],
+   "headline": "Alexander Barboza is trending: pitch a lesser-known story about them, opened with today's news."
+  },
+  {
+   "type": "new",
+   "score": 1.35,
+   "names": [
+    "Ángel Pérez (jugador nacido en 2002)"
+   ],
+   "why": [
+    "GUARDIAN: Jude Bellingham sent off for diving as Real Madrid slip to shock loss against Alavés",
+    "Wikipedia es: 3,126 reads of \"Ángel Pérez (jugador nacido en 2002)\""
+   ],
+   "headline": "Ángel Pérez (jugador nacido en 2002) is trending: pitch a lesser-known story about them, opened with today's news."
+  },
+  {
+   "type": "anniversary",
+   "score": 1.19,
+   "anniversary": {
+    "date": "12-09",
+    "year": 2012,
+    "title": "Messi scores his 86th goal of 2012, breaking Gerd Muller's calendar-year record",
+    "people": [
+     "Lionel Messi",
+     "Gerd Müller"
+    ],
+    "clubs": [
+     "FC Barcelona",
+     "Real Betis"
+    ],
+    "countries": [
+     "Argentina",
+     "Spain",
+     "Germany"
+    ],
+    "angle": "Muller's record of 85 goals (set in 1972) had stood for about 40 years; Messi, 25, passed it with a double at Real Betis, 74 goals for Barcelona and 12 for Argentina.",
+    "round": false,
+    "sources": [
+     "https://www.fcbarcelona.cat/ca/noticies/1147115/messi-breaks-mullers-record-of-goals-scored-in-a-calendar-year",
+     "https://www.aljazeera.com/sports/2012/12/10/majestic-messi-rewrites-the-record-books"
+    ],
+    "yearsAgo": 14,
+    "inDays": 9
+   },
+   "names": [
+    "Lionel Messi",
+    "Spain",
+    "Germany"
+   ],
+   "headline": "In 9 days (12-09): 14 years since Messi scores his 86th goal of 2012, breaking Gerd Muller's calendar-year record. Angle: Muller's record of 85 goals (set in 1972) had stood for about 40 years; Messi, 25, passed it with a double at Real Betis, 74 goals for Barcelona and 12 for Argentina.",
+   "why": [
+    "Wikipedia es: 2,653 reads of \"Lionel Messi\""
+   ],
+   "coveredIn": [
+    10,
+    13,
+    19,
+    20,
+    28,
+    911
+   ]
+  },
+  {
+   "type": "anniversary",
+   "score": 1.15,
+   "anniversary": {
+    "date": "12-13",
+    "year": 1981,
+    "title": "Flamengo beat Liverpool 3-0 in the Intercontinental Cup in Tokyo",
+    "people": [
+     "Zico",
+     "Bob Paisley",
+     "Bruce Grobbelaar"
+    ],
+    "clubs": [
+     "CR Flamengo",
+     "Liverpool F.C."
+    ],
+    "countries": [
+     "Brazil",
+     "England",
+     "Japan"
+    ],
+    "angle": "It was Liverpool's first Intercontinental Cup appearance: they had declined to play in 1977 and 1978.",
+    "round": false,
+    "sources": [
+     "https://en.wikipedia.org/wiki/1981_Intercontinental_Cup",
+     "https://rsssf.org/tablest/toyota81.html"
+    ],
+    "yearsAgo": 45,
+    "inDays": 13
+   },
+   "names": [
+    "England",
+    "Japan"
+   ],
+   "headline": "In 13 days (12-13): 45 years since Flamengo beat Liverpool 3-0 in the Intercontinental Cup in Tokyo. Angle: It was Liverpool's first Intercontinental Cup appearance: they had declined to play in 1977 and 1978.",
+   "why": []
+  },
+  {
+   "type": "new",
+   "score": 1.11,
+   "names": [
+    "Flaco López"
+   ],
+   "why": [
+    "Wikipedia es: 9,023 reads of \"Flaco López\"",
+    "Wikipedia pt: 1,891 reads of \"Flaco López\""
+   ],
+   "headline": "Flaco López is trending: pitch a lesser-known story about them, opened with today's news."
+  }
+ ],
+ "heat": [
+  {
+   "name": "Manchester United",
+   "kind": "club",
+   "heat": 7.35,
+   "why": [
+    "BBC: Richarlison on Man Utd's radar for January - Monday's gossip",
+    "BBC: Police at Man Utd training ground over fan protest",
+    "BBC: A defence fit for relegation - no Man Utd honeymoon for Pochettino",
+    "GUARDIAN: Police called to Manchester United’s training ground after fan protest"
+   ]
+  },
+  {
+   "name": "Mauricio Pochettino",
+   "kind": "person",
+   "heat": 7.12,
+   "why": [
+    "BBC: A defence fit for relegation - no Man Utd honeymoon for Pochettino",
+    "BBC: Pochettino's Man Utd in crisis after Brentford battering",
+    "GUARDIAN: Manchester United mauled by Brentford in Pochettino’s ugly Old Trafford debut",
+    "GUARDIAN: Manchester United need it to be their darkest hour on the pitch to avoid unthinkable | Jonathan Wilson"
+   ]
+  },
+  {
+   "name": "Liverpool",
+   "kind": "club",
+   "heat": 6.08,
+   "why": [
+    "BBC: Everton hold Liverpool in entertaining Merseyside derby",
+    "BBC: Who had a game to forget? - player ratings for Everton v Liverpool",
+    "BBC: Point not good enough for Liverpool - Iraola",
+    "GUARDIAN: Iraola frustrated by Liverpool’s lack of ‘sharpness’ in derby draw with Everton"
+   ]
+  },
+  {
+   "name": "Arsenal",
+   "kind": "club",
+   "heat": 6,
+   "why": [
+    "BBC: Blatant handball? Foul? Hair pull? - Man City fury in Arsenal draw",
+    "BBC: Arsenal not at their best - but do they have realistic title rivals?",
+    "BBC: Arsenal and Man City play out controversy-filled draw",
+    "GUARDIAN: Elliot Anderson says Arsenal ‘protected’ by officials after City denied late penalty"
+   ]
+  },
+  {
+   "name": "Manchester City",
+   "kind": "club",
+   "heat": 6,
+   "why": [
+    "BBC: Blatant handball? Foul? Hair pull? - Man City fury in Arsenal draw",
+    "BBC: Arsenal not at their best - but do they have realistic title rivals?",
+    "BBC: Why Man City can't wear their new kit in Premier League",
+    "GUARDIAN: Elliot Anderson says Arsenal ‘protected’ by officials after City denied late penalty"
+   ]
+  },
+  {
+   "name": "England",
+   "kind": "country",
+   "heat": 6,
+   "why": [
+    "BBC: Wasteful, ill-disciplined Sunderland are own worst enemies",
+    "BBC: Dewsbury-Hall is Everton's jewel - but will he ever play for England?",
+    "BBC: England call up Wubben-Moy for World Cup play-off",
+    "GUARDIAN: The 2035 Women’s World Cup has huge potential for women and girls in UK"
+   ]
+  },
+  {
+   "name": "Scotland",
+   "kind": "country",
+   "heat": 5,
+   "why": [
+    "BBC: Has Scotland got another three-team title race on its hands?",
+    "BBC: Police charge Hearts fan over alleged hate crime at Celtic match",
+    "GUARDIAN: The 2035 Women’s World Cup has huge potential for women and girls in UK",
+    "GUARDIAN: Swing when you’re winning? Biggest leaps across Fifa’s football rankings | The Knowledge"
+   ]
+  },
+  {
+   "name": "Chelsea",
+   "kind": "club",
+   "heat": 5,
+   "why": [
+    "BBC: Richarlison on Man Utd's radar for January - Monday's gossip",
+    "BBC: Will 2024 version of Palmer ever re-emerge for Chelsea?",
+    "GUARDIAN: Premier League: 10 things to look out for this weekend",
+    "GUARDIAN: Chelsea back on top as Baltimore bullet stuns Manchester City: Women’s Football Weekly – podcast"
+   ]
+  },
+  {
+   "name": "Real Madrid",
+   "kind": "club",
+   "heat": 5,
+   "why": [
+    "BBC: '100% sure there was contact' - Bellingham denies diving",
+    "BBC: Raphinha scores hat-trick in five-star Barcelona win",
+    "BBC: 'Best midfielder in the world' - where does Bellingham rank?",
+    "GUARDIAN: Brillliant Bournemouth make it 11 wins in a row after Kluivert strikes at Fulham"
+   ]
+  },
+  {
+   "name": "Deportivo Alavés",
+   "kind": "person",
+   "heat": 4.57,
+   "why": [
+    "BBC: '100% sure there was contact' - Bellingham denies diving",
+    "BBC: Raphinha scores hat-trick in five-star Barcelona win",
+    "GUARDIAN: Brillliant Bournemouth make it 11 wins in a row after Kluivert strikes at Fulham",
+    "GUARDIAN: Jude Bellingham sent off for diving as Real Madrid slip to shock loss against Alavés"
+   ]
+  },
+  {
+   "name": "Celtic",
+   "kind": "club",
+   "heat": 4,
+   "why": [
+    "BBC: Has Scotland got another three-team title race on its hands?",
+    "BBC: Police charge Hearts fan over alleged hate crime at Celtic match",
+    "BBC: Holders Celtic drawn with Motherwell in Scottish Cup",
+    "GUARDIAN: McPake’s stunner helps Hearts gain revenge on dismal weekend for Celtic"
+   ]
+  },
+  {
+   "name": "Fulham F.C.",
+   "kind": "club",
+   "heat": 4,
+   "why": [
+    "BBC: Impressive Bournemouth emerging as Champions League contenders",
+    "BBC: Bournemouth continue incredible run with win at Fulham",
+    "BBC: Rose delights in 'remarkable' Bournemouth winning run",
+    "GUARDIAN: Brillliant Bournemouth make it 11 wins in a row after Kluivert strikes at Fulham"
+   ]
+  },
+  {
+   "name": "Sunderland",
+   "kind": "club",
+   "heat": 4,
+   "why": [
+    "BBC: Maddison stars in Spurs victory over 10-man Sunderland",
+    "BBC: Wasteful, ill-disciplined Sunderland are own worst enemies",
+    "BBC: Did 'brilliant' Maddison mean to score direct from corner?",
+    "GUARDIAN: Maddison scores direct from a corner as Tottenham win at 10-man Sunderland"
+   ]
+  },
+  {
+   "name": "Everton",
+   "kind": "club",
+   "heat": 4,
+   "why": [
+    "BBC: Everton hold Liverpool in entertaining Merseyside derby",
+    "BBC: Dewsbury-Hall is Everton's jewel - but will he ever play for England?",
+    "BBC: Who had a game to forget? - player ratings for Everton v Liverpool",
+    "GUARDIAN: Iraola frustrated by Liverpool’s lack of ‘sharpness’ in derby draw with Everton"
+   ]
+  },
+  {
+   "name": "Crystal Palace F.C.",
+   "kind": "club",
+   "heat": 4,
+   "why": [
+    "BBC: Hull hold off late Palace push for back-to-back wins",
+    "BBC: Palace 'embarrassing' in defeat but can they turn it around?",
+    "BBC: Crystal Palace need to strengthen in January - Frank",
+    "GUARDIAN: McBurnie on target again for Hull to give Crystal Palace and Frank sinking feeling"
+   ]
+  },
+  {
+   "name": "Alavés",
+   "kind": "club",
+   "heat": 4,
+   "why": [
+    "BBC: '100% sure there was contact' - Bellingham denies diving",
+    "BBC: Raphinha scores hat-trick in five-star Barcelona win",
+    "GUARDIAN: Brillliant Bournemouth make it 11 wins in a row after Kluivert strikes at Fulham",
+    "GUARDIAN: Jude Bellingham sent off for diving as Real Madrid slip to shock loss against Alavés"
+   ]
+  },
+  {
+   "name": "Wales",
+   "kind": "country",
+   "heat": 4,
+   "why": [
+    "BBC: Will Wilkinson's story lead to a sixth World Cup?",
+    "BBC: The summer that changed Welsh football",
+    "GUARDIAN: Swansea soar to take south Wales derby spoils and leave Cardiff flagging",
+    "GUARDIAN: The 2035 Women’s World Cup has huge potential for women and girls in UK"
+   ]
+  },
+  {
+   "name": "Jude Bellingham",
+   "kind": "person",
+   "heat": 3.34,
+   "why": [
+    "BBC: '100% sure there was contact' - Bellingham denies diving",
+    "BBC: 'Best midfielder in the world' - where does Bellingham rank?",
+    "GUARDIAN: Jude Bellingham sent off for diving as Real Madrid slip to shock loss against Alavés",
+    "Wikipedia es: 2,182 reads of \"Jude Bellingham\""
+   ]
+  },
+  {
+   "name": "Juventus",
+   "kind": "club",
+   "heat": 3.08,
+   "why": [
+    "GUARDIAN: European football: Barcelona thrash Deportivo, Dortmund slip to Leverkusen loss",
+    "Google Trends SG: \"como 1907 vs juventus fc standings\" (200+ searches) - Randal Kolo Muani sent off for striking player as Juventus lose 3-0 at Como"
+   ]
+  },
+  {
+   "name": "Como",
+   "kind": "club",
+   "heat": 3.08,
+   "why": [
+    "GUARDIAN: European football: Barcelona thrash Deportivo, Dortmund slip to Leverkusen loss",
+    "Google Trends SG: \"como 1907 vs juventus fc standings\" (200+ searches) - Randal Kolo Muani sent off for striking player as Juventus lose 3-0 at Como"
+   ]
+  },
+  {
+   "name": "Rangers F.C.",
+   "kind": "club",
+   "heat": 3,
+   "why": [
+    "BBC: Has Scotland got another three-team title race on its hands?",
+    "BBC: Watch highlights as Hearts beat Celtic in Scottish Premiership",
+    "GUARDIAN: Ross County have 102 goals and British football’s best start but is it a fairytale?"
+   ]
+  },
+  {
+   "name": "Bayern Munich",
+   "kind": "club",
+   "heat": 3,
+   "why": [
+    "BBC: Bayern keeper Neuer to retire at end of season",
+    "GUARDIAN: European football: Kimmich red card for hair pull in goalless draw caps Bayern’s bad week",
+    "GUARDIAN: Can Borussia Dortmund finally end their title wait? Three big questions for Bundesliga leaders"
+   ]
+  },
+  {
+   "name": "Germany",
+   "kind": "country",
+   "heat": 3,
+   "why": [
+    "BBC: Germany's Freigang given 16-month ban over drugs test issues",
+    "BBC: The Unpromotables: Germany's league champions who can't go up",
+    "GUARDIAN: ‘We are on the edge’: how Swedish league declined from summit of women’s game"
+   ]
+  },
+  {
+   "name": "Callum Wilson",
+   "kind": "person",
+   "heat": 2.54,
+   "why": [
+    "GUARDIAN: Manchester United mauled by Brentford in Pochettino’s ugly Old Trafford debut",
+    "Wikipedia en: 35,016 reads of \"Callum Wilson\""
+   ]
+  },
+  {
+   "name": "Quique Sánchez Flores",
+   "kind": "person",
+   "heat": 2.45,
+   "why": [
+    "GUARDIAN: Football Daily | Watford, the Pozzos and the hottest managerial seat in the game",
+    "Wikipedia es: 28,012 reads of \"Quique Sánchez Flores\""
+   ]
+  },
+  {
+   "name": "Abel Ferreira",
+   "kind": "person",
+   "heat": 2.3,
+   "why": [
+    "Wikipedia es: 12,978 reads of \"Abel Ferreira\"",
+    "Wikipedia pt: 15,269 reads of \"Abel Ferreira\""
+   ]
+  },
+  {
+   "name": "Ramón Sosa",
+   "kind": "person",
+   "heat": 2.29,
+   "why": [
+    "Wikipedia es: 29,419 reads of \"Ramón Sosa\"",
+    "Wikipedia pt: 6,625 reads of \"Ramón Sosa\""
+   ]
+  },
+  {
+   "name": "Raphinha",
+   "kind": "person",
+   "heat": 2.12,
+   "why": [
+    "BBC: Raphinha scores hat-trick in five-star Barcelona win",
+    "GUARDIAN: European football: Barcelona thrash Deportivo, Dortmund slip to Leverkusen loss",
+    "Wikipedia pt: 1,323 reads of \"Raphinha\""
+   ]
+  },
+  {
+   "name": "Aston Villa",
+   "kind": "club",
+   "heat": 2,
+   "why": [
+    "BBC: Richarlison on Man Utd's radar for January - Monday's gossip",
+    "GUARDIAN: Davis earns Ipswich vital point as they recover twice to draw with Aston Villa"
+   ]
+  },
+  {
+   "name": "David Villa",
+   "kind": "person",
+   "heat": 2,
+   "why": [
+    "BBC: Richarlison on Man Utd's radar for January - Monday's gossip",
+    "GUARDIAN: Davis earns Ipswich vital point as they recover twice to draw with Aston Villa"
+   ]
+  },
+  {
+   "name": "Barcelona",
+   "kind": "club",
+   "heat": 2,
+   "why": [
+    "BBC: Raphinha scores hat-trick in five-star Barcelona win",
+    "GUARDIAN: European football: Barcelona thrash Deportivo, Dortmund slip to Leverkusen loss"
+   ]
+  },
+  {
+   "name": "Emiliano Martínez",
+   "kind": "person",
+   "heat": 2,
+   "why": [
+    "GUARDIAN: Jude Bellingham sent off for diving as Real Madrid slip to shock loss against Alavés",
+    "GUARDIAN: Manchester United mauled by Brentford in Pochettino’s ugly Old Trafford debut"
+   ]
+  },
+  {
+   "name": "Michigan–Ohio State football rivalry",
+   "kind": "person",
+   "heat": 1.73,
+   "why": [
+    "Wikipedia en: 54,041 reads of \"Michigan–Ohio State football rivalry\""
+   ]
+  },
+  {
+   "name": "Alexander Barboza",
+   "kind": "person",
+   "heat": 1.72,
+   "why": [
+    "Wikipedia es: 21,904 reads of \"Alexander Barboza\"",
+    "Wikipedia pt: 2,393 reads of \"Alexander Barboza\""
+   ]
+  },
+  {
+   "name": "Cristiano Ronaldo",
+   "kind": "person",
+   "heat": 1.69,
+   "why": [
+    "Wikipedia en: 17,288 reads of \"Cristiano Ronaldo\"",
+    "Wikipedia es: 2,811 reads of \"Cristiano Ronaldo\""
+   ]
+  },
+  {
+   "name": "Finn Azaz",
+   "kind": "person",
+   "heat": 1.52,
+   "why": [
+    "Wikipedia en: 33,320 reads of \"Finn Azaz\""
+   ]
+  },
+  {
+   "name": "Ángel Pérez (jugador nacido en 2002)",
+   "kind": "person",
+   "heat": 1.49,
+   "why": [
+    "GUARDIAN: Jude Bellingham sent off for diving as Real Madrid slip to shock loss against Alavés",
+    "Wikipedia es: 3,126 reads of \"Ángel Pérez (jugador nacido en 2002)\""
+   ]
+  },
+  {
+   "name": "Mosquito Bowl",
+   "kind": "person",
+   "heat": 1.48,
+   "why": [
+    "Wikipedia en: 30,051 reads of \"Mosquito Bowl\""
+   ]
+  },
+  {
+   "name": "Emmanuel Emegha",
+   "kind": "person",
+   "heat": 1.35,
+   "why": [
+    "Wikipedia en: 22,454 reads of \"Emmanuel Emegha\""
+   ]
+  },
+  {
+   "name": "Flaco López",
+   "kind": "person",
+   "heat": 1.23,
+   "why": [
+    "Wikipedia es: 9,023 reads of \"Flaco López\"",
+    "Wikipedia pt: 1,891 reads of \"Flaco López\""
+   ]
+  }
+ ]
+}

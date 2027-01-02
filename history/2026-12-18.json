@@ -1,0 +1,948 @@
+{
+ "schema": 1,
+ "day": "2026-12-18",
+ "read_at": "2026-12-18T01:01:03.596Z",
+ "counts": {
+  "bbc": 70,
+  "guardian": 59,
+  "espn": 23,
+  "google-trends": 30,
+  "onthisday": 1,
+  "wikipedia": 136
+ },
+ "errors": [],
+ "hooks": [
+  {
+   "type": "anniversary",
+   "score": 7.47,
+   "anniversary": {
+    "date": "12-18",
+    "year": 2016,
+    "title": "Cristiano Ronaldo hat-trick wins Real Madrid the Club World Cup vs Kashima Antlers",
+    "people": [
+     "Cristiano Ronaldo",
+     "Karim Benzema",
+     "Gaku Shibasaki"
+    ],
+    "clubs": [
+     "Real Madrid CF",
+     "Kashima Antlers"
+    ],
+    "countries": [
+     "Spain",
+     "Japan"
+    ],
+    "angle": "Ronaldo was the first player to score a hat-trick in a Club World Cup final, and Kashima's Gaku Shibasaki scored twice to force extra time at 2-2.",
+    "round": true,
+    "sources": [
+     "https://en.wikipedia.org/wiki/2016_FIFA_Club_World_Cup",
+     "https://www.tntsports.co.uk/football/club-world-cup/2016/cristiano-ronaldo-hat-trick-seals-extra-time-win-for-real-madrid-against-kashima-antlers-in-final_sto5985981/story.shtml"
+    ],
+    "yearsAgo": 10,
+    "inDays": 0
+   },
+   "names": [
+    "Cristiano Ronaldo",
+    "Spain"
+   ],
+   "headline": "Today (12-18): 10 years since Cristiano Ronaldo hat-trick wins Real Madrid the Club World Cup vs Kashima Antlers (round anniversary). Angle: Ronaldo was the first player to score a hat-trick in a Club World Cup final, and Kashima's Gaku Shibasaki scored twice to force extra time at 2-2.",
+   "why": [
+    "Wikipedia en: 28,684 reads of \"Cristiano Ronaldo\"",
+    "Wikipedia es: 5,283 reads of \"Cristiano Ronaldo\"",
+    "Wikipedia pt: 2,475 reads of \"Cristiano Ronaldo\""
+   ],
+   "coveredIn": [
+    10,
+    13,
+    24,
+    29,
+    34,
+    43,
+    52,
+    71,
+    900,
+    911
+   ]
+  },
+  {
+   "type": "anniversary",
+   "score": 7.45,
+   "anniversary": {
+    "date": "12-18",
+    "year": 2011,
+    "title": "Barcelona beat Santos 4-0 in the Club World Cup final",
+    "people": [
+     "Lionel Messi",
+     "Xavi",
+     "Cesc Fàbregas",
+     "Neymar",
+     "David Villa"
+    ],
+    "clubs": [
+     "FC Barcelona",
+     "Santos FC"
+    ],
+    "countries": [
+     "Spain",
+     "Brazil",
+     "Japan"
+    ],
+    "angle": "Neymar, then 19, was largely held quiet in the final, and Barcelona had lost striker David Villa to a fractured shin in the semi-final.",
+    "round": true,
+    "sources": [
+     "https://en.wikipedia.org/wiki/2011_FIFA_Club_World_Cup",
+     "https://www.aljazeera.com/amp/sports/2011/12/18/barca-on-top-of-the-world"
+    ],
+    "yearsAgo": 15,
+    "inDays": 0
+   },
+   "names": [
+    "Lionel Messi",
+    "Neymar",
+    "Spain",
+    "Brazil"
+   ],
+   "headline": "Today (12-18): 15 years since Barcelona beat Santos 4-0 in the Club World Cup final (round anniversary). Angle: Neymar, then 19, was largely held quiet in the final, and Barcelona had lost striker David Villa to a fractured shin in the semi-final.",
+   "why": [
+    "GUARDIAN: Better than the MVP: Here are the MLS stats Messi doesn’t lead, and who does",
+    "ESPN: Lionel Messi had every reason to slump in 2026. Instead, he had another MVP year",
+    "Wikipedia es: 2,738 reads of \"Lionel Messi\""
+   ],
+   "coveredIn": [
+    10,
+    13,
+    19,
+    20,
+    28,
+    43,
+    71,
+    906,
+    911
+   ]
+  },
+  {
+   "type": "anniversary",
+   "score": 6.62,
+   "anniversary": {
+    "date": "12-18",
+    "year": 2022,
+    "title": "Argentina beat France on penalties in the World Cup final",
+    "people": [
+     "Lionel Messi",
+     "Kylian Mbappé",
+     "Emiliano Martínez",
+     "Geoff Hurst"
+    ],
+    "clubs": [],
+    "countries": [
+     "Argentina",
+     "France",
+     "Qatar"
+    ],
+    "angle": "Mbappe became only the second man to score a hat-trick in a World Cup final, after Geoff Hurst in 1966, yet ended on the losing side.",
+    "round": false,
+    "sources": [
+     "https://en.wikipedia.org/wiki/2022_FIFA_World_Cup_final",
+     "https://www.cnbc.com/2022/12/18/argentina-beats-france-4-2-on-penalties-to-win-the-world-cup.html"
+    ],
+    "yearsAgo": 4,
+    "inDays": 0
+   },
+   "names": [
+    "Lionel Messi",
+    "Kylian Mbappé",
+    "Argentina",
+    "France"
+   ],
+   "headline": "Today (12-18): 4 years since Argentina beat France on penalties in the World Cup final. Angle: Mbappe became only the second man to score a hat-trick in a World Cup final, after Geoff Hurst in 1966, yet ended on the losing side.",
+   "why": [
+    "GUARDIAN: Better than the MVP: Here are the MLS stats Messi doesn’t lead, and who does",
+    "ESPN: Lionel Messi had every reason to slump in 2026. Instead, he had another MVP year",
+    "Wikipedia es: 2,738 reads of \"Lionel Messi\""
+   ],
+   "coveredIn": [
+    10,
+    13,
+    19,
+    20,
+    28,
+    34,
+    43,
+    71,
+    911
+   ]
+  },
+  {
+   "type": "anniversary",
+   "score": 5.27,
+   "anniversary": {
+    "date": "12-19",
+    "year": 2009,
+    "title": "Barcelona win a record sixth trophy of the year at the Club World Cup",
+    "people": [
+     "Lionel Messi",
+     "Pedro (footballer, born 1987)",
+     "Pep Guardiola"
+    ],
+    "clubs": [
+     "FC Barcelona",
+     "Estudiantes de La Plata"
+    ],
+    "countries": [
+     "Spain",
+     "Argentina",
+     "United Arab Emirates"
+    ],
+    "angle": "Barcelona were still losing until Pedro equalised about a minute from the end of normal time; Messi's 110th-minute winner gave them six trophies in one calendar year, beating Liverpool's five in 2001.",
+    "round": false,
+    "sources": [
+     "https://en.wikipedia.org/wiki/2009_FIFA_Club_World_Cup",
+     "https://www.uefa.com/news-media/news/01e0-0e739798900a-e1e6996d2c7f-1000--dominant-barca-claim-world-crown"
+    ],
+    "yearsAgo": 17,
+    "inDays": 1
+   },
+   "names": [
+    "Lionel Messi",
+    "Pep Guardiola",
+    "Spain",
+    "Argentina"
+   ],
+   "headline": "In 1 day (12-19): 17 years since Barcelona win a record sixth trophy of the year at the Club World Cup. Angle: Barcelona were still losing until Pedro equalised about a minute from the end of normal time; Messi's 110th-minute winner gave them six trophies in one calendar year, beating Liverpool's five in 2001.",
+   "why": [
+    "GUARDIAN: Better than the MVP: Here are the MLS stats Messi doesn’t lead, and who does",
+    "ESPN: Lionel Messi had every reason to slump in 2026. Instead, he had another MVP year",
+    "Wikipedia es: 2,738 reads of \"Lionel Messi\""
+   ],
+   "coveredIn": [
+    10,
+    13,
+    19,
+    20,
+    28,
+    43,
+    71,
+    911
+   ]
+  },
+  {
+   "type": "new",
+   "score": 4.5,
+   "names": [
+    "Harry Kane"
+   ],
+   "why": [
+    "BBC: Kane is crowned BBC's Sports Personality of the Year",
+    "BBC: Kane wins inaugural Men's Footballer of the Year award",
+    "BBC: 73 goals from dropping deep - we ask Kane to break down how he did it",
+    "GUARDIAN: ‘I’ll never stop trying’: Eric Dier on playing for England, Harry Kane and his future as a manager"
+   ],
+   "headline": "Harry Kane is trending: pitch a lesser-known story about them, opened with today's news.",
+   "coveredIn": [
+    32,
+    59
+   ]
+  },
+  {
+   "type": "anniversary",
+   "score": 4.1,
+   "anniversary": {
+    "date": "12-21",
+    "year": 2008,
+    "title": "Manchester United win the Club World Cup with ten men",
+    "people": [
+     "Wayne Rooney",
+     "Nemanja Vidić",
+     "Alex Ferguson"
+    ],
+    "clubs": [
+     "Manchester United F.C.",
+     "LDU Quito"
+    ],
+    "countries": [
+     "England",
+     "Ecuador",
+     "Japan"
+    ],
+    "angle": "Nemanja Vidic was sent off soon after half-time, and Wayne Rooney scored the 73rd-minute winner against LDU Quito.",
+    "round": false,
+    "sources": [
+     "https://en.wikipedia.org/wiki/2008_FIFA_Club_World_Cup",
+     "https://tntsports.co.uk/football/international/2007-2008/man-utd-win-world-cup_sto1790269/story.shtml"
+    ],
+    "yearsAgo": 18,
+    "inDays": 3
+   },
+   "names": [
+    "Wayne Rooney",
+    "England"
+   ],
+   "headline": "In 3 days (12-21): 18 years since Manchester United win the Club World Cup with ten men. Angle: Nemanja Vidic was sent off soon after half-time, and Wayne Rooney scored the 73rd-minute winner against LDU Quito.",
+   "why": [
+    "BBC: 'They're in a relegation fight' - Rooney's warning to Man Utd"
+   ],
+   "coveredIn": [
+    22,
+    41,
+    52,
+    72
+   ]
+  },
+  {
+   "type": "new",
+   "score": 3.6,
+   "names": [
+    "Mauricio Pochettino"
+   ],
+   "why": [
+    "BBC: Fletcher has 'lot of potential' despite lack of Man Utd minutes",
+    "BBC: Pochettino 'not surprised' by Man Utd issues after defeat at Palace",
+    "GUARDIAN: Manchester United target Al-Nassr’s £45m centre-back Mohamed Simakan",
+    "GUARDIAN: Manchester United playing the right tune to be the Premier League’s Christmas No 20 | Max Rushden"
+   ],
+   "headline": "Mauricio Pochettino is trending: pitch a lesser-known story about them, opened with today's news.",
+   "coveredIn": [
+    32
+   ]
+  },
+  {
+   "type": "new",
+   "score": 2.32,
+   "names": [
+    "Cristiano Ronaldo"
+   ],
+   "why": [
+    "Wikipedia en: 28,684 reads of \"Cristiano Ronaldo\"",
+    "Wikipedia es: 5,283 reads of \"Cristiano Ronaldo\"",
+    "Wikipedia pt: 2,475 reads of \"Cristiano Ronaldo\""
+   ],
+   "headline": "Cristiano Ronaldo is trending: pitch a lesser-known story about them, opened with today's news.",
+   "coveredIn": [
+    10,
+    13,
+    29,
+    43,
+    71,
+    900,
+    911
+   ]
+  },
+  {
+   "type": "new",
+   "score": 2.28,
+   "names": [
+    "Trey Nyoni"
+   ],
+   "why": [
+    "BBC: 'Special' Nyoni impresses as youngsters bring excitement back to Anfield",
+    "Wikipedia en: 34,047 reads of \"Trey Nyoni\""
+   ],
+   "headline": "Trey Nyoni is trending: pitch a lesser-known story about them, opened with today's news."
+  },
+  {
+   "type": "anniversary",
+   "score": 2.22,
+   "anniversary": {
+    "date": "12-25",
+    "year": 1914,
+    "title": "The Christmas Truce football on the Western Front",
+    "people": [],
+    "clubs": [],
+    "countries": [
+     "England",
+     "Germany",
+     "Scotland",
+     "Belgium"
+    ],
+    "angle": "The photo most often shown as the 1914 truce match was actually taken near Thessaloniki, Greece, in 1915, and the most detailed match account (Germans beat Scots 3-2) comes from a German regiment's own history.",
+    "round": false,
+    "sources": [
+     "https://en.wikipedia.org/wiki/Christmas_truce",
+     "https://mikedashhistory.com/2011/12/24/the-christmas-truce/"
+    ],
+    "yearsAgo": 112,
+    "inDays": 7
+   },
+   "names": [
+    "England",
+    "Germany",
+    "Scotland",
+    "Belgium"
+   ],
+   "headline": "In 7 days (12-25): 112 years since The Christmas Truce football on the Western Front. Angle: The photo most often shown as the 1914 truce match was actually taken near Thessaloniki, Greece, in 1915, and the most detailed match account (Germans beat Scots 3-2) comes from a German regiment's own history.",
+   "why": []
+  },
+  {
+   "type": "new",
+   "score": 2.19,
+   "names": [
+    "Lionel Messi"
+   ],
+   "why": [
+    "GUARDIAN: Better than the MVP: Here are the MLS stats Messi doesn’t lead, and who does",
+    "ESPN: Lionel Messi had every reason to slump in 2026. Instead, he had another MVP year",
+    "Wikipedia es: 2,738 reads of \"Lionel Messi\""
+   ],
+   "headline": "Lionel Messi is trending: pitch a lesser-known story about them, opened with today's news.",
+   "coveredIn": [
+    10,
+    13,
+    19,
+    20,
+    28,
+    43,
+    71,
+    911
+   ]
+  },
+  {
+   "type": "new",
+   "score": 2.06,
+   "names": [
+    "Harry McKirdy"
+   ],
+   "why": [
+    "GUARDIAN: David Squires on … a football journeyman serving up a Christmas classic",
+    "Wikipedia en: 19,699 reads of \"Harry McKirdy\""
+   ],
+   "headline": "Harry McKirdy is trending: pitch a lesser-known story about them, opened with today's news."
+  },
+  {
+   "type": "new",
+   "score": 1.96,
+   "names": [
+    "Jamie O'Hara (footballer)"
+   ],
+   "why": [
+    "BBC: Why McBurnie got yellow card for mask celebration - and Crooks didn't",
+    "Wikipedia en: 14,906 reads of \"Jamie O'Hara (footballer)\""
+   ],
+   "headline": "Jamie O'Hara (footballer) is trending: pitch a lesser-known story about them, opened with today's news."
+  },
+  {
+   "type": "new",
+   "score": 1.8,
+   "names": [
+    "Oli McBurnie"
+   ],
+   "why": [
+    "BBC: Hull punish Spurs' early errors to extend unbeaten run",
+    "BBC: Why McBurnie got yellow card for mask celebration - and Crooks didn't"
+   ],
+   "headline": "Oli McBurnie is trending: pitch a lesser-known story about them, opened with today's news.",
+   "coveredIn": [
+    70
+   ]
+  },
+  {
+   "type": "new",
+   "score": 1.45,
+   "names": [
+    "Marcelo Méndez Russo"
+   ],
+   "why": [
+    "BBC: Russo scores hat-trick as Arsenal thrash Inter",
+    "Wikipedia es: 4,136 reads of \"Marcelo Méndez Russo\""
+   ],
+   "headline": "Marcelo Méndez Russo is trending: pitch a lesser-known story about them, opened with today's news."
+  },
+  {
+   "type": "anniversary",
+   "score": 1.27,
+   "anniversary": {
+    "date": "12-26",
+    "year": 1963,
+    "title": "66 goals in ten First Division matches on Boxing Day",
+    "people": [
+     "Graham Leggat",
+     "George Best"
+    ],
+    "clubs": [
+     "Fulham F.C.",
+     "Ipswich Town F.C.",
+     "Burnley F.C.",
+     "Manchester United F.C."
+    ],
+    "countries": [
+     "England"
+    ],
+    "angle": "Fulham beat Ipswich 10-1 (Graham Leggat scored four), and two days later Manchester United beat Burnley 5-1 in the return, avenging a 6-1 Boxing Day defeat, with George Best scoring his first United goal.",
+    "round": false,
+    "sources": [
+     "https://en.wikipedia.org/wiki/1963%E2%80%9364_Football_League_First_Division",
+     "https://www.irishtimes.com/sport/soccer/english-soccer/gung-ho-attacking-all-the-rage-when-old-top-flight-produced-a-festive-feast-1.1636924"
+    ],
+    "yearsAgo": 63,
+    "inDays": 8
+   },
+   "names": [
+    "Ipswich Town F.C.",
+    "England"
+   ],
+   "headline": "In 8 days (12-26): 63 years since 66 goals in ten First Division matches on Boxing Day. Angle: Fulham beat Ipswich 10-1 (Graham Leggat scored four), and two days later Manchester United beat Burnley 5-1 in the return, avenging a 6-1 Boxing Day defeat, with George Best scoring his first United goal.",
+   "why": [],
+   "coveredIn": [
+    37
+   ]
+  },
+  {
+   "type": "anniversary",
+   "score": 1.18,
+   "anniversary": {
+    "date": "01-01",
+    "year": 1965,
+    "title": "Stanley Matthews is knighted while still playing",
+    "people": [
+     "Stanley Matthews"
+    ],
+    "clubs": [
+     "Stoke City"
+    ],
+    "countries": [
+     "England"
+    ],
+    "angle": "He was knighted in the 1965 New Year Honours and played his last League game on 6 February 1965, five days after turning 50, the oldest player in England's top flight.",
+    "round": false,
+    "sources": [
+     "https://en.wikipedia.org/wiki/Stanley_Matthews",
+     "https://essential.football/on-this-day-in-football-1st-january/",
+     "https://www.uefa.com/news-media/news/021e-0f8a84ac44d9-bf9f306f255c-1000--the-wizard-of-dribble-sir-stanley-matthews/"
+    ],
+    "yearsAgo": 62,
+    "inDays": 14
+   },
+   "names": [
+    "England"
+   ],
+   "headline": "In 14 days (01-01): 62 years since Stanley Matthews is knighted while still playing. Angle: He was knighted in the 1965 New Year Honours and played his last League game on 6 February 1965, five days after turning 50, the oldest player in England's top flight.",
+   "why": []
+  },
+  {
+   "type": "new",
+   "score": 1.05,
+   "names": [
+    "Kylian Mbappé"
+   ],
+   "why": [
+    "GUARDIAN: Champions League review: Mbappé magic, Turkish theatrics and Bayern’s catastrophe",
+    "Wikipedia es: 1,455 reads of \"Kylian Mbappé\""
+   ],
+   "headline": "Kylian Mbappé is trending: pitch a lesser-known story about them, opened with today's news.",
+   "coveredIn": [
+    34
+   ]
+  },
+  {
+   "type": "anniversary",
+   "score": 0.94,
+   "anniversary": {
+    "date": "12-29",
+    "year": 2022,
+    "title": "Pele dies aged 82",
+    "people": [
+     "Pelé"
+    ],
+    "clubs": [
+     "Santos FC"
+    ],
+    "countries": [
+     "Brazil"
+    ],
+    "angle": "Pele died at Sao Paulo's Albert Einstein hospital at 3:27pm local time; he is the only player to win three World Cups and Brazil's all-time top scorer with 77 goals in 92 games.",
+    "round": false,
+    "sources": [
+     "https://en.wikipedia.org/wiki/Pel%C3%A9",
+     "https://www.aljazeera.com/amp/news/2022/12/29/brazilian-football-legend-pele-dies-aged-82"
+    ],
+    "yearsAgo": 4,
+    "inDays": 11
+   },
+   "names": [
+    "Brazil"
+   ],
+   "headline": "In 11 days (12-29): 4 years since Pele dies aged 82. Angle: Pele died at Sao Paulo's Albert Einstein hospital at 3:27pm local time; he is the only player to win three World Cups and Brazil's all-time top scorer with 77 goals in 92 games.",
+   "why": [],
+   "coveredIn": [
+    6
+   ]
+  }
+ ],
+ "heat": [
+  {
+   "name": "Manchester United",
+   "kind": "club",
+   "heat": 9,
+   "why": [
+    "BBC: Ex-England star Ince charged with assaulting police officer",
+    "BBC: Man Utd target defender Simakan - Friday's gossip",
+    "BBC: Fletcher has 'lot of potential' despite lack of Man Utd minutes",
+    "GUARDIAN: Manchester United target Al-Nassr’s £45m centre-back Mohamed Simakan"
+   ]
+  },
+  {
+   "name": "Liverpool",
+   "kind": "club",
+   "heat": 8,
+   "why": [
+    "BBC: Man City to face Everton, Liverpool land Palace in EFL Cup semis",
+    "BBC: Ex-England star Ince charged with assaulting police officer",
+    "BBC: 'Special' Nyoni impresses as youngsters bring excitement back to Anfield",
+    "GUARDIAN: Do Liverpool have a big enough squad to compete on all fronts?"
+   ]
+  },
+  {
+   "name": "England",
+   "kind": "country",
+   "heat": 8,
+   "why": [
+    "BBC: Ex-England star Ince charged with assaulting police officer",
+    "BBC: England's World Cup group stage TV picks revealed",
+    "BBC: Earps saves five penalties in London City shootout win",
+    "GUARDIAN: Paul Ince charged with assaulting a police officer and motoring offences"
+   ]
+  },
+  {
+   "name": "Manchester City",
+   "kind": "club",
+   "heat": 7,
+   "why": [
+    "BBC: Man City to face Everton, Liverpool land Palace in EFL Cup semis",
+    "BBC: Will Sheikh Mansour be forced to sell Man City?",
+    "BBC: Man City put three past Austria Vienna but miss out on top four",
+    "GUARDIAN: Arsenal Women agree deal to take Nick Cushing from Denver Summit as head coach"
+   ]
+  },
+  {
+   "name": "Arsenal",
+   "kind": "club",
+   "heat": 7,
+   "why": [
+    "BBC: The evolution of Arsenal - what is the next step for Arteta?",
+    "BBC: Russo scores hat-trick as Arsenal thrash Inter",
+    "BBC: Why Arsenal & Man City enter play-offs without fear",
+    "GUARDIAN: Barry at the double as dominant Everton end Fleetwood’s Carabao Cup adventure"
+   ]
+  },
+  {
+   "name": "Everton",
+   "kind": "club",
+   "heat": 6.25,
+   "why": [
+    "BBC: Man City to face Everton, Liverpool land Palace in EFL Cup semis",
+    "GUARDIAN: Barry at the double as dominant Everton end Fleetwood’s Carabao Cup adventure",
+    "GUARDIAN: Panathinaikos 1-1 Brighton, Ajax 1-2 Getafe: Conference League: league phase finale – as it happened",
+    "ESPN: Liverpool draw Palace, Man City to face Everton in Carabao Cup semis"
+   ]
+  },
+  {
+   "name": "Bayern Munich",
+   "kind": "club",
+   "heat": 6,
+   "why": [
+    "BBC: Bayern finally beaten in Bundesliga after shock loss at Hoffenheim",
+    "BBC: Kane wins inaugural Men's Footballer of the Year award",
+    "GUARDIAN: Police called after masked man invades Bayern Munich’s training ground",
+    "GUARDIAN: ‘I’ll never stop trying’: Eric Dier on playing for England, Harry Kane and his future as a manager"
+   ]
+  },
+  {
+   "name": "Crystal Palace",
+   "kind": "club",
+   "heat": 5,
+   "why": [
+    "BBC: Man City to face Everton, Liverpool land Palace in EFL Cup semis",
+    "BBC: Pochettino 'not surprised' by Man Utd issues after defeat at Palace",
+    "BBC: Why is Crystal Palace v Man United at 7pm on Sunday?",
+    "GUARDIAN: Manchester United playing the right tune to be the Premier League’s Christmas No 20 | Max Rushden"
+   ]
+  },
+  {
+   "name": "Chelsea",
+   "kind": "club",
+   "heat": 5,
+   "why": [
+    "BBC: Chelsea ease past OH Leuven to reach Champions League quarter-finals",
+    "BBC: Can Palmer salvage his season with Chelsea?",
+    "GUARDIAN: Premier League: 10 things to look out for this weekend",
+    "GUARDIAN: How the Guardian ranked the 100 best female footballers in the world 2026"
+   ]
+  },
+  {
+   "name": "Harry Kane",
+   "kind": "person",
+   "heat": 5,
+   "why": [
+    "BBC: Kane is crowned BBC's Sports Personality of the Year",
+    "BBC: Kane wins inaugural Men's Footballer of the Year award",
+    "BBC: 73 goals from dropping deep - we ask Kane to break down how he did it",
+    "GUARDIAN: ‘I’ll never stop trying’: Eric Dier on playing for England, Harry Kane and his future as a manager"
+   ]
+  },
+  {
+   "name": "Rangers F.C.",
+   "kind": "club",
+   "heat": 4,
+   "why": [
+    "BBC: Rangers' Neil out for two months after operation",
+    "BBC: Resilient Rangers end trophy famine - now they hope feast will follow",
+    "BBC: Rangers' Neil out for two months after collarbone operation",
+    "GUARDIAN: Willie Johnston obituary"
+   ]
+  },
+  {
+   "name": "Mauricio Pochettino",
+   "kind": "person",
+   "heat": 4,
+   "why": [
+    "BBC: Fletcher has 'lot of potential' despite lack of Man Utd minutes",
+    "BBC: Pochettino 'not surprised' by Man Utd issues after defeat at Palace",
+    "GUARDIAN: Manchester United target Al-Nassr’s £45m centre-back Mohamed Simakan",
+    "GUARDIAN: Manchester United playing the right tune to be the Premier League’s Christmas No 20 | Max Rushden"
+   ]
+  },
+  {
+   "name": "Cristiano Ronaldo",
+   "kind": "person",
+   "heat": 2.57,
+   "why": [
+    "Wikipedia en: 28,684 reads of \"Cristiano Ronaldo\"",
+    "Wikipedia es: 5,283 reads of \"Cristiano Ronaldo\"",
+    "Wikipedia pt: 2,475 reads of \"Cristiano Ronaldo\""
+   ]
+  },
+  {
+   "name": "Trey Nyoni",
+   "kind": "person",
+   "heat": 2.53,
+   "why": [
+    "BBC: 'Special' Nyoni impresses as youngsters bring excitement back to Anfield",
+    "Wikipedia en: 34,047 reads of \"Trey Nyoni\""
+   ]
+  },
+  {
+   "name": "Lionel Messi",
+   "kind": "person",
+   "heat": 2.44,
+   "why": [
+    "GUARDIAN: Better than the MVP: Here are the MLS stats Messi doesn’t lead, and who does",
+    "ESPN: Lionel Messi had every reason to slump in 2026. Instead, he had another MVP year",
+    "Wikipedia es: 2,738 reads of \"Lionel Messi\""
+   ]
+  },
+  {
+   "name": "Harry McKirdy",
+   "kind": "person",
+   "heat": 2.29,
+   "why": [
+    "GUARDIAN: David Squires on … a football journeyman serving up a Christmas classic",
+    "Wikipedia en: 19,699 reads of \"Harry McKirdy\""
+   ]
+  },
+  {
+   "name": "Mamelodi Sundowns F.C.",
+   "kind": "club",
+   "heat": 2.18,
+   "why": [
+    "GUARDIAN: Intercontinental Cup masks real game played by football’s powerbrokers in Doha",
+    "Wikipedia en: 14,995 reads of \"Mamelodi Sundowns F.C.\""
+   ]
+  },
+  {
+   "name": "Jamie O'Hara (footballer)",
+   "kind": "person",
+   "heat": 2.17,
+   "why": [
+    "BBC: Why McBurnie got yellow card for mask celebration - and Crooks didn't",
+    "Wikipedia en: 14,906 reads of \"Jamie O'Hara (footballer)\""
+   ]
+  },
+  {
+   "name": "Jamie Mackie",
+   "kind": "person",
+   "heat": 2.08,
+   "why": [
+    "Google Trends GB: \"simu liu\" (200+ searches) - Simu Liu addresses Anthony Mackie’s comment about hating an Avengers: Doomsday costar"
+   ]
+  },
+  {
+   "name": "Lazio",
+   "kind": "club",
+   "heat": 2,
+   "why": [
+    "BBC: Fan protests, relegation fears - Lazio are Serie A's surprise leaders",
+    "BBC: Euro Leagues"
+   ]
+  },
+  {
+   "name": "Milan",
+   "kind": "club",
+   "heat": 2,
+   "why": [
+    "BBC: Man Utd target defender Simakan - Friday's gossip",
+    "BBC: Russo scores hat-trick as Arsenal thrash Inter"
+   ]
+  },
+  {
+   "name": "Oli McBurnie",
+   "kind": "person",
+   "heat": 2,
+   "why": [
+    "BBC: Hull punish Spurs' early errors to extend unbeaten run",
+    "BBC: Why McBurnie got yellow card for mask celebration - and Crooks didn't"
+   ]
+  },
+  {
+   "name": "Scotland",
+   "kind": "country",
+   "heat": 2,
+   "why": [
+    "BBC: Fletcher has 'lot of potential' despite lack of Man Utd minutes",
+    "GUARDIAN: Willie Johnston obituary"
+   ]
+  },
+  {
+   "name": "Newcastle United",
+   "kind": "club",
+   "heat": 2,
+   "why": [
+    "BBC: Fascinated by the human brain - now working as a psychologist at a Premier League club",
+    "GUARDIAN: Newcastle confirm plan to leave St James’ Park for new £1.3bn Leazes Park stadium"
+   ]
+  },
+  {
+   "name": "RB Leipzig",
+   "kind": "club",
+   "heat": 2,
+   "why": [
+    "GUARDIAN: RB Leipzig ready to block January move by Arsenal for Antonio Nusa",
+    "ESPN: RB Leipzig rule out January transfer for Arsenal-linked Nusa"
+   ]
+  },
+  {
+   "name": "Real Madrid",
+   "kind": "club",
+   "heat": 2,
+   "why": [
+    "GUARDIAN: Cartoon defending aside, real headache for Arteta is in attack and he needs painkillers | Barney Ronay",
+    "ESPN: Endrick asks for January exit from Madrid: 'I want to leave, to get minutes'"
+   ]
+  },
+  {
+   "name": "France",
+   "kind": "country",
+   "heat": 2,
+   "why": [
+    "GUARDIAN: ‘I’ll never stop trying’: Eric Dier on playing for England, Harry Kane and his future as a manager",
+    "On this day: 2022: Argentina win the FIFA World Cup final, defeating title holders France 4–2 on penalties following a 3–3 draw after extra time."
+   ]
+  },
+  {
+   "name": "James McConnell (footballer, born 2004)",
+   "kind": "person",
+   "heat": 1.73,
+   "why": [
+    "Wikipedia en: 54,212 reads of \"James McConnell (footballer, born 2004)\""
+   ]
+  },
+  {
+   "name": "Mamelodi Sundowns Football Club",
+   "kind": "club",
+   "heat": 1.7,
+   "why": [
+    "Wikipedia es: 6,129 reads of \"Mamelodi Sundowns Football Club\"",
+    "Wikipedia pt: 8,252 reads of \"Mamelodi Sundowns Football Club\""
+   ]
+  },
+  {
+   "name": "Marcelo Méndez Russo",
+   "kind": "person",
+   "heat": 1.62,
+   "why": [
+    "BBC: Russo scores hat-trick as Arsenal thrash Inter",
+    "Wikipedia es: 4,136 reads of \"Marcelo Méndez Russo\""
+   ]
+  },
+  {
+   "name": "Víctor Muñoz (footballer, born 2003)",
+   "kind": "person",
+   "heat": 1.22,
+   "why": [
+    "Wikipedia en: 16,516 reads of \"Víctor Muñoz (footballer, born 2003)\""
+   ]
+  },
+  {
+   "name": "Orian Goren",
+   "kind": "person",
+   "heat": 1.22,
+   "why": [
+    "Wikipedia en: 16,624 reads of \"Orian Goren\""
+   ]
+  },
+  {
+   "name": "Kylian Mbappé",
+   "kind": "person",
+   "heat": 1.16,
+   "why": [
+    "GUARDIAN: Champions League review: Mbappé magic, Turkish theatrics and Bayern’s catastrophe",
+    "Wikipedia es: 1,455 reads of \"Kylian Mbappé\""
+   ]
+  },
+  {
+   "name": "Primera División de Argentina",
+   "kind": "person",
+   "heat": 1.12,
+   "why": [
+    "On this day: 2022: Argentina win the FIFA World Cup final, defeating title holders France 4–2 on penalties following a 3–3 draw after extra time.",
+    "Wikipedia es: 1,323 reads of \"Primera División de Argentina\""
+   ]
+  },
+  {
+   "name": "United States",
+   "kind": "country",
+   "heat": 1,
+   "why": [
+    "BBC: Netflix wins US rights for 2030 & 2034 World Cups"
+   ]
+  },
+  {
+   "name": "Juventus",
+   "kind": "club",
+   "heat": 1,
+   "why": [
+    "BBC: Man Utd target defender Simakan - Friday's gossip"
+   ]
+  },
+  {
+   "name": "AC Milan",
+   "kind": "club",
+   "heat": 1,
+   "why": [
+    "BBC: Man Utd target defender Simakan - Friday's gossip"
+   ]
+  },
+  {
+   "name": "Paul Clement",
+   "kind": "person",
+   "heat": 1,
+   "why": [
+    "BBC: Edwards in Norwich frame as Canaries assess options"
+   ]
+  },
+  {
+   "name": "Brazil",
+   "kind": "country",
+   "heat": 1,
+   "why": [
+    "BBC: England's World Cup group stage TV picks revealed"
+   ]
+  },
+  {
+   "name": "Ipswich Town F.C.",
+   "kind": "club",
+   "heat": 1,
+   "why": [
+    "BBC: Ipswich boss O'Neil's future uncertain before Brighton match"
+   ]
+  }
+ ]
+}

@@ -1,0 +1,966 @@
+{
+ "schema": 1,
+ "day": "2026-12-23",
+ "read_at": "2026-12-23T01:43:04.580Z",
+ "counts": {
+  "bbc": 81,
+  "guardian": 58,
+  "google-trends": 30,
+  "wikipedia": 128
+ },
+ "errors": [
+  "espn: answered but sent 0 items"
+ ],
+ "hooks": [
+  {
+   "type": "new",
+   "score": 4.61,
+   "names": [
+    "Alysson (footballer, born 2006)"
+   ],
+   "why": [
+    "BBC: Alysson double helps 10-man Villa beat Chelsea to extend unbeaten run",
+    "BBC: Alysson outshines Estevao as Villa's £10m Brazilian find impresses again",
+    "GUARDIAN: ‘A soft situation’: Alonso unhappy with Chelsea defending after loss to 10-man Aston Villa",
+    "Wikipedia en: 47,542 reads of \"Alysson (footballer, born 2006)\""
+   ],
+   "headline": "Alysson (footballer, born 2006) is trending: pitch a lesser-known story about them, opened with today's news."
+  },
+  {
+   "type": "new",
+   "score": 4.44,
+   "names": [
+    "Cristiano Ronaldo"
+   ],
+   "why": [
+    "GUARDIAN: Ange Postecoglou locked in media battle but rediscovering his touch at Al-Nassr",
+    "Google Trends SG: \"cristiano ronaldo\" (200+ searches) - Cristiano Ronaldo’s remaining 2026 calendar updated as Al Nassr reach Saudi Super Cup final",
+    "Wikipedia en: 17,503 reads of \"Cristiano Ronaldo\"",
+    "Wikipedia es: 3,082 reads of \"Cristiano Ronaldo\""
+   ],
+   "headline": "Cristiano Ronaldo is trending: pitch a lesser-known story about them, opened with today's news.",
+   "coveredIn": [
+    10,
+    13,
+    29,
+    43,
+    71,
+    900,
+    911
+   ]
+  },
+  {
+   "type": "new",
+   "score": 4.27,
+   "names": [
+    "Carlos Tevez"
+   ],
+   "why": [
+    "Wikipedia en: 80,721 reads of \"Carlos Tevez\"",
+    "Wikipedia es: 60,343 reads of \"Carlos Tevez\"",
+    "Wikipedia pt: 11,477 reads of \"Carlos Tévez\""
+   ],
+   "headline": "Carlos Tevez is trending: pitch a lesser-known story about them, opened with today's news."
+  },
+  {
+   "type": "new",
+   "score": 3.6,
+   "names": [
+    "David Villa"
+   ],
+   "why": [
+    "BBC: One rushed and one overturned - Aston Villa's red-card chaos",
+    "BBC: Man Utd target Watkins has 'no interest' in Premier League return",
+    "BBC: Alysson double helps 10-man Villa beat Chelsea to extend unbeaten run",
+    "GUARDIAN: ‘A soft situation’: Alonso unhappy with Chelsea defending after loss to 10-man Aston Villa"
+   ],
+   "headline": "David Villa is trending: pitch a lesser-known story about them, opened with today's news."
+  },
+  {
+   "type": "anniversary",
+   "score": 3.4,
+   "anniversary": {
+    "date": "12-25",
+    "year": 1914,
+    "title": "The Christmas Truce football on the Western Front",
+    "people": [],
+    "clubs": [],
+    "countries": [
+     "England",
+     "Germany",
+     "Scotland",
+     "Belgium"
+    ],
+    "angle": "The photo most often shown as the 1914 truce match was actually taken near Thessaloniki, Greece, in 1915, and the most detailed match account (Germans beat Scots 3-2) comes from a German regiment's own history.",
+    "round": false,
+    "sources": [
+     "https://en.wikipedia.org/wiki/Christmas_truce",
+     "https://mikedashhistory.com/2011/12/24/the-christmas-truce/"
+    ],
+    "yearsAgo": 112,
+    "inDays": 2
+   },
+   "names": [
+    "England",
+    "Germany",
+    "Scotland",
+    "Belgium"
+   ],
+   "headline": "In 2 days (12-25): 112 years since The Christmas Truce football on the Western Front. Angle: The photo most often shown as the 1914 truce match was actually taken near Thessaloniki, Greece, in 1915, and the most detailed match account (Germans beat Scots 3-2) comes from a German regiment's own history.",
+   "why": []
+  },
+  {
+   "type": "anniversary",
+   "score": 3.15,
+   "anniversary": {
+    "date": "12-26",
+    "year": 1963,
+    "title": "66 goals in ten First Division matches on Boxing Day",
+    "people": [
+     "Graham Leggat",
+     "George Best"
+    ],
+    "clubs": [
+     "Fulham F.C.",
+     "Ipswich Town F.C.",
+     "Burnley F.C.",
+     "Manchester United F.C."
+    ],
+    "countries": [
+     "England"
+    ],
+    "angle": "Fulham beat Ipswich 10-1 (Graham Leggat scored four), and two days later Manchester United beat Burnley 5-1 in the return, avenging a 6-1 Boxing Day defeat, with George Best scoring his first United goal.",
+    "round": false,
+    "sources": [
+     "https://en.wikipedia.org/wiki/1963%E2%80%9364_Football_League_First_Division",
+     "https://www.irishtimes.com/sport/soccer/english-soccer/gung-ho-attacking-all-the-rage-when-old-top-flight-produced-a-festive-feast-1.1636924"
+    ],
+    "yearsAgo": 63,
+    "inDays": 3
+   },
+   "names": [
+    "Ipswich Town F.C.",
+    "England"
+   ],
+   "headline": "In 3 days (12-26): 63 years since 66 goals in ten First Division matches on Boxing Day. Angle: Fulham beat Ipswich 10-1 (Graham Leggat scored four), and two days later Manchester United beat Burnley 5-1 in the return, avenging a 6-1 Boxing Day defeat, with George Best scoring his first United goal.",
+   "why": [],
+   "coveredIn": [
+    37
+   ]
+  },
+  {
+   "type": "anniversary",
+   "score": 2.91,
+   "anniversary": {
+    "date": "01-03",
+    "year": 2023,
+    "title": "Ronaldo unveiled by Al Nassr in Riyadh",
+    "people": [
+     "Cristiano Ronaldo"
+    ],
+    "clubs": [
+     "Al Nassr FC"
+    ],
+    "countries": [
+     "Portugal",
+     "Saudi Arabia"
+    ],
+    "angle": "The deal was agreed on 30 December 2022, he was presented at 25,000-capacity Mrsool Park on 3 January, and debuted on 22 January 2023 in a 1-0 win over Al-Ettifaq.",
+    "round": false,
+    "sources": [
+     "https://en.wikipedia.org/wiki/Cristiano_Ronaldo",
+     "https://global.espn.com/football/story/_/id/37635233/cristiano-ronaldo-unveiled-saudi-pro-league-club-al-nassr"
+    ],
+    "yearsAgo": 4,
+    "inDays": 11
+   },
+   "names": [
+    "Cristiano Ronaldo",
+    "Al Nassr FC",
+    "Portugal",
+    "Saudi Arabia"
+   ],
+   "headline": "In 11 days (01-03): 4 years since Ronaldo unveiled by Al Nassr in Riyadh. Angle: The deal was agreed on 30 December 2022, he was presented at 25,000-capacity Mrsool Park on 3 January, and debuted on 22 January 2023 in a 1-0 win over Al-Ettifaq.",
+   "why": [
+    "GUARDIAN: Ange Postecoglou locked in media battle but rediscovering his touch at Al-Nassr",
+    "Google Trends SG: \"cristiano ronaldo\" (200+ searches) - Cristiano Ronaldo’s remaining 2026 calendar updated as Al Nassr reach Saudi Super Cup final",
+    "Wikipedia en: 17,503 reads of \"Cristiano Ronaldo\""
+   ],
+   "coveredIn": [
+    10,
+    13,
+    29,
+    43,
+    71,
+    900,
+    911
+   ]
+  },
+  {
+   "type": "new",
+   "score": 2.84,
+   "names": [
+    "Martín Palermo"
+   ],
+   "why": [
+    "Wikipedia en: 21,640 reads of \"Martín Palermo\"",
+    "Wikipedia es: 17,910 reads of \"Martín Palermo\"",
+    "Wikipedia pt: 3,704 reads of \"Martín Palermo\""
+   ],
+   "headline": "Martín Palermo is trending: pitch a lesser-known story about them, opened with today's news.",
+   "coveredIn": [
+    40
+   ]
+  },
+  {
+   "type": "new",
+   "score": 2.7,
+   "names": [
+    "Wayne Rooney"
+   ],
+   "why": [
+    "BBC: Rooney to star in new BBC football quiz show",
+    "BBC: Man Utd players need to acknowledge relegation battle - Rooney",
+    "BBC: 'What have we got VAR for?' - Shearer and Rooney criticise Maguire penalty decision"
+   ],
+   "headline": "Wayne Rooney is trending: pitch a lesser-known story about them, opened with today's news.",
+   "coveredIn": [
+    22,
+    52
+   ]
+  },
+  {
+   "type": "new",
+   "score": 2.7,
+   "names": [
+    "Mauricio Pochettino"
+   ],
+   "why": [
+    "BBC: Man Utd players need to acknowledge relegation battle - Rooney",
+    "GUARDIAN: Ollie Watkins deals fresh blow to Manchester United as he rules out Premier League return",
+    "GUARDIAN: Manchester United playing the right tune to be the Premier League’s Christmas No 20 | Max Rushden"
+   ],
+   "headline": "Mauricio Pochettino is trending: pitch a lesser-known story about them, opened with today's news.",
+   "coveredIn": [
+    32
+   ]
+  },
+  {
+   "type": "bank",
+   "score": 2.5,
+   "story": {
+    "number": 92,
+    "title": "Michael Owen / Five against Newcastle, then their record signing",
+    "date": "2026-12-24"
+   },
+   "names": [
+    "Alan Shearer",
+    "Liverpool",
+    "England",
+    "Newcastle United"
+   ],
+   "headline": "Story 092 \"Michael Owen / Five against Newcastle, then their record signing\" (due 2026-12-24) features Alan Shearer, trending now: move it up or open with today's news.",
+   "why": [
+    "BBC: Man Utd players need to acknowledge relegation battle - Rooney",
+    "BBC: 'What have we got VAR for?' - Shearer and Rooney criticise Maguire penalty decision"
+   ]
+  },
+  {
+   "type": "new",
+   "score": 2.14,
+   "names": [
+    "Roberto Martínez"
+   ],
+   "why": [
+    "GUARDIAN: Roberto Martínez is polite, pleasant and an uninspiring choice to lead the USMNT",
+    "Wikipedia en: 23,687 reads of \"Roberto Martínez\""
+   ],
+   "headline": "Roberto Martínez is trending: pitch a lesser-known story about them, opened with today's news."
+  },
+  {
+   "type": "new",
+   "score": 2.06,
+   "names": [
+    "Diego Maradona"
+   ],
+   "why": [
+    "BBC: Six members of Maradona's medical team guilty of contributing to his death",
+    "GUARDIAN: Six members of Diego Maradona’s medical team convicted over footballer’s death",
+    "Wikipedia es: 1,936 reads of \"Diego Maradona\""
+   ],
+   "headline": "Diego Maradona is trending: pitch a lesser-known story about them, opened with today's news.",
+   "coveredIn": [
+    31,
+    37,
+    56,
+    907
+   ]
+  },
+  {
+   "type": "bank",
+   "score": 1.81,
+   "story": {
+    "number": 65,
+    "title": "Manchester United's Class of 92 / Two missing in 1992, beaten by Leeds in 1993, double winners in 1996",
+    "date": "2026-12-29"
+   },
+   "names": [
+    "Ryan Giggs",
+    "Manchester United",
+    "Aston Villa",
+    "Crystal Palace",
+    "England"
+   ],
+   "headline": "Story 065 \"Manchester United's Class of 92 / Two missing in 1992, beaten by Leeds in 1993, double winners in 1996\" (due 2026-12-29) features Ryan Giggs, trending now: move it up or open with today's news.",
+   "why": [
+    "Wikipedia es: 8,382 reads of \"Ryan Giggs\""
+   ]
+  },
+  {
+   "type": "new",
+   "score": 1.8,
+   "names": [
+    "Harry Kane"
+   ],
+   "why": [
+    "BBC: The teenager capped by three countries and tipped to replace Kane",
+    "BBC: 73 goals from dropping deep - we ask Kane to break down how he did it"
+   ],
+   "headline": "Harry Kane is trending: pitch a lesser-known story about them, opened with today's news.",
+   "coveredIn": [
+    32,
+    59
+   ]
+  },
+  {
+   "type": "new",
+   "score": 1.8,
+   "names": [
+    "Xabi Alonso"
+   ],
+   "why": [
+    "BBC: 'We could have done better' - Alonso on Chelsea defeat by Villa",
+    "GUARDIAN: ‘A soft situation’: Alonso unhappy with Chelsea defending after loss to 10-man Aston Villa"
+   ],
+   "headline": "Xabi Alonso is trending: pitch a lesser-known story about them, opened with today's news.",
+   "coveredIn": [
+    5
+   ]
+  },
+  {
+   "type": "new",
+   "score": 1.8,
+   "names": [
+    "Estevão"
+   ],
+   "why": [
+    "BBC: Alysson outshines Estevao as Villa's £10m Brazilian find impresses again",
+    "GUARDIAN: ‘A soft situation’: Alonso unhappy with Chelsea defending after loss to 10-man Aston Villa"
+   ],
+   "headline": "Estevão is trending: pitch a lesser-known story about them, opened with today's news.",
+   "coveredIn": [
+    30
+   ]
+  },
+  {
+   "type": "anniversary",
+   "score": 1.65,
+   "anniversary": {
+    "date": "12-29",
+    "year": 2022,
+    "title": "Pele dies aged 82",
+    "people": [
+     "Pelé"
+    ],
+    "clubs": [
+     "Santos FC"
+    ],
+    "countries": [
+     "Brazil"
+    ],
+    "angle": "Pele died at Sao Paulo's Albert Einstein hospital at 3:27pm local time; he is the only player to win three World Cups and Brazil's all-time top scorer with 77 goals in 92 games.",
+    "round": false,
+    "sources": [
+     "https://en.wikipedia.org/wiki/Pel%C3%A9",
+     "https://www.aljazeera.com/amp/news/2022/12/29/brazilian-football-legend-pele-dies-aged-82"
+    ],
+    "yearsAgo": 4,
+    "inDays": 6
+   },
+   "names": [
+    "Santos FC"
+   ],
+   "headline": "In 6 days (12-29): 4 years since Pele dies aged 82. Angle: Pele died at Sao Paulo's Albert Einstein hospital at 3:27pm local time; he is the only player to win three World Cups and Brazil's all-time top scorer with 77 goals in 92 games.",
+   "why": [],
+   "coveredIn": [
+    6
+   ]
+  },
+  {
+   "type": "new",
+   "score": 1.64,
+   "names": [
+    "Lionel Messi"
+   ],
+   "why": [
+    "Wikipedia en: 15,964 reads of \"Lionel Messi\"",
+    "Wikipedia es: 3,986 reads of \"Lionel Messi\"",
+    "Wikipedia pt: 1,041 reads of \"Lionel Messi\""
+   ],
+   "headline": "Lionel Messi is trending: pitch a lesser-known story about them, opened with today's news.",
+   "coveredIn": [
+    10,
+    13,
+    19,
+    20,
+    28,
+    43,
+    71,
+    911
+   ]
+  },
+  {
+   "type": "anniversary",
+   "score": 1.18,
+   "anniversary": {
+    "date": "01-02",
+    "year": 1971,
+    "title": "Ibrox disaster at the Old Firm match",
+    "people": [],
+    "clubs": [
+     "Rangers F.C.",
+     "Celtic F.C."
+    ],
+    "countries": [
+     "Scotland"
+    ],
+    "angle": "A 1974 Glasgow sheriff court ruling found Rangers at fault for the crush that killed 66 people, and Rangers did not dispute the finding, only the damages.",
+    "round": false,
+    "sources": [
+     "https://en.wikipedia.org/wiki/1971_Ibrox_disaster",
+     "https://www.workingwithcrowds.com/ibrox-disaster-1971/"
+    ],
+    "yearsAgo": 56,
+    "inDays": 10
+   },
+   "names": [
+    "Rangers F.C.",
+    "Scotland"
+   ],
+   "headline": "In 10 days (01-02): 56 years since Ibrox disaster at the Old Firm match. Angle: A 1974 Glasgow sheriff court ruling found Rangers at fault for the crush that killed 66 people, and Rangers did not dispute the finding, only the damages.",
+   "why": []
+  },
+  {
+   "type": "anniversary",
+   "score": 1.11,
+   "anniversary": {
+    "date": "01-01",
+    "year": 1965,
+    "title": "Stanley Matthews is knighted while still playing",
+    "people": [
+     "Stanley Matthews"
+    ],
+    "clubs": [
+     "Stoke City"
+    ],
+    "countries": [
+     "England"
+    ],
+    "angle": "He was knighted in the 1965 New Year Honours and played his last League game on 6 February 1965, five days after turning 50, the oldest player in England's top flight.",
+    "round": false,
+    "sources": [
+     "https://en.wikipedia.org/wiki/Stanley_Matthews",
+     "https://essential.football/on-this-day-in-football-1st-january/",
+     "https://www.uefa.com/news-media/news/021e-0f8a84ac44d9-bf9f306f255c-1000--the-wizard-of-dribble-sir-stanley-matthews/"
+    ],
+    "yearsAgo": 62,
+    "inDays": 9
+   },
+   "names": [
+    "England"
+   ],
+   "headline": "In 9 days (01-01): 62 years since Stanley Matthews is knighted while still playing. Angle: He was knighted in the 1965 New Year Honours and played his last League game on 6 February 1965, five days after turning 50, the oldest player in England's top flight.",
+   "why": []
+  },
+  {
+   "type": "anniversary",
+   "score": 1.11,
+   "anniversary": {
+    "date": "01-06",
+    "year": 1975,
+    "title": "Brian Clough appointed Nottingham Forest manager",
+    "people": [
+     "Brian Clough"
+    ],
+    "clubs": [
+     "Nottingham Forest F.C."
+    ],
+    "countries": [
+     "England"
+    ],
+    "angle": "Forest were 13th in the Second Division and nearly bankrupt when he arrived, and his first game in charge was a 1-0 FA Cup replay win over Tottenham, Neil Martin scoring.",
+    "round": false,
+    "sources": [
+     "https://en.wikipedia.org/wiki/Brian_Clough",
+     "https://brianclough.com/forest-arrival"
+    ],
+    "yearsAgo": 52,
+    "inDays": 14
+   },
+   "names": [
+    "England"
+   ],
+   "headline": "In 14 days (01-06): 52 years since Brian Clough appointed Nottingham Forest manager. Angle: Forest were 13th in the Second Division and nearly bankrupt when he arrived, and his first game in charge was a 1-0 FA Cup replay win over Tottenham, Neil Martin scoring.",
+   "why": [],
+   "coveredIn": [
+    3
+   ]
+  },
+  {
+   "type": "anniversary",
+   "score": 1.11,
+   "anniversary": {
+    "date": "01-06",
+    "year": 2023,
+    "title": "Gianluca Vialli dies aged 58",
+    "people": [
+     "Gianluca Vialli"
+    ],
+    "clubs": [
+     "Chelsea F.C.",
+     "Juventus F.C.",
+     "U.C. Sampdoria"
+    ],
+    "countries": [
+     "Italy",
+     "England"
+    ],
+    "angle": "At 33 years 308 days he won the 1998 Cup Winners' Cup as Chelsea player-manager, the youngest manager to win a UEFA competition at the time (record stood until 2011).",
+    "round": false,
+    "sources": [
+     "https://en.wikipedia.org/wiki/Gianluca_Vialli",
+     "https://www.premierleague.com/news/3011867"
+    ],
+    "yearsAgo": 4,
+    "inDays": 14
+   },
+   "names": [
+    "England"
+   ],
+   "headline": "In 14 days (01-06): 4 years since Gianluca Vialli dies aged 58. Angle: At 33 years 308 days he won the 1998 Cup Winners' Cup as Chelsea player-manager, the youngest manager to win a UEFA competition at the time (record stood until 2011).",
+   "why": []
+  },
+  {
+   "type": "new",
+   "score": 1.11,
+   "names": [
+    "Marc Casadó"
+   ],
+   "why": [
+    "Wikipedia es: 4,751 reads of \"Marc Casadó\"",
+    "Wikipedia pt: 3,579 reads of \"Marc Casadó\""
+   ],
+   "headline": "Marc Casadó is trending: pitch a lesser-known story about them, opened with today's news."
+  },
+  {
+   "type": "new",
+   "score": 1.06,
+   "names": [
+    "Primera División de Argentina"
+   ],
+   "why": [
+    "GUARDIAN: Six members of Diego Maradona’s medical team convicted over footballer’s death",
+    "Wikipedia es: 1,519 reads of \"Primera División de Argentina\""
+   ],
+   "headline": "Primera División de Argentina is trending: pitch a lesser-known story about them, opened with today's news."
+  }
+ ],
+ "heat": [
+  {
+   "name": "Manchester United",
+   "kind": "club",
+   "heat": 7.29,
+   "why": [
+    "BBC: Man Utd consider move for England striker Toney",
+    "BBC: Sunderland want Amad return - Wednesday's gossip",
+    "BBC: Man Utd target Watkins has 'no interest' in Premier League return",
+    "GUARDIAN: Ollie Watkins deals fresh blow to Manchester United as he rules out Premier League return"
+   ]
+  },
+  {
+   "name": "England",
+   "kind": "country",
+   "heat": 6,
+   "why": [
+    "BBC: Man Utd consider move for England striker Toney",
+    "BBC: Ipswich close to appointing England assistant Barry",
+    "BBC: The teenager capped by three countries and tipped to replace Kane",
+    "GUARDIAN: England assistant Anthony Barry in talks to become Ipswich manager"
+   ]
+  },
+  {
+   "name": "Chelsea",
+   "kind": "club",
+   "heat": 6,
+   "why": [
+    "BBC: Kerr to rejoin Chelsea - just six months after leaving",
+    "BBC: One rushed and one overturned - Aston Villa's red-card chaos",
+    "BBC: Alysson double helps 10-man Villa beat Chelsea to extend unbeaten run",
+    "GUARDIAN: Sam Kerr rejoins Chelsea from Gotham FC in shock transfer deal"
+   ]
+  },
+  {
+   "name": "Manchester City",
+   "kind": "club",
+   "heat": 6,
+   "why": [
+    "BBC: Man City appeal hearing concludes - this is what happens now",
+    "BBC: 'Beautifully made, calmly finished' - all the goals from WSL matchweek 13",
+    "BBC: Man City put five past Everton to keep pressure on leaders Chelsea",
+    "GUARDIAN: David Squires on … Santa Haaland bringing joy to the football world"
+   ]
+  },
+  {
+   "name": "Arsenal",
+   "kind": "club",
+   "heat": 6,
+   "why": [
+    "BBC: Arsenal and Palace last U21 sides to exit EFL Trophy",
+    "BBC: The Arsenal youngster stepping out of his comfort zone to make a name for himself",
+    "BBC: 'Beautifully made, calmly finished' - all the goals from WSL matchweek 13",
+    "GUARDIAN: The 100 best female footballers 2026: what we learned from the data"
+   ]
+  },
+  {
+   "name": "Lazio",
+   "kind": "club",
+   "heat": 5.25,
+   "why": [
+    "BBC: Fan protests, relegation fears - Lazio are Serie A's surprise leaders",
+    "GUARDIAN: Gustav Isaksen double fires Lazio to Supercoppa glory against Inter",
+    "GUARDIAN: Lazio survive Rome derby of rage to suggest they can do a Leicester",
+    "Google Trends SG: \"inter vs lazio\" (1,000+ searches) - Gattuso gets first trophy with Lazio with win over Inter in Super Cup"
+   ]
+  },
+  {
+   "name": "Alysson (footballer, born 2006)",
+   "kind": "person",
+   "heat": 5.12,
+   "why": [
+    "BBC: Alysson double helps 10-man Villa beat Chelsea to extend unbeaten run",
+    "BBC: Alysson outshines Estevao as Villa's £10m Brazilian find impresses again",
+    "GUARDIAN: ‘A soft situation’: Alonso unhappy with Chelsea defending after loss to 10-man Aston Villa",
+    "Wikipedia en: 47,542 reads of \"Alysson (footballer, born 2006)\""
+   ]
+  },
+  {
+   "name": "Liverpool",
+   "kind": "club",
+   "heat": 5.08,
+   "why": [
+    "GUARDIAN: ‘I prefer to lose than be dishonest’: De Zerbi claims Spurs will not play-act for penalties",
+    "GUARDIAN: WSL talking points: Olsson makes history and Earps watches thrashing from bench",
+    "GUARDIAN: Arsenal left in a daze by Madrid and Porto’s late double in Liverpool: Football Weekly Extra – podcast",
+    "Google Trends SG: \"liverpool f.c.\" (200+ searches) - 3 wingers miss Liverpool training as Virgil van Dijk absence continues"
+   ]
+  },
+  {
+   "name": "Cristiano Ronaldo",
+   "kind": "person",
+   "heat": 4.94,
+   "why": [
+    "GUARDIAN: Ange Postecoglou locked in media battle but rediscovering his touch at Al-Nassr",
+    "Google Trends SG: \"cristiano ronaldo\" (200+ searches) - Cristiano Ronaldo’s remaining 2026 calendar updated as Al Nassr reach Saudi Super Cup final",
+    "Wikipedia en: 17,503 reads of \"Cristiano Ronaldo\"",
+    "Wikipedia es: 3,082 reads of \"Cristiano Ronaldo\""
+   ]
+  },
+  {
+   "name": "Carlos Tevez",
+   "kind": "person",
+   "heat": 4.75,
+   "why": [
+    "Wikipedia en: 80,721 reads of \"Carlos Tevez\"",
+    "Wikipedia es: 60,343 reads of \"Carlos Tevez\"",
+    "Wikipedia pt: 11,477 reads of \"Carlos Tévez\""
+   ]
+  },
+  {
+   "name": "Aston Villa",
+   "kind": "club",
+   "heat": 4,
+   "why": [
+    "BBC: One rushed and one overturned - Aston Villa's red-card chaos",
+    "BBC: Man Utd target Watkins has 'no interest' in Premier League return",
+    "BBC: Alysson double helps 10-man Villa beat Chelsea to extend unbeaten run",
+    "GUARDIAN: ‘A soft situation’: Alonso unhappy with Chelsea defending after loss to 10-man Aston Villa"
+   ]
+  },
+  {
+   "name": "David Villa",
+   "kind": "person",
+   "heat": 4,
+   "why": [
+    "BBC: One rushed and one overturned - Aston Villa's red-card chaos",
+    "BBC: Man Utd target Watkins has 'no interest' in Premier League return",
+    "BBC: Alysson double helps 10-man Villa beat Chelsea to extend unbeaten run",
+    "GUARDIAN: ‘A soft situation’: Alonso unhappy with Chelsea defending after loss to 10-man Aston Villa"
+   ]
+  },
+  {
+   "name": "Inter",
+   "kind": "club",
+   "heat": 3.25,
+   "why": [
+    "GUARDIAN: Gustav Isaksen double fires Lazio to Supercoppa glory against Inter",
+    "Google Trends SG: \"inter vs lazio\" (1,000+ searches) - Gattuso gets first trophy with Lazio with win over Inter in Super Cup"
+   ]
+  },
+  {
+   "name": "Martín Palermo",
+   "kind": "person",
+   "heat": 3.16,
+   "why": [
+    "Wikipedia en: 21,640 reads of \"Martín Palermo\"",
+    "Wikipedia es: 17,910 reads of \"Martín Palermo\"",
+    "Wikipedia pt: 3,704 reads of \"Martín Palermo\""
+   ]
+  },
+  {
+   "name": "Australia",
+   "kind": "country",
+   "heat": 3,
+   "why": [
+    "BBC: Kerr to rejoin Chelsea - just six months after leaving",
+    "GUARDIAN: Sam Kerr rejoins Chelsea from Gotham FC in shock transfer deal",
+    "GUARDIAN: ‘I don’t see it rewinding’: ex-Fifa exec James Johnson on mega World Cups and soccer’s North American future"
+   ]
+  },
+  {
+   "name": "Crystal Palace",
+   "kind": "club",
+   "heat": 3,
+   "why": [
+    "BBC: Arsenal and Palace last U21 sides to exit EFL Trophy",
+    "BBC: Why is Crystal Palace v Man United at 7pm on Sunday?",
+    "GUARDIAN: Manchester United playing the right tune to be the Premier League’s Christmas No 20 | Max Rushden"
+   ]
+  },
+  {
+   "name": "Wayne Rooney",
+   "kind": "person",
+   "heat": 3,
+   "why": [
+    "BBC: Rooney to star in new BBC football quiz show",
+    "BBC: Man Utd players need to acknowledge relegation battle - Rooney",
+    "BBC: 'What have we got VAR for?' - Shearer and Rooney criticise Maguire penalty decision"
+   ]
+  },
+  {
+   "name": "Mauricio Pochettino",
+   "kind": "person",
+   "heat": 3,
+   "why": [
+    "BBC: Man Utd players need to acknowledge relegation battle - Rooney",
+    "GUARDIAN: Ollie Watkins deals fresh blow to Manchester United as he rules out Premier League return",
+    "GUARDIAN: Manchester United playing the right tune to be the Premier League’s Christmas No 20 | Max Rushden"
+   ]
+  },
+  {
+   "name": "Scotland",
+   "kind": "country",
+   "heat": 3,
+   "why": [
+    "BBC: Scotland forward Davidson to join Tottenham",
+    "BBC: Pocognoli on love for 'good project' and not being 'rigid' with tactics",
+    "BBC: Podcast: Unsung heroes to superstars - the 2026 awards"
+   ]
+  },
+  {
+   "name": "Roberto Martínez",
+   "kind": "person",
+   "heat": 2.37,
+   "why": [
+    "GUARDIAN: Roberto Martínez is polite, pleasant and an uninspiring choice to lead the USMNT",
+    "Wikipedia en: 23,687 reads of \"Roberto Martínez\""
+   ]
+  },
+  {
+   "name": "Diego Maradona",
+   "kind": "person",
+   "heat": 2.29,
+   "why": [
+    "BBC: Six members of Maradona's medical team guilty of contributing to his death",
+    "GUARDIAN: Six members of Diego Maradona’s medical team convicted over footballer’s death",
+    "Wikipedia es: 1,936 reads of \"Diego Maradona\""
+   ]
+  },
+  {
+   "name": "Gennaro Gattuso",
+   "kind": "person",
+   "heat": 2.25,
+   "why": [
+    "Google Trends SG: \"inter vs lazio\" (1,000+ searches) - Gattuso gets first trophy with Lazio with win over Inter in Super Cup"
+   ]
+  },
+  {
+   "name": "Al Nassr FC",
+   "kind": "club",
+   "heat": 2.08,
+   "why": [
+    "Google Trends SG: \"cristiano ronaldo\" (200+ searches) - Cristiano Ronaldo’s remaining 2026 calendar updated as Al Nassr reach Saudi Super Cup final"
+   ]
+  },
+  {
+   "name": "Virgil van Dijk",
+   "kind": "person",
+   "heat": 2.08,
+   "why": [
+    "Google Trends SG: \"liverpool f.c.\" (200+ searches) - 3 wingers miss Liverpool training as Virgil van Dijk absence continues"
+   ]
+  },
+  {
+   "name": "Spain",
+   "kind": "country",
+   "heat": 2,
+   "why": [
+    "BBC: Court upholds Rubiales conviction over World Cup kiss",
+    "GUARDIAN: Luis Rubiales loses appeal against sexual assault conviction for kissing Jennifer Hermoso"
+   ]
+  },
+  {
+   "name": "Portugal",
+   "kind": "country",
+   "heat": 2,
+   "why": [
+    "BBC: The teenager capped by three countries and tipped to replace Kane",
+    "GUARDIAN: Roberto Martínez is polite, pleasant and an uninspiring choice to lead the USMNT"
+   ]
+  },
+  {
+   "name": "Harry Kane",
+   "kind": "person",
+   "heat": 2,
+   "why": [
+    "BBC: The teenager capped by three countries and tipped to replace Kane",
+    "BBC: 73 goals from dropping deep - we ask Kane to break down how he did it"
+   ]
+  },
+  {
+   "name": "Rangers F.C.",
+   "kind": "club",
+   "heat": 2,
+   "why": [
+    "BBC: Rangers hit with ticket sanctions over fans' pyro use",
+    "BBC: Rangers rule out Raskin sale in January - gossip"
+   ]
+  },
+  {
+   "name": "Southampton",
+   "kind": "club",
+   "heat": 2,
+   "why": [
+    "BBC: Southampton fined £80K over 'inflammatory' behaviour in Boro match",
+    "GUARDIAN: Southampton fined £80,000 over provocative ‘spygate’ celebrations"
+   ]
+  },
+  {
+   "name": "Xabi Alonso",
+   "kind": "person",
+   "heat": 2,
+   "why": [
+    "BBC: 'We could have done better' - Alonso on Chelsea defeat by Villa",
+    "GUARDIAN: ‘A soft situation’: Alonso unhappy with Chelsea defending after loss to 10-man Aston Villa"
+   ]
+  },
+  {
+   "name": "Alan Shearer",
+   "kind": "person",
+   "heat": 2,
+   "why": [
+    "BBC: Man Utd players need to acknowledge relegation battle - Rooney",
+    "BBC: 'What have we got VAR for?' - Shearer and Rooney criticise Maguire penalty decision"
+   ]
+  },
+  {
+   "name": "Estevão",
+   "kind": "person",
+   "heat": 2,
+   "why": [
+    "BBC: Alysson outshines Estevao as Villa's £10m Brazilian find impresses again",
+    "GUARDIAN: ‘A soft situation’: Alonso unhappy with Chelsea defending after loss to 10-man Aston Villa"
+   ]
+  },
+  {
+   "name": "Celtic",
+   "kind": "club",
+   "heat": 2,
+   "why": [
+    "BBC: No doubt Celtic still need McGregor, says Jackson",
+    "GUARDIAN: Charlie Nicholas: ‘I knew my days were numbered when George Graham got the Arsenal job’"
+   ]
+  },
+  {
+   "name": "Lionel Messi",
+   "kind": "person",
+   "heat": 1.82,
+   "why": [
+    "Wikipedia en: 15,964 reads of \"Lionel Messi\"",
+    "Wikipedia es: 3,986 reads of \"Lionel Messi\"",
+    "Wikipedia pt: 1,041 reads of \"Lionel Messi\""
+   ]
+  },
+  {
+   "name": "Marc Casadó",
+   "kind": "person",
+   "heat": 1.23,
+   "why": [
+    "Wikipedia es: 4,751 reads of \"Marc Casadó\"",
+    "Wikipedia pt: 3,579 reads of \"Marc Casadó\""
+   ]
+  },
+  {
+   "name": "Primera División de Argentina",
+   "kind": "person",
+   "heat": 1.18,
+   "why": [
+    "GUARDIAN: Six members of Diego Maradona’s medical team convicted over footballer’s death",
+    "Wikipedia es: 1,519 reads of \"Primera División de Argentina\""
+   ]
+  },
+  {
+   "name": "Zion Suzuki",
+   "kind": "person",
+   "heat": 1.17,
+   "why": [
+    "Wikipedia en: 14,922 reads of \"Zion Suzuki\""
+   ]
+  },
+  {
+   "name": "Primera División de México",
+   "kind": "person",
+   "heat": 1.16,
+   "why": [
+    "BBC: Swansea agree fee for winger Ronald's Mexico move",
+    "Wikipedia es: 1,451 reads of \"Primera División de México\""
+   ]
+  },
+  {
+   "name": "Patrice Evra",
+   "kind": "person",
+   "heat": 1.15,
+   "why": [
+    "Wikipedia es: 14,278 reads of \"Patrice Evra\""
+   ]
+  },
+  {
+   "name": "Neymar",
+   "kind": "person",
+   "heat": 1.04,
+   "why": [
+    "BBC: Neymar extends contract with Santos",
+    "Wikipedia pt: 1,089 reads of \"Neymar\""
+   ]
+  }
+ ]
+}
